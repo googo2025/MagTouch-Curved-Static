@@ -1,0 +1,538 @@
+{
+  "all": {
+    "states": 4281,
+    "maximum_sensor_vector_uT": 42378.91366583775,
+    "limiting_norm": [
+      [
+        "training",
+        "training_lower_sidewall_040_F3.000_S3.000",
+        "training_lower_sidewall_040",
+        "lower_sidewall",
+        3
+      ],
+      4
+    ],
+    "minimum_signed_count_headroom": 10711.663387722132,
+    "digital_min_uT": 16088.918408358642,
+    "digital_label": [
+      [
+        "test",
+        "test_cap_interior_05_F3.000_S3.000",
+        "test_cap_interior_05",
+        "cap_interior",
+        3
+      ],
+      13,
+      0
+    ],
+    "axis_maximum_absolute_uT": [
+      33127.115591641355,
+      10867.334718625034,
+      42373.94414017258
+    ],
+    "axis_low_uT": [
+      -33086.02408495965,
+      -10855.407477479277,
+      -42373.94414017258
+    ],
+    "axis_high_uT": [
+      33127.115591641355,
+      10867.334718625034,
+      42304.410000486496
+    ],
+    "digital_exceeding_states": 0,
+    "analog_onset_exceeding_states": 0,
+    "J_norm_T": 1.179832036145507,
+    "J_digital_T": 1.4856721788485021,
+    "digital_J_label": [
+      [
+        "test",
+        "test_cap_interior_05_F3.000_S3.000",
+        "test_cap_interior_05",
+        "cap_interior",
+        3
+      ],
+      13,
+      0
+    ],
+    "norm_room_uT": 7621.0863341622535,
+    "offset_radius_uT": 7621.0863341622535,
+    "loaded_no_change": 0,
+    "loaded_at_most_one_code": 1,
+    "strongest_abs_code_min_p05_median_max": [
+      1.0,
+      5.0,
+      66.0,
+      1276.0
+    ]
+  },
+  "training": {
+    "states": 3281,
+    "maximum_sensor_vector_uT": 42378.91366583775,
+    "limiting_norm": [
+      [
+        "training",
+        "training_lower_sidewall_040_F3.000_S3.000",
+        "training_lower_sidewall_040",
+        "lower_sidewall",
+        3
+      ],
+      4
+    ],
+    "minimum_signed_count_headroom": 10729.031655195067,
+    "digital_min_uT": 16115.005546102992,
+    "digital_label": [
+      [
+        "training",
+        "training_cap_interior_050_F3.000_S3.000",
+        "training_cap_interior_050",
+        "cap_interior",
+        3
+      ],
+      13,
+      0
+    ],
+    "axis_maximum_absolute_uT": [
+      33101.02845389701,
+      10867.334718625034,
+      42373.94414017258
+    ],
+    "axis_low_uT": [
+      -33086.02408495965,
+      -10855.407477479277,
+      -42373.94414017258
+    ],
+    "axis_high_uT": [
+      33101.02845389701,
+      10867.334718625034,
+      41429.64046916541
+    ],
+    "digital_exceeding_states": 0,
+    "analog_onset_exceeding_states": 0,
+    "J_norm_T": 1.179832036145507,
+    "J_digital_T": 1.4868430468421219,
+    "digital_J_label": [
+      [
+        "training",
+        "training_cap_interior_050_F3.000_S3.000",
+        "training_cap_interior_050",
+        "cap_interior",
+        3
+      ],
+      13,
+      0
+    ],
+    "norm_room_uT": 7621.0863341622535,
+    "offset_radius_uT": 7621.0863341622535,
+    "loaded_no_change": 0,
+    "loaded_at_most_one_code": 1,
+    "strongest_abs_code_min_p05_median_max": [
+      1.0,
+      5.0,
+      63.0,
+      1276.0
+    ]
+  },
+  "development": {
+    "states": 401,
+    "maximum_sensor_vector_uT": 41688.13470065092,
+    "limiting_norm": [
+      [
+        "development",
+        "development_lower_sidewall_02_F3.000_S3.000",
+        "development_lower_sidewall_02",
+        "lower_sidewall",
+        3
+      ],
+      3
+    ],
+    "minimum_signed_count_headroom": 10811.776093996214,
+    "digital_min_uT": 16239.287693182312,
+    "digital_label": [
+      [
+        "development",
+        "development_cap_interior_02_F3.000_S3.000",
+        "development_cap_interior_02",
+        "cap_interior",
+        3
+      ],
+      13,
+      0
+    ],
+    "axis_maximum_absolute_uT": [
+      32976.74630681769,
+      10783.26608696912,
+      41668.3445922682
+    ],
+    "axis_low_uT": [
+      -32955.09504249481,
+      -10783.26608696912,
+      -41156.96504102471
+    ],
+    "axis_high_uT": [
+      32976.74630681769,
+      10385.831001628561,
+      41668.3445922682
+    ],
+    "digital_exceeding_states": 0,
+    "analog_onset_exceeding_states": 0,
+    "J_norm_T": 1.1993820390150318,
+    "J_digital_T": 1.4924466332151443,
+    "digital_J_label": [
+      [
+        "development",
+        "development_cap_interior_02_F3.000_S3.000",
+        "development_cap_interior_02",
+        "cap_interior",
+        3
+      ],
+      13,
+      0
+    ],
+    "norm_room_uT": 8311.865299349083,
+    "offset_radius_uT": 8311.865299349083,
+    "loaded_no_change": 0,
+    "loaded_at_most_one_code": 0,
+    "strongest_abs_code_min_p05_median_max": [
+      2.0,
+      5.950000000000003,
+      83.0,
+      1253.0
+    ]
+  },
+  "test": {
+    "states": 601,
+    "maximum_sensor_vector_uT": 42322.923117671315,
+    "limiting_norm": [
+      [
+        "test",
+        "test_lower_sidewall_013_F3.000_S3.000",
+        "test_lower_sidewall_013",
+        "lower_sidewall",
+        3
+      ],
+      2
+    ],
+    "minimum_signed_count_headroom": 10711.663387722132,
+    "digital_min_uT": 16088.918408358642,
+    "digital_label": [
+      [
+        "test",
+        "test_cap_interior_05_F3.000_S3.000",
+        "test_cap_interior_05",
+        "cap_interior",
+        3
+      ],
+      13,
+      0
+    ],
+    "axis_maximum_absolute_uT": [
+      33127.115591641355,
+      10404.107376067315,
+      42315.8418155067
+    ],
+    "axis_low_uT": [
+      -32875.25986473243,
+      -10392.32494728129,
+      -42315.8418155067
+    ],
+    "axis_high_uT": [
+      33127.115591641355,
+      10404.107376067315,
+      42304.410000486496
+    ],
+    "digital_exceeding_states": 0,
+    "analog_onset_exceeding_states": 0,
+    "J_norm_T": 1.181392879243807,
+    "J_digital_T": 1.4856721788485021,
+    "digital_J_label": [
+      [
+        "test",
+        "test_cap_interior_05_F3.000_S3.000",
+        "test_cap_interior_05",
+        "cap_interior",
+        3
+      ],
+      13,
+      0
+    ],
+    "norm_room_uT": 7677.076882328685,
+    "offset_radius_uT": 7677.076882328685,
+    "loaded_no_change": 0,
+    "loaded_at_most_one_code": 0,
+    "strongest_abs_code_min_p05_median_max": [
+      2.0,
+      5.0,
+      74.5,
+      1271.0
+    ]
+  },
+  "load0": {
+    "states": 1070,
+    "maximum_sensor_vector_uT": 39920.57192089471,
+    "limiting_norm": [
+      [
+        "training",
+        "training_lower_sidewall_040_F0.100_S0.500",
+        "training_lower_sidewall_040",
+        "lower_sidewall",
+        0
+      ],
+      4
+    ],
+    "minimum_signed_count_headroom": 11383.26114373279,
+    "digital_min_uT": 17097.65823788665,
+    "digital_label": [
+      [
+        "training",
+        "training_cap_interior_050_F0.100_S0.500",
+        "training_cap_interior_050",
+        "cap_interior",
+        0
+      ],
+      13,
+      0
+    ],
+    "axis_maximum_absolute_uT": [
+      32118.375762113348,
+      10279.319499077865,
+      39920.55709425964
+    ],
+    "axis_low_uT": [
+      -32114.99154550838,
+      -10261.390010972287,
+      -39920.55709425964
+    ],
+    "axis_high_uT": [
+      32118.375762113348,
+      10279.319499077865,
+      39913.90261181378
+    ],
+    "digital_exceeding_states": 0,
+    "analog_onset_exceeding_states": 0,
+    "J_norm_T": 1.2524870660440024,
+    "J_digital_T": 1.5323325925483116,
+    "digital_J_label": [
+      [
+        "training",
+        "training_cap_interior_050_F0.100_S0.500",
+        "training_cap_interior_050",
+        "cap_interior",
+        0
+      ],
+      13,
+      0
+    ],
+    "norm_room_uT": 10079.428079105288,
+    "offset_radius_uT": 10079.428079105288,
+    "loaded_no_change": 0,
+    "loaded_at_most_one_code": 1,
+    "strongest_abs_code_min_p05_median_max": [
+      1.0,
+      2.450000000000003,
+      12.0,
+      83.0
+    ]
+  },
+  "load1": {
+    "states": 1070,
+    "maximum_sensor_vector_uT": 40349.81848533523,
+    "limiting_norm": [
+      [
+        "training",
+        "training_lower_sidewall_040_F0.400_S1.500",
+        "training_lower_sidewall_040",
+        "lower_sidewall",
+        1
+      ],
+      4
+    ],
+    "minimum_signed_count_headroom": 11267.26680440236,
+    "digital_min_uT": 16923.434740212342,
+    "digital_label": [
+      [
+        "training",
+        "training_cap_interior_050_F0.400_S1.500",
+        "training_cap_interior_050",
+        "cap_interior",
+        1
+      ],
+      13,
+      0
+    ],
+    "axis_maximum_absolute_uT": [
+      32292.599259787654,
+      10375.57395401675,
+      40349.58328462292
+    ],
+    "axis_low_uT": [
+      -32268.908646176416,
+      -10355.817680087943,
+      -40349.58328462292
+    ],
+    "axis_high_uT": [
+      32292.599259787654,
+      10375.57395401675,
+      40329.473395221656
+    ],
+    "digital_exceeding_states": 0,
+    "analog_onset_exceeding_states": 0,
+    "J_norm_T": 1.2391629473667158,
+    "J_digital_T": 1.524065424528593,
+    "digital_J_label": [
+      [
+        "training",
+        "training_cap_interior_050_F0.400_S1.500",
+        "training_cap_interior_050",
+        "cap_interior",
+        1
+      ],
+      13,
+      0
+    ],
+    "norm_room_uT": 9650.181514664771,
+    "offset_radius_uT": 9650.181514664771,
+    "loaded_no_change": 0,
+    "loaded_at_most_one_code": 0,
+    "strongest_abs_code_min_p05_median_max": [
+      5.0,
+      10.0,
+      46.0,
+      274.0
+    ]
+  },
+  "load2": {
+    "states": 1070,
+    "maximum_sensor_vector_uT": 40615.40797871618,
+    "limiting_norm": [
+      [
+        "training",
+        "training_lower_sidewall_040_F1.000_S3.000",
+        "training_lower_sidewall_040",
+        "lower_sidewall",
+        2
+      ],
+      4
+    ],
+    "minimum_signed_count_headroom": 11196.360440039687,
+    "digital_min_uT": 16816.93338093961,
+    "digital_label": [
+      [
+        "test",
+        "test_cap_interior_05_F1.000_S3.000",
+        "test_cap_interior_05",
+        "cap_interior",
+        2
+      ],
+      13,
+      0
+    ],
+    "axis_maximum_absolute_uT": [
+      32399.100619060388,
+      10445.217246956117,
+      40614.91147130133
+    ],
+    "axis_low_uT": [
+      -32389.318221821763,
+      -10429.118733876909,
+      -40614.91147130133
+    ],
+    "axis_high_uT": [
+      32399.100619060388,
+      10445.217246956117,
+      40592.41008737837
+    ],
+    "digital_exceeding_states": 0,
+    "analog_onset_exceeding_states": 0,
+    "J_norm_T": 1.23105989791366,
+    "J_digital_T": 1.5190555620252684,
+    "digital_J_label": [
+      [
+        "test",
+        "test_cap_interior_05_F1.000_S3.000",
+        "test_cap_interior_05",
+        "cap_interior",
+        2
+      ],
+      13,
+      0
+    ],
+    "norm_room_uT": 9384.592021283817,
+    "offset_radius_uT": 9384.592021283817,
+    "loaded_no_change": 0,
+    "loaded_at_most_one_code": 0,
+    "strongest_abs_code_min_p05_median_max": [
+      9.0,
+      27.0,
+      95.0,
+      422.0
+    ]
+  },
+  "load3": {
+    "states": 1070,
+    "maximum_sensor_vector_uT": 42378.91366583775,
+    "limiting_norm": [
+      [
+        "training",
+        "training_lower_sidewall_040_F3.000_S3.000",
+        "training_lower_sidewall_040",
+        "lower_sidewall",
+        3
+      ],
+      4
+    ],
+    "minimum_signed_count_headroom": 10711.663387722132,
+    "digital_min_uT": 16088.918408358642,
+    "digital_label": [
+      [
+        "test",
+        "test_cap_interior_05_F3.000_S3.000",
+        "test_cap_interior_05",
+        "cap_interior",
+        3
+      ],
+      13,
+      0
+    ],
+    "axis_maximum_absolute_uT": [
+      33127.115591641355,
+      10867.334718625034,
+      42373.94414017258
+    ],
+    "axis_low_uT": [
+      -33086.02408495965,
+      -10855.407477479277,
+      -42373.94414017258
+    ],
+    "axis_high_uT": [
+      33127.115591641355,
+      10867.334718625034,
+      42304.410000486496
+    ],
+    "digital_exceeding_states": 0,
+    "analog_onset_exceeding_states": 0,
+    "J_norm_T": 1.179832036145507,
+    "J_digital_T": 1.4856721788485021,
+    "digital_J_label": [
+      [
+        "test",
+        "test_cap_interior_05_F3.000_S3.000",
+        "test_cap_interior_05",
+        "cap_interior",
+        3
+      ],
+      13,
+      0
+    ],
+    "norm_room_uT": 7621.0863341622535,
+    "offset_radius_uT": 7621.0863341622535,
+    "loaded_no_change": 0,
+    "loaded_at_most_one_code": 0,
+    "strongest_abs_code_min_p05_median_max": [
+      25.0,
+      80.45,
+      283.5,
+      1276.0
+    ]
+  }
+}

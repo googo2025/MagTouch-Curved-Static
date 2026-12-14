@@ -1,0 +1,19 @@
+# Supporting comparisons
+
+These directories contain numerical controls and diagnostics. The main estimator uses [the four-profile data](../data) and [the fitted inverse](../models/inverse). Use [scores.csv](../results/tables/scores.csv) for its primary test denominators. A local mesh check, a model ablation and a repeated noise window serve different purposes.
+
+| Question | Files | How to interpret them |
+|---|---|---|
+| What does each channel measure? | [coordinates](coordinates), [axes](axes), [range](range), [envelope](envelope) | Positions, local axes, polarity, normalized fields and absolute field range. Bare package bounds do not guarantee complete board clearance |
+| How is the traction applied? | [footprint](footprint), [traction](traction), [force_components](force_components), [width](width) | Pressure spread, projected force, mesh order and fixed-force comparisons. Additional widths are local sensitivity checks |
+| How stable is the solution? | [mesh](mesh), [mesh_predictions](mesh_predictions), [reference](reference), [trace](trace), [grid_transfer](grid_transfer) | Different discretizations and independent checks at representative locations. Inspect both physical observables and changes in estimates |
+| How do displacement and rotation affect the readout? | [motion](motion), [response](response), [adjoint](adjoint), [derivatives](derivatives), [timing](timing) | Rigid motion components, local linearization, warm and cold costs at matched conditions. Reuse of a factorization is distinct from full preparation |
+| What changes with orientation? | [gravity](gravity), [orientation](orientation), [orientation_noise](orientation_noise) | Baseline and loaded comparisons for the modeled support. These data are separate from the main spatial evaluation |
+| How well do physical and approximate inverses perform? | [physical](physical), [matched_inverse](matched_inverse), [bounded_time](bounded_time), [matched_timing](matched_timing), [reach](reach), [inference_cost](inference_cost) | Twenty selected queries for the bounded nonlinear comparison. The full 600-state evaluation is in the parent results folder |
+| How were neural and spatial alternatives evaluated? | [development_networks](development_networks), [development_layouts](development_layouts), [anchor_sensitivity](anchor_sensitivity), [layout_propagation](layout_propagation), [discrimination](discrimination) | Training and development selection, error propagation and regional coverage. Consult the coverage masks before comparing layouts |
+| How sensitive is the response to force and width? | [transfer](transfer), [scale](scale), [scale_reference](scale_reference), [depth_scale](depth_scale), [contact_a](contact_a), [contact_b](contact_b) | Fixed-width transfer, paired depth ratios and additional contact profiles. These checks do not add independent test positions |
+| What changes with sensor distance and sampling? | [distance](distance), [sampling](sampling), [acquisition](acquisition), [noisy_controls](noisy_controls), [weak_signal](weak_signal), [repeat_noise](repeat_noise) | Conditional range, noise and quantization, paired neural predictions, low-signal diagnostics and a second random stream |
+
+NPZ arrays use named keys. With NumPy, open each file using `allow_pickle=False` and inspect `archive.files` and the array shapes. MATLAB-style single indexing is not used. The anchor arrays use zero-based indices. Where multiple methods or seeds share a target, compare their errors on the same rows.
+
+In the acquisition controls, `legacy_difference_once` means one synthetic perturbation directly on a differential signal. `conditional_N16_exact_baseline_diagnostic` uses an exact zero. Neither setting defines the primary adaptive result. The release includes all five readout controls, including the single-reading and quantization-only conditions.

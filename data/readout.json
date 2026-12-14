@@ -1,0 +1,36 @@
+{
+  "gain": 0,
+  "resolution_XYZ": [
+    1,
+    1,
+    1
+  ],
+  "HALLCONF": "0xC",
+  "temperature_compensation": false,
+  "temperature_C": 25,
+  "quantum_uT": [
+    1.502,
+    1.502,
+    2.42
+  ],
+  "polarization_T": 1.0,
+  "analog_onset_uT": 50000.0,
+  "transferred_axis_sigma_uT": [
+    5.540688925787168,
+    5.571983701887463,
+    9.495896090840164
+  ],
+  "legacy_quantum_uT": [
+    0.161,
+    0.161,
+    0.294
+  ],
+  "sessions": 32,
+  "context_sha256": "e7a2c1dce1e2733450070096e36d7a10427a251b7449e3875d254024ff327381",
+  "readout_sd_uT": [
+    5.557434122177298,
+    5.588635130700475,
+    9.521180226283233
+  ],
+  "cutoff": 28.886688698624333
+}

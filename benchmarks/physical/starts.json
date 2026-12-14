@@ -1,0 +1,362 @@
+[
+  {
+    "query_id": "TEST_inverse_001",
+    "initial_surface_xyz_mm": [
+      15.523540388386724,
+      12.610301099106483,
+      9.978176598979415
+    ],
+    "outward_normal": [
+      0.7761770194193363,
+      0.6305150549553241,
+      0.0
+    ],
+    "initial_condition_index_from_field": 0,
+    "initializer_weighted_squared_residual": 5.700434579148597e-05,
+    "true_position_given_to_initializer": false,
+    "true_condition_given_to_initializer": false,
+    "target_reference_xyz_in_query_recipe": false
+  },
+  {
+    "query_id": "TEST_inverse_002",
+    "initial_surface_xyz_mm": [
+      15.655472956033618,
+      12.446130584358336,
+      10.048625326890232
+    ],
+    "outward_normal": [
+      0.7827736478016809,
+      0.6223065292179168,
+      0.0
+    ],
+    "initial_condition_index_from_field": 1,
+    "initializer_weighted_squared_residual": 0.0010358050664514532,
+    "true_position_given_to_initializer": false,
+    "true_condition_given_to_initializer": false,
+    "target_reference_xyz_in_query_recipe": false
+  },
+  {
+    "query_id": "TEST_inverse_003",
+    "initial_surface_xyz_mm": [
+      16.24498238852092,
+      11.666213918690378,
+      8.93910873910645
+    ],
+    "outward_normal": [
+      0.812249119426046,
+      0.5833106959345189,
+      0.0
+    ],
+    "initial_condition_index_from_field": 2,
+    "initializer_weighted_squared_residual": 0.008820963841271548,
+    "true_position_given_to_initializer": false,
+    "true_condition_given_to_initializer": false,
+    "target_reference_xyz_in_query_recipe": false
+  },
+  {
+    "query_id": "TEST_inverse_004",
+    "initial_surface_xyz_mm": [
+      16.227708082473058,
+      11.690230553331213,
+      8.940120561228024
+    ],
+    "outward_normal": [
+      0.8113854041236529,
+      0.5845115276665607,
+      0.0
+    ],
+    "initial_condition_index_from_field": 3,
+    "initializer_weighted_squared_residual": 0.08028535312870953,
+    "true_position_given_to_initializer": false,
+    "true_condition_given_to_initializer": false,
+    "target_reference_xyz_in_query_recipe": false
+  },
+  {
+    "query_id": "TEST_inverse_005",
+    "initial_surface_xyz_mm": [
+      14.408543484671554,
+      13.870611906124724,
+      38.44014578860166
+    ],
+    "outward_normal": [
+      0.7204271742335777,
+      0.6935305953062362,
+      0.0
+    ],
+    "initial_condition_index_from_field": 0,
+    "initializer_weighted_squared_residual": 0.027840688901239207,
+    "true_position_given_to_initializer": false,
+    "true_condition_given_to_initializer": false,
+    "target_reference_xyz_in_query_recipe": false
+  },
+  {
+    "query_id": "TEST_inverse_006",
+    "initial_surface_xyz_mm": [
+      15.579328147221139,
+      12.541313108331327,
+      42.02007836386711
+    ],
+    "outward_normal": [
+      0.7789664073610569,
+      0.6270656554165663,
+      0.0
+    ],
+    "initial_condition_index_from_field": 0,
+    "initializer_weighted_squared_residual": 0.09062114961956433,
+    "true_position_given_to_initializer": false,
+    "true_condition_given_to_initializer": false,
+    "target_reference_xyz_in_query_recipe": false
+  },
+  {
+    "query_id": "TEST_inverse_007",
+    "initial_surface_xyz_mm": [
+      12.068038603489521,
+      15.948744284886088,
+      45.97617079964727
+    ],
+    "outward_normal": [
+      0.6034019301744761,
+      0.7974372142443044,
+      0.0
+    ],
+    "initial_condition_index_from_field": 2,
+    "initializer_weighted_squared_residual": 0.08151733042783661,
+    "true_position_given_to_initializer": false,
+    "true_condition_given_to_initializer": false,
+    "target_reference_xyz_in_query_recipe": false
+  },
+  {
+    "query_id": "TEST_inverse_008",
+    "initial_surface_xyz_mm": [
+      12.11047642625523,
+      15.916543617541981,
+      46.03205982346323
+    ],
+    "outward_normal": [
+      0.6055238213127615,
+      0.795827180877099,
+      0.0
+    ],
+    "initial_condition_index_from_field": 3,
+    "initializer_weighted_squared_residual": 0.5787466245189298,
+    "true_position_given_to_initializer": false,
+    "true_condition_given_to_initializer": false,
+    "target_reference_xyz_in_query_recipe": false
+  },
+  {
+    "query_id": "TEST_inverse_009",
+    "initial_surface_xyz_mm": [
+      -15.04753655568226,
+      13.174659145701117,
+      89.96788325924756
+    ],
+    "outward_normal": [
+      -0.752376827784113,
+      0.6587329572850559,
+      0.0
+    ],
+    "initial_condition_index_from_field": 0,
+    "initializer_weighted_squared_residual": 0.005221179212557832,
+    "true_position_given_to_initializer": false,
+    "true_condition_given_to_initializer": false,
+    "target_reference_xyz_in_query_recipe": false
+  },
+  {
+    "query_id": "TEST_inverse_010",
+    "initial_surface_xyz_mm": [
+      -15.885917274380308,
+      12.150622714558514,
+      92.93433230505698
+    ],
+    "outward_normal": [
+      -0.7942958637190154,
+      0.6075311357279257,
+      0.0
+    ],
+    "initial_condition_index_from_field": 0,
+    "initializer_weighted_squared_residual": 0.04369574373129571,
+    "true_position_given_to_initializer": false,
+    "true_condition_given_to_initializer": false,
+    "target_reference_xyz_in_query_recipe": false
+  },
+  {
+    "query_id": "TEST_inverse_011",
+    "initial_surface_xyz_mm": [
+      -16.905459301694897,
+      10.686694802357621,
+      92.94493338916119
+    ],
+    "outward_normal": [
+      -0.8452729650847448,
+      0.5343347401178811,
+      0.0
+    ],
+    "initial_condition_index_from_field": 2,
+    "initializer_weighted_squared_residual": 0.09558852828860195,
+    "true_position_given_to_initializer": false,
+    "true_condition_given_to_initializer": false,
+    "target_reference_xyz_in_query_recipe": false
+  },
+  {
+    "query_id": "TEST_inverse_012",
+    "initial_surface_xyz_mm": [
+      -16.897051281737,
+      10.699984017854884,
+      92.89640435254108
+    ],
+    "outward_normal": [
+      -0.8448525640868499,
+      0.5349992008927442,
+      0.0
+    ],
+    "initial_condition_index_from_field": 3,
+    "initializer_weighted_squared_residual": 0.8751424860387395,
+    "true_position_given_to_initializer": false,
+    "true_condition_given_to_initializer": false,
+    "target_reference_xyz_in_query_recipe": false
+  },
+  {
+    "query_id": "TEST_inverse_013",
+    "initial_surface_xyz_mm": [
+      13.894611051092253,
+      13.268553408246479,
+      105.55745213127165
+    ],
+    "outward_normal": [
+      0.6947305525546127,
+      0.663427670412324,
+      0.27787260656358226
+    ],
+    "initial_condition_index_from_field": 0,
+    "initializer_weighted_squared_residual": 0.01636378221802435,
+    "true_position_given_to_initializer": false,
+    "true_condition_given_to_initializer": false,
+    "target_reference_xyz_in_query_recipe": false
+  },
+  {
+    "query_id": "TEST_inverse_014",
+    "initial_surface_xyz_mm": [
+      8.30421413204149,
+      18.03964513161858,
+      102.36880374334228
+    ],
+    "outward_normal": [
+      0.41521070660207454,
+      0.901982256580929,
+      0.11844018716711417
+    ],
+    "initial_condition_index_from_field": 1,
+    "initializer_weighted_squared_residual": 0.12744274049469545,
+    "true_position_given_to_initializer": false,
+    "true_condition_given_to_initializer": false,
+    "target_reference_xyz_in_query_recipe": false
+  },
+  {
+    "query_id": "TEST_inverse_015",
+    "initial_surface_xyz_mm": [
+      8.852729293166961,
+      17.13950132606915,
+      105.27888987909176
+    ],
+    "outward_normal": [
+      0.44263646465834805,
+      0.8569750663034575,
+      0.2639444939545882
+    ],
+    "initial_condition_index_from_field": 2,
+    "initializer_weighted_squared_residual": 0.3323263653541229,
+    "true_position_given_to_initializer": false,
+    "true_condition_given_to_initializer": false,
+    "target_reference_xyz_in_query_recipe": false
+  },
+  {
+    "query_id": "TEST_inverse_016",
+    "initial_surface_xyz_mm": [
+      8.960371326762408,
+      17.03669868141321,
+      105.42795023238676
+    ],
+    "outward_normal": [
+      0.44801856633812037,
+      0.8518349340706605,
+      0.27139751161933817
+    ],
+    "initial_condition_index_from_field": 3,
+    "initializer_weighted_squared_residual": 3.779263465317705,
+    "true_position_given_to_initializer": false,
+    "true_condition_given_to_initializer": false,
+    "target_reference_xyz_in_query_recipe": false
+  },
+  {
+    "query_id": "TEST_inverse_017",
+    "initial_surface_xyz_mm": [
+      -11.703641057854892,
+      15.282527101038719,
+      105.42854965851012
+    ],
+    "outward_normal": [
+      -0.5851820528927446,
+      0.7641263550519359,
+      0.27142748292550606
+    ],
+    "initial_condition_index_from_field": 0,
+    "initializer_weighted_squared_residual": 0.012114136460926265,
+    "true_position_given_to_initializer": false,
+    "true_condition_given_to_initializer": false,
+    "target_reference_xyz_in_query_recipe": false
+  },
+  {
+    "query_id": "TEST_inverse_018",
+    "initial_surface_xyz_mm": [
+      -12.435186929964624,
+      8.366204099709872,
+      113.24283787482256
+    ],
+    "outward_normal": [
+      -0.6217593464982311,
+      0.41831020498549354,
+      0.6621418937411276
+    ],
+    "initial_condition_index_from_field": 1,
+    "initializer_weighted_squared_residual": 0.20665625348909705,
+    "true_position_given_to_initializer": false,
+    "true_condition_given_to_initializer": false,
+    "target_reference_xyz_in_query_recipe": false
+  },
+  {
+    "query_id": "TEST_inverse_019",
+    "initial_surface_xyz_mm": [
+      -12.543323889507173,
+      9.151175830564183,
+      112.60638753652356
+    ],
+    "outward_normal": [
+      -0.6271661944753587,
+      0.4575587915282092,
+      0.6303193768261779
+    ],
+    "initial_condition_index_from_field": 2,
+    "initializer_weighted_squared_residual": 0.2771113422006537,
+    "true_position_given_to_initializer": false,
+    "true_condition_given_to_initializer": false,
+    "target_reference_xyz_in_query_recipe": false
+  },
+  {
+    "query_id": "TEST_inverse_020",
+    "initial_surface_xyz_mm": [
+      -12.528114605904493,
+      9.03861090221658,
+      112.70235637114838
+    ],
+    "outward_normal": [
+      -0.6264057302952247,
+      0.45193054511082914,
+      0.6351178185574192
+    ],
+    "initial_condition_index_from_field": 3,
+    "initializer_weighted_squared_residual": 2.633106846107748,
+    "true_position_given_to_initializer": false,
+    "true_condition_given_to_initializer": false,
+    "target_reference_xyz_in_query_recipe": false
+  }
+]

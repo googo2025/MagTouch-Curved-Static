@@ -1,0 +1,12 @@
+{
+  "surface_xyz": {
+    "architecture": "parameter_matched",
+    "preprocessing": "unit_norm",
+    "three_seed_mean_DEV_score_mm": 3.9049447231556194
+  },
+  "normal_indentation_xyz": {
+    "architecture": "parameter_matched",
+    "preprocessing": "unit_norm",
+    "three_seed_mean_DEV_score_mm": 4.390335117896613
+  }
+}

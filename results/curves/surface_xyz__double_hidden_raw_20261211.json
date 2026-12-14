@@ -1,0 +1,3137 @@
+{
+  "best": {
+    "step": 550,
+    "train_weighted_scaled_MSE": 0.021397116696392632,
+    "dev_score_mm": 14.017621585198532,
+    "per_region_mean_of_position_means_mm": {
+      "lower_sidewall": 15.625322998989713,
+      "middle_sidewall": 13.676753096054522,
+      "seam_sidewall": 12.651944030614331,
+      "seam_cap": 14.058840742449965,
+      "cap_interior": 14.075247057884132
+    },
+    "dev_pooled_p95_mm": 37.903775260842366
+  },
+  "history": [
+    {
+      "step": 50,
+      "train_weighted_scaled_MSE": 0.17281332471102503,
+      "dev_score_mm": 25.97331276524768,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 27.839449802376237,
+        "middle_sidewall": 20.446229420987798,
+        "seam_sidewall": 23.652906387392214,
+        "seam_cap": 25.51578657857637,
+        "cap_interior": 32.41219163690578
+      },
+      "dev_pooled_p95_mm": 54.83878954738827
+    },
+    {
+      "step": 100,
+      "train_weighted_scaled_MSE": 0.1165820699867488,
+      "dev_score_mm": 20.28449989382691,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 22.167402476440394,
+        "middle_sidewall": 15.774154831783022,
+        "seam_sidewall": 19.281712784438366,
+        "seam_cap": 19.884131015552395,
+        "cap_interior": 24.31509836092038
+      },
+      "dev_pooled_p95_mm": 47.551305050427395
+    },
+    {
+      "step": 150,
+      "train_weighted_scaled_MSE": 0.08508278270066016,
+      "dev_score_mm": 17.69344882338438,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 19.296186586196534,
+        "middle_sidewall": 14.29624622365798,
+        "seam_sidewall": 16.482536938858004,
+        "seam_cap": 18.246491004960816,
+        "cap_interior": 20.14578336324857
+      },
+      "dev_pooled_p95_mm": 44.08606949798851
+    },
+    {
+      "step": 200,
+      "train_weighted_scaled_MSE": 0.06599506536734442,
+      "dev_score_mm": 16.310392529262515,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 18.420224260485572,
+        "middle_sidewall": 13.482609310177804,
+        "seam_sidewall": 14.986251135031145,
+        "seam_cap": 16.671996246328355,
+        "cap_interior": 17.990881694289698
+      },
+      "dev_pooled_p95_mm": 41.780196232291615
+    },
+    {
+      "step": 250,
+      "train_weighted_scaled_MSE": 0.05303358723727322,
+      "dev_score_mm": 15.756078562380662,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 18.164928114059443,
+        "middle_sidewall": 13.98386499979355,
+        "seam_sidewall": 14.096563163369918,
+        "seam_cap": 15.412302128035131,
+        "cap_interior": 17.122734406645275
+      },
+      "dev_pooled_p95_mm": 42.08177500122934
+    },
+    {
+      "step": 300,
+      "train_weighted_scaled_MSE": 0.04370633700338326,
+      "dev_score_mm": 15.25863063449449,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 17.54832631987285,
+        "middle_sidewall": 13.695816910466869,
+        "seam_sidewall": 13.631757114172425,
+        "seam_cap": 15.17776825832922,
+        "cap_interior": 16.2394845696311
+      },
+      "dev_pooled_p95_mm": 41.57439743227386
+    },
+    {
+      "step": 350,
+      "train_weighted_scaled_MSE": 0.036827452127168044,
+      "dev_score_mm": 14.817424919566907,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.813790544780108,
+        "middle_sidewall": 13.592868409983733,
+        "seam_sidewall": 13.304075809758974,
+        "seam_cap": 15.238584923982732,
+        "cap_interior": 15.137804909328995
+      },
+      "dev_pooled_p95_mm": 38.86585862737825
+    },
+    {
+      "step": 400,
+      "train_weighted_scaled_MSE": 0.03161237370795,
+      "dev_score_mm": 14.572602423607375,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.24566150850869,
+        "middle_sidewall": 13.711036203118379,
+        "seam_sidewall": 12.955402650304148,
+        "seam_cap": 15.382073986772372,
+        "cap_interior": 14.56883776933328
+      },
+      "dev_pooled_p95_mm": 37.77621663867458
+    },
+    {
+      "step": 450,
+      "train_weighted_scaled_MSE": 0.027492467395910814,
+      "dev_score_mm": 14.312102694667848,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.442519085544316,
+        "middle_sidewall": 13.81096035637501,
+        "seam_sidewall": 12.904730763481027,
+        "seam_cap": 15.16987338775713,
+        "cap_interior": 14.232429880181765
+      },
+      "dev_pooled_p95_mm": 38.24000219222142
+    },
+    {
+      "step": 500,
+      "train_weighted_scaled_MSE": 0.024144334718597036,
+      "dev_score_mm": 14.115246762638375,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.279561470541683,
+        "middle_sidewall": 13.778574255206493,
+        "seam_sidewall": 12.799243387591895,
+        "seam_cap": 14.636422633488731,
+        "cap_interior": 14.082432066363063
+      },
+      "dev_pooled_p95_mm": 36.71231994374047
+    },
+    {
+      "step": 550,
+      "train_weighted_scaled_MSE": 0.021397116696392632,
+      "dev_score_mm": 14.017621585198532,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.625322998989713,
+        "middle_sidewall": 13.676753096054522,
+        "seam_sidewall": 12.651944030614331,
+        "seam_cap": 14.058840742449965,
+        "cap_interior": 14.075247057884132
+      },
+      "dev_pooled_p95_mm": 37.903775260842366
+    },
+    {
+      "step": 600,
+      "train_weighted_scaled_MSE": 0.019181968994214916,
+      "dev_score_mm": 14.091495586693185,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.941209465692955,
+        "middle_sidewall": 13.546643910962285,
+        "seam_sidewall": 12.736100918481396,
+        "seam_cap": 13.728969316601896,
+        "cap_interior": 14.504554321727394
+      },
+      "dev_pooled_p95_mm": 40.07079055476978
+    },
+    {
+      "step": 650,
+      "train_weighted_scaled_MSE": 0.01735352517094996,
+      "dev_score_mm": 14.190667014881592,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.131509789478194,
+        "middle_sidewall": 13.512392183160975,
+        "seam_sidewall": 12.908969629408727,
+        "seam_cap": 13.43071024179292,
+        "cap_interior": 14.969753230567132
+      },
+      "dev_pooled_p95_mm": 39.79424293705066
+    },
+    {
+      "step": 700,
+      "train_weighted_scaled_MSE": 0.015825477220324832,
+      "dev_score_mm": 14.259479878805598,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.24531581994716,
+        "middle_sidewall": 13.350153050161648,
+        "seam_sidewall": 13.02934989291488,
+        "seam_cap": 13.191508929642987,
+        "cap_interior": 15.48107170136133
+      },
+      "dev_pooled_p95_mm": 39.75153580927747
+    },
+    {
+      "step": 750,
+      "train_weighted_scaled_MSE": 0.01453938973214018,
+      "dev_score_mm": 14.32598766530457,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.397411005562862,
+        "middle_sidewall": 13.137396984543532,
+        "seam_sidewall": 13.16911599990313,
+        "seam_cap": 13.062228354508179,
+        "cap_interior": 15.863785982005144
+      },
+      "dev_pooled_p95_mm": 39.34717427102418
+    },
+    {
+      "step": 800,
+      "train_weighted_scaled_MSE": 0.013442340512514543,
+      "dev_score_mm": 14.39890430508819,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.400831326239484,
+        "middle_sidewall": 13.020733288976398,
+        "seam_sidewall": 13.310599395453574,
+        "seam_cap": 13.025227862477417,
+        "cap_interior": 16.237129652294065
+      },
+      "dev_pooled_p95_mm": 40.782939820055155
+    },
+    {
+      "step": 850,
+      "train_weighted_scaled_MSE": 0.012500506999988626,
+      "dev_score_mm": 14.440651148179649,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.256280481349968,
+        "middle_sidewall": 12.987032609270816,
+        "seam_sidewall": 13.365680463792467,
+        "seam_cap": 13.075019468315773,
+        "cap_interior": 16.519242718169224
+      },
+      "dev_pooled_p95_mm": 40.68004336931112
+    },
+    {
+      "step": 900,
+      "train_weighted_scaled_MSE": 0.01167248479292827,
+      "dev_score_mm": 14.502893442916099,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.15700601438839,
+        "middle_sidewall": 12.759301063668927,
+        "seam_sidewall": 13.512708798619048,
+        "seam_cap": 13.158210739217989,
+        "cap_interior": 16.927240598686147
+      },
+      "dev_pooled_p95_mm": 40.55463001273595
+    },
+    {
+      "step": 950,
+      "train_weighted_scaled_MSE": 0.010946894559368361,
+      "dev_score_mm": 14.555943895244818,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.172964892688807,
+        "middle_sidewall": 12.668811806225715,
+        "seam_sidewall": 13.553913388111022,
+        "seam_cap": 13.180135488743598,
+        "cap_interior": 17.203893900454943
+      },
+      "dev_pooled_p95_mm": 40.78987947823381
+    },
+    {
+      "step": 1000,
+      "train_weighted_scaled_MSE": 0.010302024578605325,
+      "dev_score_mm": 14.601714706838402,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.250098491872237,
+        "middle_sidewall": 12.571000066869553,
+        "seam_sidewall": 13.54884082280476,
+        "seam_cap": 13.150083346706301,
+        "cap_interior": 17.488550805939163
+      },
+      "dev_pooled_p95_mm": 42.755692276532415
+    },
+    {
+      "step": 1050,
+      "train_weighted_scaled_MSE": 0.009724488572108258,
+      "dev_score_mm": 14.604481609616403,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.22434578524489,
+        "middle_sidewall": 12.431606294713047,
+        "seam_sidewall": 13.489770573189753,
+        "seam_cap": 13.11789573848155,
+        "cap_interior": 17.758789656452784
+      },
+      "dev_pooled_p95_mm": 43.06370676478587
+    },
+    {
+      "step": 1100,
+      "train_weighted_scaled_MSE": 0.009228780834009291,
+      "dev_score_mm": 14.569373126825798,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.191675512555854,
+        "middle_sidewall": 12.242394686868147,
+        "seam_sidewall": 13.328372024122306,
+        "seam_cap": 13.119412677370828,
+        "cap_interior": 17.965010733211855
+      },
+      "dev_pooled_p95_mm": 43.4400287345434
+    },
+    {
+      "step": 1150,
+      "train_weighted_scaled_MSE": 0.008738098645448094,
+      "dev_score_mm": 14.623183225928212,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.14105978810156,
+        "middle_sidewall": 12.067457186913002,
+        "seam_sidewall": 13.236774515382013,
+        "seam_cap": 13.296490647518322,
+        "cap_interior": 18.374133991726172
+      },
+      "dev_pooled_p95_mm": 43.64167871907889
+    },
+    {
+      "step": 1200,
+      "train_weighted_scaled_MSE": 0.00831724745178218,
+      "dev_score_mm": 14.665218089003242,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.10071149070455,
+        "middle_sidewall": 11.823065215946196,
+        "seam_sidewall": 13.102785705310714,
+        "seam_cap": 13.536944533950239,
+        "cap_interior": 18.7625834991045
+      },
+      "dev_pooled_p95_mm": 44.66060068076697
+    },
+    {
+      "step": 1250,
+      "train_weighted_scaled_MSE": 0.007938601183377688,
+      "dev_score_mm": 14.76117277801058,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.036118715002196,
+        "middle_sidewall": 11.679874136773353,
+        "seam_sidewall": 13.042935002338632,
+        "seam_cap": 13.865812801795377,
+        "cap_interior": 19.18112323414335
+      },
+      "dev_pooled_p95_mm": 44.617135763325265
+    },
+    {
+      "step": 1300,
+      "train_weighted_scaled_MSE": 0.007585587387172277,
+      "dev_score_mm": 14.830801538222564,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.9456219301086,
+        "middle_sidewall": 11.462071439667469,
+        "seam_sidewall": 12.998376059068722,
+        "seam_cap": 14.197778195130997,
+        "cap_interior": 19.550160067137046
+      },
+      "dev_pooled_p95_mm": 44.88449114836078
+    },
+    {
+      "step": 1350,
+      "train_weighted_scaled_MSE": 0.007263773294775897,
+      "dev_score_mm": 14.924530877593876,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.812944815301327,
+        "middle_sidewall": 11.345900707467212,
+        "seam_sidewall": 13.012667490957478,
+        "seam_cap": 14.512485274283787,
+        "cap_interior": 19.938656099959577
+      },
+      "dev_pooled_p95_mm": 46.168890581434844
+    },
+    {
+      "step": 1400,
+      "train_weighted_scaled_MSE": 0.006968961453870319,
+      "dev_score_mm": 15.049421912316518,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.6750193995763,
+        "middle_sidewall": 11.319264568485197,
+        "seam_sidewall": 13.049533653641848,
+        "seam_cap": 14.769994703542114,
+        "cap_interior": 20.433297236337133
+      },
+      "dev_pooled_p95_mm": 47.61785324676281
+    },
+    {
+      "step": 1450,
+      "train_weighted_scaled_MSE": 0.006696091439256063,
+      "dev_score_mm": 15.18547833785048,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.54205176967208,
+        "middle_sidewall": 11.332091486762728,
+        "seam_sidewall": 13.104061081252997,
+        "seam_cap": 14.976150864396155,
+        "cap_interior": 20.973036487168443
+      },
+      "dev_pooled_p95_mm": 49.01667972855002
+    },
+    {
+      "step": 1500,
+      "train_weighted_scaled_MSE": 0.006446516365347638,
+      "dev_score_mm": 15.399169262777733,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.409184911790836,
+        "middle_sidewall": 11.389896999691349,
+        "seam_sidewall": 13.148594649815887,
+        "seam_cap": 15.125895548247021,
+        "cap_interior": 21.922274204343577
+      },
+      "dev_pooled_p95_mm": 50.388225246857694
+    },
+    {
+      "step": 1550,
+      "train_weighted_scaled_MSE": 0.0062204398252758974,
+      "dev_score_mm": 15.510066567107254,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.251392166769458,
+        "middle_sidewall": 11.389674555776205,
+        "seam_sidewall": 13.227181953274908,
+        "seam_cap": 15.213027619068864,
+        "cap_interior": 22.469056540646825
+      },
+      "dev_pooled_p95_mm": 50.107004394220986
+    },
+    {
+      "step": 1600,
+      "train_weighted_scaled_MSE": 0.006002628840333406,
+      "dev_score_mm": 15.605338590730593,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.16784907118342,
+        "middle_sidewall": 11.545638966582873,
+        "seam_sidewall": 13.174124989796022,
+        "seam_cap": 15.264658462937982,
+        "cap_interior": 22.874421463152675
+      },
+      "dev_pooled_p95_mm": 50.388790036800636
+    },
+    {
+      "step": 1650,
+      "train_weighted_scaled_MSE": 0.005804949600172555,
+      "dev_score_mm": 15.689451603717055,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.052608964325685,
+        "middle_sidewall": 11.644412604879943,
+        "seam_sidewall": 13.163952531031637,
+        "seam_cap": 15.29442598256107,
+        "cap_interior": 23.29185793578694
+      },
+      "dev_pooled_p95_mm": 50.830330977340275
+    },
+    {
+      "step": 1700,
+      "train_weighted_scaled_MSE": 0.005625074647007343,
+      "dev_score_mm": 15.729937214088057,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.941673697913307,
+        "middle_sidewall": 11.76859678792275,
+        "seam_sidewall": 13.109623960925143,
+        "seam_cap": 15.279035444946292,
+        "cap_interior": 23.550756178732794
+      },
+      "dev_pooled_p95_mm": 50.96631411748266
+    },
+    {
+      "step": 1750,
+      "train_weighted_scaled_MSE": 0.005448362628561354,
+      "dev_score_mm": 15.780656234620693,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.737711213300383,
+        "middle_sidewall": 11.91066406808864,
+        "seam_sidewall": 13.151448748637108,
+        "seam_cap": 15.268346559499516,
+        "cap_interior": 23.835110583577823
+      },
+      "dev_pooled_p95_mm": 51.08511368545366
+    },
+    {
+      "step": 1800,
+      "train_weighted_scaled_MSE": 0.005311427186461333,
+      "dev_score_mm": 15.796429396313503,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.549917701070848,
+        "middle_sidewall": 11.978548247735581,
+        "seam_sidewall": 13.194186372179544,
+        "seam_cap": 15.236206171307227,
+        "cap_interior": 24.02328848927431
+      },
+      "dev_pooled_p95_mm": 51.16415619813685
+    },
+    {
+      "step": 1850,
+      "train_weighted_scaled_MSE": 0.005136255923718967,
+      "dev_score_mm": 15.822289409823828,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.447572791245147,
+        "middle_sidewall": 12.188005337932937,
+        "seam_sidewall": 13.169744076672279,
+        "seam_cap": 15.156703384472507,
+        "cap_interior": 24.149421458796265
+      },
+      "dev_pooled_p95_mm": 51.49832337572019
+    },
+    {
+      "step": 1900,
+      "train_weighted_scaled_MSE": 0.005031135340759728,
+      "dev_score_mm": 15.885530530368793,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.39379477129593,
+        "middle_sidewall": 12.418141764218285,
+        "seam_sidewall": 13.16693364768226,
+        "seam_cap": 15.158000603387222,
+        "cap_interior": 24.29078186526027
+      },
+      "dev_pooled_p95_mm": 51.85511164317502
+    },
+    {
+      "step": 1950,
+      "train_weighted_scaled_MSE": 0.00485975150983813,
+      "dev_score_mm": 15.916615556573007,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.35822576232763,
+        "middle_sidewall": 12.436860440564121,
+        "seam_sidewall": 13.25798932483977,
+        "seam_cap": 15.07325968461699,
+        "cap_interior": 24.456742570516514
+      },
+      "dev_pooled_p95_mm": 52.29104587818422
+    },
+    {
+      "step": 2000,
+      "train_weighted_scaled_MSE": 0.004734533321711686,
+      "dev_score_mm": 15.981252985575747,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.348547389826743,
+        "middle_sidewall": 12.56002683577071,
+        "seam_sidewall": 13.356611926896923,
+        "seam_cap": 15.035399876244341,
+        "cap_interior": 24.605678899140017
+      },
+      "dev_pooled_p95_mm": 52.74704842908969
+    },
+    {
+      "step": 2050,
+      "train_weighted_scaled_MSE": 0.004612159937575257,
+      "dev_score_mm": 15.99982533787593,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.392184686396002,
+        "middle_sidewall": 12.689080448517494,
+        "seam_sidewall": 13.341275471318829,
+        "seam_cap": 14.960185287258678,
+        "cap_interior": 24.61640079588865
+      },
+      "dev_pooled_p95_mm": 52.82899650434992
+    },
+    {
+      "step": 2100,
+      "train_weighted_scaled_MSE": 0.004599419862008791,
+      "dev_score_mm": 15.994224501803194,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.405076085901092,
+        "middle_sidewall": 12.594120355302733,
+        "seam_sidewall": 13.489116430555868,
+        "seam_cap": 14.826614508821336,
+        "cap_interior": 24.656195128434952
+      },
+      "dev_pooled_p95_mm": 52.58153356350085
+    },
+    {
+      "step": 2150,
+      "train_weighted_scaled_MSE": 0.004386480140074457,
+      "dev_score_mm": 16.05535835443472,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.410395345913836,
+        "middle_sidewall": 12.933922614798472,
+        "seam_sidewall": 13.404249845692297,
+        "seam_cap": 14.816165172391745,
+        "cap_interior": 24.71205879337723
+      },
+      "dev_pooled_p95_mm": 53.42748762042185
+    },
+    {
+      "step": 2200,
+      "train_weighted_scaled_MSE": 0.004283738406812101,
+      "dev_score_mm": 16.070132140006677,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.423548831711395,
+        "middle_sidewall": 13.004894944065622,
+        "seam_sidewall": 13.430535577069193,
+        "seam_cap": 14.729414172209033,
+        "cap_interior": 24.762267174978142
+      },
+      "dev_pooled_p95_mm": 55.35526874543664
+    },
+    {
+      "step": 2250,
+      "train_weighted_scaled_MSE": 0.0041828207854131836,
+      "dev_score_mm": 16.082948252150956,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.438587155212412,
+        "middle_sidewall": 13.086916930641843,
+        "seam_sidewall": 13.44997890028188,
+        "seam_cap": 14.643066252571355,
+        "cap_interior": 24.79619202204729
+      },
+      "dev_pooled_p95_mm": 57.20408037732064
+    },
+    {
+      "step": 2300,
+      "train_weighted_scaled_MSE": 0.004096663534526783,
+      "dev_score_mm": 16.08868092735179,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.48744924133015,
+        "middle_sidewall": 13.140142262795738,
+        "seam_sidewall": 13.424918148229414,
+        "seam_cap": 14.592061734087277,
+        "cap_interior": 24.79883325031637
+      },
+      "dev_pooled_p95_mm": 58.29957081909285
+    },
+    {
+      "step": 2350,
+      "train_weighted_scaled_MSE": 0.004004676853374666,
+      "dev_score_mm": 16.174754006846193,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.469245058332467,
+        "middle_sidewall": 13.292084953152429,
+        "seam_sidewall": 13.55704944843445,
+        "seam_cap": 14.590700906389472,
+        "cap_interior": 24.96468966792215
+      },
+      "dev_pooled_p95_mm": 58.53096436535851
+    },
+    {
+      "step": 2400,
+      "train_weighted_scaled_MSE": 0.0038997109586446127,
+      "dev_score_mm": 16.19039482961746,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.605192014580648,
+        "middle_sidewall": 13.420128954336557,
+        "seam_sidewall": 13.454276268178301,
+        "seam_cap": 14.556638004881716,
+        "cap_interior": 24.915738906110075
+      },
+      "dev_pooled_p95_mm": 57.95089813906031
+    },
+    {
+      "step": 2450,
+      "train_weighted_scaled_MSE": 0.003813867062163549,
+      "dev_score_mm": 16.23841765438003,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.684936611337516,
+        "middle_sidewall": 13.5075806148628,
+        "seam_sidewall": 13.477018145028973,
+        "seam_cap": 14.570040667528659,
+        "cap_interior": 24.952512233142205
+      },
+      "dev_pooled_p95_mm": 57.50740618713354
+    },
+    {
+      "step": 2500,
+      "train_weighted_scaled_MSE": 0.0037277837004538864,
+      "dev_score_mm": 16.2968722717114,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.755559174509454,
+        "middle_sidewall": 13.624479744006425,
+        "seam_sidewall": 13.508897235778969,
+        "seam_cap": 14.602550381654316,
+        "cap_interior": 24.99287482260783
+      },
+      "dev_pooled_p95_mm": 57.01678775098839
+    },
+    {
+      "step": 2550,
+      "train_weighted_scaled_MSE": 0.003654614018249725,
+      "dev_score_mm": 16.328568967680866,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.847466337495595,
+        "middle_sidewall": 13.7149728742532,
+        "seam_sidewall": 13.440063257620574,
+        "seam_cap": 14.691928878135252,
+        "cap_interior": 24.948413490899718
+      },
+      "dev_pooled_p95_mm": 55.37439376741572
+    },
+    {
+      "step": 2600,
+      "train_weighted_scaled_MSE": 0.003587775988476678,
+      "dev_score_mm": 16.377579049532773,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.877978195970334,
+        "middle_sidewall": 13.877710441748542,
+        "seam_sidewall": 13.411932632386282,
+        "seam_cap": 14.786297216531205,
+        "cap_interior": 24.933976761027502
+      },
+      "dev_pooled_p95_mm": 54.83990651912664
+    },
+    {
+      "step": 2650,
+      "train_weighted_scaled_MSE": 0.0034765644187300057,
+      "dev_score_mm": 16.405757652356357,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.810890804352288,
+        "middle_sidewall": 13.915534733119092,
+        "seam_sidewall": 13.485753734351993,
+        "seam_cap": 14.848858185517793,
+        "cap_interior": 24.967750804440623
+      },
+      "dev_pooled_p95_mm": 55.031913451379985
+    },
+    {
+      "step": 2700,
+      "train_weighted_scaled_MSE": 0.0034006262886766754,
+      "dev_score_mm": 16.439455969588362,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.750684440899715,
+        "middle_sidewall": 14.028226899569868,
+        "seam_sidewall": 13.507039010035859,
+        "seam_cap": 14.941299265690713,
+        "cap_interior": 24.970030231745653
+      },
+      "dev_pooled_p95_mm": 54.90535195330402
+    },
+    {
+      "step": 2750,
+      "train_weighted_scaled_MSE": 0.00334608474054625,
+      "dev_score_mm": 16.459594553387966,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.726172620568414,
+        "middle_sidewall": 14.114217467666142,
+        "seam_sidewall": 13.514323527619002,
+        "seam_cap": 15.018847257508309,
+        "cap_interior": 24.92441189357796
+      },
+      "dev_pooled_p95_mm": 57.94820770538144
+    },
+    {
+      "step": 2800,
+      "train_weighted_scaled_MSE": 0.003254035050965705,
+      "dev_score_mm": 16.502364045557265,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.738985703842758,
+        "middle_sidewall": 14.272992420418253,
+        "seam_sidewall": 13.531997472887607,
+        "seam_cap": 15.07913218395844,
+        "cap_interior": 24.888712446679275
+      },
+      "dev_pooled_p95_mm": 57.82735569797786
+    },
+    {
+      "step": 2850,
+      "train_weighted_scaled_MSE": 0.003186432087895002,
+      "dev_score_mm": 16.569971698957126,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.811165637441286,
+        "middle_sidewall": 14.45373825328522,
+        "seam_sidewall": 13.572520408727106,
+        "seam_cap": 15.162048255395195,
+        "cap_interior": 24.850385939936817
+      },
+      "dev_pooled_p95_mm": 57.18176089327873
+    },
+    {
+      "step": 2900,
+      "train_weighted_scaled_MSE": 0.0031294856307500195,
+      "dev_score_mm": 16.625157947743546,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.904331253249268,
+        "middle_sidewall": 14.682342845661505,
+        "seam_sidewall": 13.536651396894651,
+        "seam_cap": 15.23766725726389,
+        "cap_interior": 24.764796985648417
+      },
+      "dev_pooled_p95_mm": 56.312302196496454
+    },
+    {
+      "step": 2950,
+      "train_weighted_scaled_MSE": 0.0030640941103467385,
+      "dev_score_mm": 16.69154442403167,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.971126606312264,
+        "middle_sidewall": 14.82457858937217,
+        "seam_sidewall": 13.614210444301253,
+        "seam_cap": 15.304073476511642,
+        "cap_interior": 24.74373300366102
+      },
+      "dev_pooled_p95_mm": 57.104623984558756
+    },
+    {
+      "step": 3000,
+      "train_weighted_scaled_MSE": 0.0030337270975966777,
+      "dev_score_mm": 16.740425123431528,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.031649436239912,
+        "middle_sidewall": 14.979154585335019,
+        "seam_sidewall": 13.640566461335236,
+        "seam_cap": 15.359650119669464,
+        "cap_interior": 24.691105014578003
+      },
+      "dev_pooled_p95_mm": 59.53240658355944
+    },
+    {
+      "step": 3050,
+      "train_weighted_scaled_MSE": 0.0029631054207577383,
+      "dev_score_mm": 16.80147592646525,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.078909454335108,
+        "middle_sidewall": 15.143437808151257,
+        "seam_sidewall": 13.622453499854993,
+        "seam_cap": 15.494286510380524,
+        "cap_interior": 24.66829235960438
+      },
+      "dev_pooled_p95_mm": 60.621751719142374
+    },
+    {
+      "step": 3100,
+      "train_weighted_scaled_MSE": 0.002885094576194474,
+      "dev_score_mm": 16.818892186071217,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.171133537190126,
+        "middle_sidewall": 15.169787717331307,
+        "seam_sidewall": 13.684201261583151,
+        "seam_cap": 15.478286112914693,
+        "cap_interior": 24.591052301336816
+      },
+      "dev_pooled_p95_mm": 60.04150698098435
+    },
+    {
+      "step": 3150,
+      "train_weighted_scaled_MSE": 0.002827681171112618,
+      "dev_score_mm": 16.836047678483457,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.231546280743526,
+        "middle_sidewall": 15.236386057397349,
+        "seam_sidewall": 13.707831685705935,
+        "seam_cap": 15.494279043599127,
+        "cap_interior": 24.510195324971345
+      },
+      "dev_pooled_p95_mm": 59.55961926551237
+    },
+    {
+      "step": 3200,
+      "train_weighted_scaled_MSE": 0.002784000447694545,
+      "dev_score_mm": 16.83738215676325,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.320096371518844,
+        "middle_sidewall": 15.316539218774874,
+        "seam_sidewall": 13.664827211862862,
+        "seam_cap": 15.522511950627578,
+        "cap_interior": 24.362936031032103
+      },
+      "dev_pooled_p95_mm": 58.858944320436564
+    },
+    {
+      "step": 3250,
+      "train_weighted_scaled_MSE": 0.0027254247946097653,
+      "dev_score_mm": 16.850265252145327,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.357471002659008,
+        "middle_sidewall": 15.38561659340994,
+        "seam_sidewall": 13.672173243784528,
+        "seam_cap": 15.587170357404059,
+        "cap_interior": 24.248895063469092
+      },
+      "dev_pooled_p95_mm": 58.28678203389016
+    },
+    {
+      "step": 3300,
+      "train_weighted_scaled_MSE": 0.002677752796093688,
+      "dev_score_mm": 16.857235196808308,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.399160921797892,
+        "middle_sidewall": 15.442509087906078,
+        "seam_sidewall": 13.697792134168575,
+        "seam_cap": 15.643989034146125,
+        "cap_interior": 24.102724806022866
+      },
+      "dev_pooled_p95_mm": 57.54477616998676
+    },
+    {
+      "step": 3350,
+      "train_weighted_scaled_MSE": 0.002647168426275845,
+      "dev_score_mm": 16.857370710247128,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.460903514420142,
+        "middle_sidewall": 15.510283086690553,
+        "seam_sidewall": 13.700228916444441,
+        "seam_cap": 15.681610747929223,
+        "cap_interior": 23.933827285751274
+      },
+      "dev_pooled_p95_mm": 56.96468753649128
+    },
+    {
+      "step": 3400,
+      "train_weighted_scaled_MSE": 0.002587542764097212,
+      "dev_score_mm": 16.849740134731096,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.528989018041031,
+        "middle_sidewall": 15.555806553368498,
+        "seam_sidewall": 13.694925202853852,
+        "seam_cap": 15.724470381661652,
+        "cap_interior": 23.744509517730446
+      },
+      "dev_pooled_p95_mm": 56.14099729422835
+    },
+    {
+      "step": 3450,
+      "train_weighted_scaled_MSE": 0.0025445220471980302,
+      "dev_score_mm": 16.855819929607208,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.57750874329966,
+        "middle_sidewall": 15.608609838787444,
+        "seam_sidewall": 13.742506198786813,
+        "seam_cap": 15.748101975385831,
+        "cap_interior": 23.602372891776294
+      },
+      "dev_pooled_p95_mm": 55.82569831863477
+    },
+    {
+      "step": 3500,
+      "train_weighted_scaled_MSE": 0.0025155848654993622,
+      "dev_score_mm": 16.84948490699267,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.691673775175039,
+        "middle_sidewall": 15.697905654040321,
+        "seam_sidewall": 13.700579089781147,
+        "seam_cap": 15.728690173840594,
+        "cap_interior": 23.42857584212627
+      },
+      "dev_pooled_p95_mm": 55.99117069217965
+    },
+    {
+      "step": 3550,
+      "train_weighted_scaled_MSE": 0.002458069023739539,
+      "dev_score_mm": 16.85621472501282,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.70055956981482,
+        "middle_sidewall": 15.785687140400196,
+        "seam_sidewall": 13.694936543286426,
+        "seam_cap": 15.820700430930069,
+        "cap_interior": 23.279189940632595
+      },
+      "dev_pooled_p95_mm": 56.066454195055094
+    },
+    {
+      "step": 3600,
+      "train_weighted_scaled_MSE": 0.0024242241454633727,
+      "dev_score_mm": 16.83135758868911,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.780469302441665,
+        "middle_sidewall": 15.849799145587047,
+        "seam_sidewall": 13.645418808492781,
+        "seam_cap": 15.79757767641659,
+        "cap_interior": 23.08352301050745
+      },
+      "dev_pooled_p95_mm": 55.91064344612313
+    },
+    {
+      "step": 3650,
+      "train_weighted_scaled_MSE": 0.0024446556150470766,
+      "dev_score_mm": 16.88293581938982,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.87129668174589,
+        "middle_sidewall": 16.063004748727717,
+        "seam_sidewall": 13.623448948982096,
+        "seam_cap": 15.82525057072869,
+        "cap_interior": 23.031678146764698
+      },
+      "dev_pooled_p95_mm": 55.52432978427051
+    },
+    {
+      "step": 3700,
+      "train_weighted_scaled_MSE": 0.0023427087857806513,
+      "dev_score_mm": 16.849105180131644,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.809940642782,
+        "middle_sidewall": 16.05921664244554,
+        "seam_sidewall": 13.643732664795076,
+        "seam_cap": 15.824764260763777,
+        "cap_interior": 22.907871689871822
+      },
+      "dev_pooled_p95_mm": 55.42667097587947
+    },
+    {
+      "step": 3750,
+      "train_weighted_scaled_MSE": 0.002314375193946935,
+      "dev_score_mm": 16.856918002426216,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.80383667259359,
+        "middle_sidewall": 16.166339410521562,
+        "seam_sidewall": 13.643042927372713,
+        "seam_cap": 15.837130284297624,
+        "cap_interior": 22.834240717345587
+      },
+      "dev_pooled_p95_mm": 55.69247245718108
+    },
+    {
+      "step": 3800,
+      "train_weighted_scaled_MSE": 0.0023495497765767394,
+      "dev_score_mm": 16.823233502247547,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.83722844892281,
+        "middle_sidewall": 16.309452339800124,
+        "seam_sidewall": 13.519327980186532,
+        "seam_cap": 15.785740898114165,
+        "cap_interior": 22.66441784421411
+      },
+      "dev_pooled_p95_mm": 56.69368474876671
+    },
+    {
+      "step": 3850,
+      "train_weighted_scaled_MSE": 0.0022357445982659156,
+      "dev_score_mm": 16.828785003720785,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.77313044941838,
+        "middle_sidewall": 16.37399787999584,
+        "seam_sidewall": 13.561499988247542,
+        "seam_cap": 15.778291800895332,
+        "cap_interior": 22.657004900046832
+      },
+      "dev_pooled_p95_mm": 56.890135308856784
+    },
+    {
+      "step": 3900,
+      "train_weighted_scaled_MSE": 0.002205119615781438,
+      "dev_score_mm": 16.820718382231885,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.715986517100578,
+        "middle_sidewall": 16.465249998727103,
+        "seam_sidewall": 13.551376251868382,
+        "seam_cap": 15.755773516306757,
+        "cap_interior": 22.615205627156612
+      },
+      "dev_pooled_p95_mm": 57.22601398435433
+    },
+    {
+      "step": 3950,
+      "train_weighted_scaled_MSE": 0.0021782273511014596,
+      "dev_score_mm": 16.80831086971449,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.615431380926058,
+        "middle_sidewall": 16.552921643473265,
+        "seam_sidewall": 13.524283750646632,
+        "seam_cap": 15.782530233991356,
+        "cap_interior": 22.566387339535133
+      },
+      "dev_pooled_p95_mm": 57.55536357780118
+    },
+    {
+      "step": 4000,
+      "train_weighted_scaled_MSE": 0.002194290241027562,
+      "dev_score_mm": 16.80490262199195,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.566783856795965,
+        "middle_sidewall": 16.622189953741064,
+        "seam_sidewall": 13.547284668757195,
+        "seam_cap": 15.756752852540592,
+        "cap_interior": 22.531501778124927
+      },
+      "dev_pooled_p95_mm": 57.57986970203058
+    },
+    {
+      "step": 4050,
+      "train_weighted_scaled_MSE": 0.0021115767008074633,
+      "dev_score_mm": 16.75448285761184,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.514444557312865,
+        "middle_sidewall": 16.742489968912317,
+        "seam_sidewall": 13.379701279123628,
+        "seam_cap": 15.779599983022678,
+        "cap_interior": 22.356178499687722
+      },
+      "dev_pooled_p95_mm": 58.116652447700645
+    },
+    {
+      "step": 4100,
+      "train_weighted_scaled_MSE": 0.0020745672031186034,
+      "dev_score_mm": 16.78297034295337,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.42540677428893,
+        "middle_sidewall": 16.829269002002206,
+        "seam_sidewall": 13.407300983997663,
+        "seam_cap": 15.874669874947632,
+        "cap_interior": 22.378205079530407
+      },
+      "dev_pooled_p95_mm": 58.21398415702812
+    },
+    {
+      "step": 4150,
+      "train_weighted_scaled_MSE": 0.0020621708092811238,
+      "dev_score_mm": 16.789221472529835,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.308964519084256,
+        "middle_sidewall": 16.848177404007853,
+        "seam_sidewall": 13.438605349469281,
+        "seam_cap": 15.975190409060904,
+        "cap_interior": 22.37516968102687
+      },
+      "dev_pooled_p95_mm": 58.176635184350786
+    },
+    {
+      "step": 4200,
+      "train_weighted_scaled_MSE": 0.002062427000648562,
+      "dev_score_mm": 16.755847087523215,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.284798517651723,
+        "middle_sidewall": 16.931017542666154,
+        "seam_sidewall": 13.286954956045458,
+        "seam_cap": 16.043496293640352,
+        "cap_interior": 22.23296812761238
+      },
+      "dev_pooled_p95_mm": 55.68528486635326
+    },
+    {
+      "step": 4250,
+      "train_weighted_scaled_MSE": 0.001998996987201638,
+      "dev_score_mm": 16.78849618656638,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.247784906985572,
+        "middle_sidewall": 16.905527433229103,
+        "seam_sidewall": 13.416668623246533,
+        "seam_cap": 16.040227286065193,
+        "cap_interior": 22.33227268330551
+      },
+      "dev_pooled_p95_mm": 52.967366480238944
+    },
+    {
+      "step": 4300,
+      "train_weighted_scaled_MSE": 0.0019548870524273084,
+      "dev_score_mm": 16.767612465541315,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.198062473444612,
+        "middle_sidewall": 16.893110068633952,
+        "seam_sidewall": 13.426291474041989,
+        "seam_cap": 16.03974212605397,
+        "cap_interior": 22.280856185532066
+      },
+      "dev_pooled_p95_mm": 54.354745793324604
+    },
+    {
+      "step": 4350,
+      "train_weighted_scaled_MSE": 0.001928886217864784,
+      "dev_score_mm": 16.777176143651346,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.137777596536774,
+        "middle_sidewall": 16.886568757048856,
+        "seam_sidewall": 13.449236732584078,
+        "seam_cap": 16.09358427662297,
+        "cap_interior": 22.31871335546406
+      },
+      "dev_pooled_p95_mm": 55.74237304587775
+    },
+    {
+      "step": 4400,
+      "train_weighted_scaled_MSE": 0.0019105543486329223,
+      "dev_score_mm": 16.779551426408723,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.131433906128143,
+        "middle_sidewall": 16.890137427418857,
+        "seam_sidewall": 13.449494383614729,
+        "seam_cap": 16.11182892609602,
+        "cap_interior": 22.31486248878586
+      },
+      "dev_pooled_p95_mm": 56.935700315006486
+    },
+    {
+      "step": 4450,
+      "train_weighted_scaled_MSE": 0.0019010341708031251,
+      "dev_score_mm": 16.77428478493535,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.111535789336562,
+        "middle_sidewall": 16.83231199388842,
+        "seam_sidewall": 13.525738327196104,
+        "seam_cap": 16.06116543991575,
+        "cap_interior": 22.340672374339913
+      },
+      "dev_pooled_p95_mm": 57.418137124473596
+    },
+    {
+      "step": 4500,
+      "train_weighted_scaled_MSE": 0.0018491985934403533,
+      "dev_score_mm": 16.773450183858852,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.067331760263718,
+        "middle_sidewall": 16.86932249842574,
+        "seam_sidewall": 13.450816388355515,
+        "seam_cap": 16.077534597462687,
+        "cap_interior": 22.4022456747866
+      },
+      "dev_pooled_p95_mm": 56.60215120053977
+    },
+    {
+      "step": 4550,
+      "train_weighted_scaled_MSE": 0.0018537147287420134,
+      "dev_score_mm": 16.79564366890252,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.981987401919096,
+        "middle_sidewall": 16.824343522936775,
+        "seam_sidewall": 13.543549312642929,
+        "seam_cap": 16.099114293375656,
+        "cap_interior": 22.529223813638147
+      },
+      "dev_pooled_p95_mm": 55.64611536775374
+    },
+    {
+      "step": 4600,
+      "train_weighted_scaled_MSE": 0.0018080162038878154,
+      "dev_score_mm": 16.79529450990243,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.970717294987319,
+        "middle_sidewall": 16.891694767584987,
+        "seam_sidewall": 13.414889919129422,
+        "seam_cap": 16.100787167282142,
+        "cap_interior": 22.59838340052829
+      },
+      "dev_pooled_p95_mm": 55.07183912950243
+    },
+    {
+      "step": 4650,
+      "train_weighted_scaled_MSE": 0.0017786809323196914,
+      "dev_score_mm": 16.789100100175567,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.96161769573518,
+        "middle_sidewall": 16.861034368387102,
+        "seam_sidewall": 13.435325741442274,
+        "seam_cap": 16.048003204590028,
+        "cap_interior": 22.639519490723245
+      },
+      "dev_pooled_p95_mm": 53.862668950443854
+    },
+    {
+      "step": 4700,
+      "train_weighted_scaled_MSE": 0.001767065493303416,
+      "dev_score_mm": 16.80156515226799,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.936058663201937,
+        "middle_sidewall": 16.877695524807216,
+        "seam_sidewall": 13.413991528952986,
+        "seam_cap": 16.025131509699445,
+        "cap_interior": 22.75494853467837
+      },
+      "dev_pooled_p95_mm": 52.974661624446675
+    },
+    {
+      "step": 4750,
+      "train_weighted_scaled_MSE": 0.0017563377878234982,
+      "dev_score_mm": 16.826280061435472,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.927787796547431,
+        "middle_sidewall": 16.927608409658212,
+        "seam_sidewall": 13.381254824115038,
+        "seam_cap": 16.04883458587361,
+        "cap_interior": 22.845914690983072
+      },
+      "dev_pooled_p95_mm": 52.54984343598959
+    },
+    {
+      "step": 4800,
+      "train_weighted_scaled_MSE": 0.00171533395532695,
+      "dev_score_mm": 16.818179131201685,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.882512064607997,
+        "middle_sidewall": 16.873639110437477,
+        "seam_sidewall": 13.389606771923559,
+        "seam_cap": 16.031427007668004,
+        "cap_interior": 22.91371070137138
+      },
+      "dev_pooled_p95_mm": 52.04366461534228
+    },
+    {
+      "step": 4850,
+      "train_weighted_scaled_MSE": 0.0016961350629255392,
+      "dev_score_mm": 16.826906720376837,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.88363261851623,
+        "middle_sidewall": 16.874808245020287,
+        "seam_sidewall": 13.35661419146879,
+        "seam_cap": 16.02165037878131,
+        "cap_interior": 22.997828168097577
+      },
+      "dev_pooled_p95_mm": 51.748229372254734
+    },
+    {
+      "step": 4900,
+      "train_weighted_scaled_MSE": 0.0017356121355292565,
+      "dev_score_mm": 16.816194386260815,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.922027665124043,
+        "middle_sidewall": 16.915035840070505,
+        "seam_sidewall": 13.236699133167434,
+        "seam_cap": 16.00959773771311,
+        "cap_interior": 22.99761155522899
+      },
+      "dev_pooled_p95_mm": 51.32383328083348
+    },
+    {
+      "step": 4950,
+      "train_weighted_scaled_MSE": 0.0017003627441496635,
+      "dev_score_mm": 16.856166398363467,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.846350423450023,
+        "middle_sidewall": 16.87591409726272,
+        "seam_sidewall": 13.304893014064604,
+        "seam_cap": 16.061924196734797,
+        "cap_interior": 23.191750260305202
+      },
+      "dev_pooled_p95_mm": 51.81205511753937
+    },
+    {
+      "step": 5000,
+      "train_weighted_scaled_MSE": 0.0016438342826358907,
+      "dev_score_mm": 16.881613263029788,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.900693612956744,
+        "middle_sidewall": 16.84575658660898,
+        "seam_sidewall": 13.319021154502527,
+        "seam_cap": 16.047546831959473,
+        "cap_interior": 23.295048129121213
+      },
+      "dev_pooled_p95_mm": 51.3398185258131
+    },
+    {
+      "step": 5050,
+      "train_weighted_scaled_MSE": 0.0017144882593507235,
+      "dev_score_mm": 16.936424489798462,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.81760394647904,
+        "middle_sidewall": 16.844935074524965,
+        "seam_sidewall": 13.34275091338896,
+        "seam_cap": 16.18110232813996,
+        "cap_interior": 23.49573018645939
+      },
+      "dev_pooled_p95_mm": 52.25625723662603
+    },
+    {
+      "step": 5100,
+      "train_weighted_scaled_MSE": 0.0016500576484994789,
+      "dev_score_mm": 16.941309736073872,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.956559026767717,
+        "middle_sidewall": 16.801521801086338,
+        "seam_sidewall": 13.3370426792718,
+        "seam_cap": 16.06868910571499,
+        "cap_interior": 23.542736067528523
+      },
+      "dev_pooled_p95_mm": 51.69562348047128
+    },
+    {
+      "step": 5150,
+      "train_weighted_scaled_MSE": 0.001591071741061394,
+      "dev_score_mm": 16.95446206954175,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.935661751788885,
+        "middle_sidewall": 16.827392199944043,
+        "seam_sidewall": 13.287636735399118,
+        "seam_cap": 16.099936178427132,
+        "cap_interior": 23.621683482149574
+      },
+      "dev_pooled_p95_mm": 51.96680510071461
+    },
+    {
+      "step": 5200,
+      "train_weighted_scaled_MSE": 0.001581741809072709,
+      "dev_score_mm": 16.99333987614777,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 14.93336435733423,
+        "middle_sidewall": 16.804109432361166,
+        "seam_sidewall": 13.34974108715845,
+        "seam_cap": 16.119443867407572,
+        "cap_interior": 23.760040636477427
+      },
+      "dev_pooled_p95_mm": 52.2103935058834
+    },
+    {
+      "step": 5250,
+      "train_weighted_scaled_MSE": 0.0017417953428060223,
+      "dev_score_mm": 17.057975643986445,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.117787651211978,
+        "middle_sidewall": 16.7755620634511,
+        "seam_sidewall": 13.407061528243142,
+        "seam_cap": 16.106575644748045,
+        "cap_interior": 23.882891332277953
+      },
+      "dev_pooled_p95_mm": 52.74472428953716
+    },
+    {
+      "step": 5300,
+      "train_weighted_scaled_MSE": 0.0015415276111294986,
+      "dev_score_mm": 17.040738524141194,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.001061166165295,
+        "middle_sidewall": 16.82795103336796,
+        "seam_sidewall": 13.330050615693244,
+        "seam_cap": 16.155808499891442,
+        "cap_interior": 23.888821305588017
+      },
+      "dev_pooled_p95_mm": 52.673142233542755
+    },
+    {
+      "step": 5350,
+      "train_weighted_scaled_MSE": 0.0015234205406453483,
+      "dev_score_mm": 17.07255528109358,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.042771730314646,
+        "middle_sidewall": 16.853862778615444,
+        "seam_sidewall": 13.34742096962474,
+        "seam_cap": 16.172670935134057,
+        "cap_interior": 23.94604999177902
+      },
+      "dev_pooled_p95_mm": 52.544567299777235
+    },
+    {
+      "step": 5400,
+      "train_weighted_scaled_MSE": 0.001526083577774149,
+      "dev_score_mm": 17.070866259532256,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.104569482541056,
+        "middle_sidewall": 16.873813664218144,
+        "seam_sidewall": 13.332586741190337,
+        "seam_cap": 16.152484679526715,
+        "cap_interior": 23.890876730185024
+      },
+      "dev_pooled_p95_mm": 52.81889190641465
+    },
+    {
+      "step": 5450,
+      "train_weighted_scaled_MSE": 0.00152046220701804,
+      "dev_score_mm": 17.123689457319323,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.10691963430165,
+        "middle_sidewall": 16.891355067457198,
+        "seam_sidewall": 13.399584397035508,
+        "seam_cap": 16.202433063184372,
+        "cap_interior": 24.01815512461789
+      },
+      "dev_pooled_p95_mm": 53.184610685872656
+    },
+    {
+      "step": 5500,
+      "train_weighted_scaled_MSE": 0.0014800717061200658,
+      "dev_score_mm": 17.13794251149758,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.1876289922105,
+        "middle_sidewall": 16.86703674967171,
+        "seam_sidewall": 13.393214826324243,
+        "seam_cap": 16.206320837179156,
+        "cap_interior": 24.0355111521023
+      },
+      "dev_pooled_p95_mm": 53.061911186457515
+    },
+    {
+      "step": 5550,
+      "train_weighted_scaled_MSE": 0.0014868501540138543,
+      "dev_score_mm": 17.152088233544347,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.268311999800122,
+        "middle_sidewall": 16.823164645462498,
+        "seam_sidewall": 13.46585223159519,
+        "seam_cap": 16.16071747227286,
+        "cap_interior": 24.042394818591063
+      },
+      "dev_pooled_p95_mm": 52.171150130095825
+    },
+    {
+      "step": 5600,
+      "train_weighted_scaled_MSE": 0.0014526022528139769,
+      "dev_score_mm": 17.16713243000974,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.34835355393567,
+        "middle_sidewall": 16.82566703084778,
+        "seam_sidewall": 13.451520849750057,
+        "seam_cap": 16.19782216752496,
+        "cap_interior": 24.012298547990234
+      },
+      "dev_pooled_p95_mm": 51.224836198866136
+    },
+    {
+      "step": 5650,
+      "train_weighted_scaled_MSE": 0.0014363022856737984,
+      "dev_score_mm": 17.16701424422514,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.402626489600319,
+        "middle_sidewall": 16.82464747109026,
+        "seam_sidewall": 13.444935161272232,
+        "seam_cap": 16.216368977215915,
+        "cap_interior": 23.946493121946975
+      },
+      "dev_pooled_p95_mm": 50.02633936806625
+    },
+    {
+      "step": 5700,
+      "train_weighted_scaled_MSE": 0.0014334316178070596,
+      "dev_score_mm": 17.176900519964686,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.441651639453273,
+        "middle_sidewall": 16.817876836070383,
+        "seam_sidewall": 13.487854071736416,
+        "seam_cap": 16.221780097017884,
+        "cap_interior": 23.915339955545488
+      },
+      "dev_pooled_p95_mm": 50.53388496342975
+    },
+    {
+      "step": 5750,
+      "train_weighted_scaled_MSE": 0.0014099985908493289,
+      "dev_score_mm": 17.176123328434066,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.50459922858614,
+        "middle_sidewall": 16.82507333572293,
+        "seam_sidewall": 13.464366400396912,
+        "seam_cap": 16.22091180403986,
+        "cap_interior": 23.86566587342449
+      },
+      "dev_pooled_p95_mm": 51.348943618961144
+    },
+    {
+      "step": 5800,
+      "train_weighted_scaled_MSE": 0.001404816949211887,
+      "dev_score_mm": 17.19562504248421,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.54193228355599,
+        "middle_sidewall": 16.831179210392087,
+        "seam_sidewall": 13.485623290873786,
+        "seam_cap": 16.21024729970363,
+        "cap_interior": 23.909143127895554
+      },
+      "dev_pooled_p95_mm": 51.561029655618064
+    },
+    {
+      "step": 5850,
+      "train_weighted_scaled_MSE": 0.0014036294108875078,
+      "dev_score_mm": 17.18379484188483,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.64050401282305,
+        "middle_sidewall": 16.863233229303454,
+        "seam_sidewall": 13.419379064289393,
+        "seam_cap": 16.17444052530103,
+        "cap_interior": 23.821417377707217
+      },
+      "dev_pooled_p95_mm": 51.25781921819854
+    },
+    {
+      "step": 5900,
+      "train_weighted_scaled_MSE": 0.0013821692045865967,
+      "dev_score_mm": 17.227317436632013,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.666646143627256,
+        "middle_sidewall": 16.84180390419324,
+        "seam_sidewall": 13.496817005595934,
+        "seam_cap": 16.149893880719695,
+        "cap_interior": 23.98142624902393
+      },
+      "dev_pooled_p95_mm": 51.424719245908015
+    },
+    {
+      "step": 5950,
+      "train_weighted_scaled_MSE": 0.0013655185808625402,
+      "dev_score_mm": 17.241571720702986,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.702198838660584,
+        "middle_sidewall": 16.87664941590885,
+        "seam_sidewall": 13.444401597104308,
+        "seam_cap": 16.158665289782913,
+        "cap_interior": 24.025943462058283
+      },
+      "dev_pooled_p95_mm": 51.56975149513273
+    },
+    {
+      "step": 6000,
+      "train_weighted_scaled_MSE": 0.0013972272160424183,
+      "dev_score_mm": 17.26871023877275,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.710638830499487,
+        "middle_sidewall": 16.879103810427655,
+        "seam_sidewall": 13.471365451455643,
+        "seam_cap": 16.184689160779833,
+        "cap_interior": 24.09775394070114
+      },
+      "dev_pooled_p95_mm": 51.820276293432705
+    },
+    {
+      "step": 6050,
+      "train_weighted_scaled_MSE": 0.001341175224258637,
+      "dev_score_mm": 17.292515885910774,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.794818176971209,
+        "middle_sidewall": 16.95282345479443,
+        "seam_sidewall": 13.411130174663521,
+        "seam_cap": 16.156592933645243,
+        "cap_interior": 24.147214689479476
+      },
+      "dev_pooled_p95_mm": 52.60646457084919
+    },
+    {
+      "step": 6100,
+      "train_weighted_scaled_MSE": 0.0013211383056415168,
+      "dev_score_mm": 17.320816100340398,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.8265219363746,
+        "middle_sidewall": 16.972731374578437,
+        "seam_sidewall": 13.438907716630373,
+        "seam_cap": 16.149964335941156,
+        "cap_interior": 24.215955138177428
+      },
+      "dev_pooled_p95_mm": 52.92945595324309
+    },
+    {
+      "step": 6150,
+      "train_weighted_scaled_MSE": 0.0013110100977699352,
+      "dev_score_mm": 17.333529423351614,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.88789327885495,
+        "middle_sidewall": 16.99117636637723,
+        "seam_sidewall": 13.422823942499885,
+        "seam_cap": 16.123193215299473,
+        "cap_interior": 24.24256031372654
+      },
+      "dev_pooled_p95_mm": 53.10187144801248
+    },
+    {
+      "step": 6200,
+      "train_weighted_scaled_MSE": 0.0013024656708292438,
+      "dev_score_mm": 17.368781022976272,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.92558434560623,
+        "middle_sidewall": 17.044312234771223,
+        "seam_sidewall": 13.414152294489082,
+        "seam_cap": 16.108385928606246,
+        "cap_interior": 24.35147031140857
+      },
+      "dev_pooled_p95_mm": 53.47209161050893
+    },
+    {
+      "step": 6250,
+      "train_weighted_scaled_MSE": 0.0012969388868866144,
+      "dev_score_mm": 17.38214531832237,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.95677836509852,
+        "middle_sidewall": 17.054588079394115,
+        "seam_sidewall": 13.43978841318127,
+        "seam_cap": 16.07987598724544,
+        "cap_interior": 24.379695746692498
+      },
+      "dev_pooled_p95_mm": 53.63799234080129
+    },
+    {
+      "step": 6300,
+      "train_weighted_scaled_MSE": 0.0013810513396571723,
+      "dev_score_mm": 17.37978578214337,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.07188020246611,
+        "middle_sidewall": 16.961882915083205,
+        "seam_sidewall": 13.41618654611123,
+        "seam_cap": 15.953153022370538,
+        "cap_interior": 24.495826224685764
+      },
+      "dev_pooled_p95_mm": 53.9955467597051
+    },
+    {
+      "step": 6350,
+      "train_weighted_scaled_MSE": 0.001264789187706964,
+      "dev_score_mm": 17.41748810558667,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.978025498883701,
+        "middle_sidewall": 17.123849738978876,
+        "seam_sidewall": 13.439004446669845,
+        "seam_cap": 16.04039599286023,
+        "cap_interior": 24.506164850540696
+      },
+      "dev_pooled_p95_mm": 54.223401623800086
+    },
+    {
+      "step": 6400,
+      "train_weighted_scaled_MSE": 0.0012758775056498702,
+      "dev_score_mm": 17.45415286638399,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 15.962606764540457,
+        "middle_sidewall": 17.15306584768916,
+        "seam_sidewall": 13.453225691403764,
+        "seam_cap": 16.05130237412304,
+        "cap_interior": 24.65056365416353
+      },
+      "dev_pooled_p95_mm": 54.874867287978525
+    },
+    {
+      "step": 6450,
+      "train_weighted_scaled_MSE": 0.0012791850594133043,
+      "dev_score_mm": 17.43814453092158,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.006420445050836,
+        "middle_sidewall": 17.19824930114384,
+        "seam_sidewall": 13.38671039206666,
+        "seam_cap": 15.988634400841969,
+        "cap_interior": 24.61070811550459
+      },
+      "dev_pooled_p95_mm": 54.74034183100594
+    },
+    {
+      "step": 6500,
+      "train_weighted_scaled_MSE": 0.001233838201542395,
+      "dev_score_mm": 17.469096061674506,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.00798696726592,
+        "middle_sidewall": 17.254447755882282,
+        "seam_sidewall": 13.485704392559878,
+        "seam_cap": 15.949970990470101,
+        "cap_interior": 24.64737020219434
+      },
+      "dev_pooled_p95_mm": 55.484980487195905
+    },
+    {
+      "step": 6550,
+      "train_weighted_scaled_MSE": 0.0012289084881131767,
+      "dev_score_mm": 17.479404756024785,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.018414089575124,
+        "middle_sidewall": 17.325961263330168,
+        "seam_sidewall": 13.487845301294294,
+        "seam_cap": 15.92118796811927,
+        "cap_interior": 24.643615157805073
+      },
+      "dev_pooled_p95_mm": 55.48165562765691
+    },
+    {
+      "step": 6600,
+      "train_weighted_scaled_MSE": 0.001213440487803776,
+      "dev_score_mm": 17.507486952781562,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.04257928626624,
+        "middle_sidewall": 17.365756344224323,
+        "seam_sidewall": 13.528457685220516,
+        "seam_cap": 15.875305539933626,
+        "cap_interior": 24.725335908263098
+      },
+      "dev_pooled_p95_mm": 56.24925627211179
+    },
+    {
+      "step": 6650,
+      "train_weighted_scaled_MSE": 0.001206527549456967,
+      "dev_score_mm": 17.517624328241645,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.07035103213592,
+        "middle_sidewall": 17.412422219939348,
+        "seam_sidewall": 13.552404600604143,
+        "seam_cap": 15.823833173737714,
+        "cap_interior": 24.729110614791104
+      },
+      "dev_pooled_p95_mm": 56.98100236004984
+    },
+    {
+      "step": 6700,
+      "train_weighted_scaled_MSE": 0.0011985829476320843,
+      "dev_score_mm": 17.524606508680286,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.10342931754473,
+        "middle_sidewall": 17.445101808040896,
+        "seam_sidewall": 13.56093717767159,
+        "seam_cap": 15.779848766220734,
+        "cap_interior": 24.733715473923485
+      },
+      "dev_pooled_p95_mm": 57.31033312645401
+    },
+    {
+      "step": 6750,
+      "train_weighted_scaled_MSE": 0.0011894107274360393,
+      "dev_score_mm": 17.526229438872942,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.157812291305746,
+        "middle_sidewall": 17.459719465735592,
+        "seam_sidewall": 13.609414577163179,
+        "seam_cap": 15.694735892713945,
+        "cap_interior": 24.709464967446255
+      },
+      "dev_pooled_p95_mm": 57.62961833823941
+    },
+    {
+      "step": 6800,
+      "train_weighted_scaled_MSE": 0.0011759518028702056,
+      "dev_score_mm": 17.52325483858953,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.168694095018243,
+        "middle_sidewall": 17.504283472860678,
+        "seam_sidewall": 13.58178484892602,
+        "seam_cap": 15.677977148730983,
+        "cap_interior": 24.683534627411735
+      },
+      "dev_pooled_p95_mm": 57.227637357985024
+    },
+    {
+      "step": 6850,
+      "train_weighted_scaled_MSE": 0.0011655201188601947,
+      "dev_score_mm": 17.527860108893627,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.197945141947514,
+        "middle_sidewall": 17.558970239526484,
+        "seam_sidewall": 13.597957094990324,
+        "seam_cap": 15.630044376318171,
+        "cap_interior": 24.65438369168564
+      },
+      "dev_pooled_p95_mm": 57.49370563907778
+    },
+    {
+      "step": 6900,
+      "train_weighted_scaled_MSE": 0.0011562178035660258,
+      "dev_score_mm": 17.519091072841444,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.235903450538046,
+        "middle_sidewall": 17.585638901324497,
+        "seam_sidewall": 13.59343083231533,
+        "seam_cap": 15.581339084345379,
+        "cap_interior": 24.599143095683978
+      },
+      "dev_pooled_p95_mm": 57.46730929759431
+    },
+    {
+      "step": 6950,
+      "train_weighted_scaled_MSE": 0.0011826360836194826,
+      "dev_score_mm": 17.502110044486862,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.29970003949083,
+        "middle_sidewall": 17.604004827491238,
+        "seam_sidewall": 13.541482810306263,
+        "seam_cap": 15.523638770418312,
+        "cap_interior": 24.54172377472767
+      },
+      "dev_pooled_p95_mm": 57.55368396081628
+    },
+    {
+      "step": 7000,
+      "train_weighted_scaled_MSE": 0.001141905532543977,
+      "dev_score_mm": 17.510072646780046,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.29733078162622,
+        "middle_sidewall": 17.59294041928606,
+        "seam_sidewall": 13.583508020909,
+        "seam_cap": 15.499378121255223,
+        "cap_interior": 24.577205890823723
+      },
+      "dev_pooled_p95_mm": 57.565739170210314
+    },
+    {
+      "step": 7050,
+      "train_weighted_scaled_MSE": 0.0011360515608512642,
+      "dev_score_mm": 17.503508380543206,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.316790660622175,
+        "middle_sidewall": 17.653132140004267,
+        "seam_sidewall": 13.593079886330605,
+        "seam_cap": 15.49865878886133,
+        "cap_interior": 24.455880426897643
+      },
+      "dev_pooled_p95_mm": 57.404506093410774
+    },
+    {
+      "step": 7100,
+      "train_weighted_scaled_MSE": 0.0011218973412388275,
+      "dev_score_mm": 17.479367141625755,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.353285083439356,
+        "middle_sidewall": 17.60072424737995,
+        "seam_sidewall": 13.565475356610506,
+        "seam_cap": 15.431508767957727,
+        "cap_interior": 24.445842252741237
+      },
+      "dev_pooled_p95_mm": 57.067580331755664
+    },
+    {
+      "step": 7150,
+      "train_weighted_scaled_MSE": 0.001113721260692027,
+      "dev_score_mm": 17.47621867077668,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.35546732539704,
+        "middle_sidewall": 17.598500617495894,
+        "seam_sidewall": 13.575498559190034,
+        "seam_cap": 15.437519358931102,
+        "cap_interior": 24.41410749286934
+      },
+      "dev_pooled_p95_mm": 56.695240906165274
+    },
+    {
+      "step": 7200,
+      "train_weighted_scaled_MSE": 0.001121285061892298,
+      "dev_score_mm": 17.45554035658644,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.345002022491567,
+        "middle_sidewall": 17.61312590686761,
+        "seam_sidewall": 13.529201381823722,
+        "seam_cap": 15.460022331570949,
+        "cap_interior": 24.330350140178346
+      },
+      "dev_pooled_p95_mm": 56.55868560151621
+    },
+    {
+      "step": 7250,
+      "train_weighted_scaled_MSE": 0.0011050554227648001,
+      "dev_score_mm": 17.4518018593828,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.34007076548847,
+        "middle_sidewall": 17.59300172668801,
+        "seam_sidewall": 13.557760871464561,
+        "seam_cap": 15.474763203289362,
+        "cap_interior": 24.293412729983608
+      },
+      "dev_pooled_p95_mm": 56.25631055588801
+    },
+    {
+      "step": 7300,
+      "train_weighted_scaled_MSE": 0.0010936673209305753,
+      "dev_score_mm": 17.410285020212577,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.393035150866375,
+        "middle_sidewall": 17.491944516330545,
+        "seam_sidewall": 13.512952419850672,
+        "seam_cap": 15.398337672866074,
+        "cap_interior": 24.25515534114923
+      },
+      "dev_pooled_p95_mm": 56.14080813352291
+    },
+    {
+      "step": 7350,
+      "train_weighted_scaled_MSE": 0.0010900917988114834,
+      "dev_score_mm": 17.40128809946949,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.35084960104312,
+        "middle_sidewall": 17.472591912113465,
+        "seam_sidewall": 13.533558147497114,
+        "seam_cap": 15.446248045813828,
+        "cap_interior": 24.203192790879914
+      },
+      "dev_pooled_p95_mm": 55.947557099182184
+    },
+    {
+      "step": 7400,
+      "train_weighted_scaled_MSE": 0.001072869038532331,
+      "dev_score_mm": 17.377234139562983,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.362375770346727,
+        "middle_sidewall": 17.461544148700682,
+        "seam_sidewall": 13.507399852761717,
+        "seam_cap": 15.441349339376512,
+        "cap_interior": 24.113501586629276
+      },
+      "dev_pooled_p95_mm": 55.48910100424695
+    },
+    {
+      "step": 7450,
+      "train_weighted_scaled_MSE": 0.001065471070992956,
+      "dev_score_mm": 17.35914765737606,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.35610110832048,
+        "middle_sidewall": 17.418946506225,
+        "seam_sidewall": 13.50381656424229,
+        "seam_cap": 15.44145299727673,
+        "cap_interior": 24.07542111081579
+      },
+      "dev_pooled_p95_mm": 54.720383014909004
+    },
+    {
+      "step": 7500,
+      "train_weighted_scaled_MSE": 0.0010651749959752134,
+      "dev_score_mm": 17.34101704332246,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.33705939054522,
+        "middle_sidewall": 17.41734985064415,
+        "seam_sidewall": 13.481930313743566,
+        "seam_cap": 15.471596897272068,
+        "cap_interior": 23.99714876440728
+      },
+      "dev_pooled_p95_mm": 54.0840914751327
+    },
+    {
+      "step": 7550,
+      "train_weighted_scaled_MSE": 0.001048619016721258,
+      "dev_score_mm": 17.321585471009058,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.3339143581782,
+        "middle_sidewall": 17.354312951075322,
+        "seam_sidewall": 13.454194197552075,
+        "seam_cap": 15.463640318366217,
+        "cap_interior": 24.001865529873474
+      },
+      "dev_pooled_p95_mm": 53.13229429602313
+    },
+    {
+      "step": 7600,
+      "train_weighted_scaled_MSE": 0.0010482531464363967,
+      "dev_score_mm": 17.29941491787242,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.339199614134607,
+        "middle_sidewall": 17.319969346259434,
+        "seam_sidewall": 13.42181677410203,
+        "seam_cap": 15.452272858842306,
+        "cap_interior": 23.96381599602371
+      },
+      "dev_pooled_p95_mm": 52.58070261154649
+    },
+    {
+      "step": 7650,
+      "train_weighted_scaled_MSE": 0.0010368740501003751,
+      "dev_score_mm": 17.300708813889706,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.309007004739875,
+        "middle_sidewall": 17.309467885624958,
+        "seam_sidewall": 13.420833633498281,
+        "seam_cap": 15.503378157551676,
+        "cap_interior": 23.960857388033734
+      },
+      "dev_pooled_p95_mm": 52.1648519108001
+    },
+    {
+      "step": 7700,
+      "train_weighted_scaled_MSE": 0.0010279910124352315,
+      "dev_score_mm": 17.29526341448513,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.291389598938743,
+        "middle_sidewall": 17.26229840115254,
+        "seam_sidewall": 13.402309567598426,
+        "seam_cap": 15.534257362082096,
+        "cap_interior": 23.98606214265386
+      },
+      "dev_pooled_p95_mm": 51.959951266821065
+    },
+    {
+      "step": 7750,
+      "train_weighted_scaled_MSE": 0.0010229841417449853,
+      "dev_score_mm": 17.289115616529767,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.26523005500781,
+        "middle_sidewall": 17.27994445331067,
+        "seam_sidewall": 13.367254860036184,
+        "seam_cap": 15.579310841396685,
+        "cap_interior": 23.953837872897488
+      },
+      "dev_pooled_p95_mm": 52.37018708965502
+    },
+    {
+      "step": 7800,
+      "train_weighted_scaled_MSE": 0.0010133328797414123,
+      "dev_score_mm": 17.27551741456643,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.27025008146154,
+        "middle_sidewall": 17.23438104312744,
+        "seam_sidewall": 13.333601153662425,
+        "seam_cap": 15.580658799212594,
+        "cap_interior": 23.958695995368135
+      },
+      "dev_pooled_p95_mm": 52.0505287183031
+    },
+    {
+      "step": 7850,
+      "train_weighted_scaled_MSE": 0.0010183270371929678,
+      "dev_score_mm": 17.26635210009205,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.263254735634668,
+        "middle_sidewall": 17.19598815573999,
+        "seam_sidewall": 13.293512745289188,
+        "seam_cap": 15.605213750260063,
+        "cap_interior": 23.973791113536333
+      },
+      "dev_pooled_p95_mm": 52.12677395009625
+    },
+    {
+      "step": 7900,
+      "train_weighted_scaled_MSE": 0.0010004978473752144,
+      "dev_score_mm": 17.26619750474253,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.244387471075715,
+        "middle_sidewall": 17.184372554094985,
+        "seam_sidewall": 13.297940264106746,
+        "seam_cap": 15.622464790399125,
+        "cap_interior": 23.98182244403607
+      },
+      "dev_pooled_p95_mm": 52.21404577429243
+    },
+    {
+      "step": 7950,
+      "train_weighted_scaled_MSE": 0.0010041021139790979,
+      "dev_score_mm": 17.269141140626775,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.204221866390586,
+        "middle_sidewall": 17.182776350252094,
+        "seam_sidewall": 13.277729090605565,
+        "seam_cap": 15.69222240529084,
+        "cap_interior": 23.98875599059479
+      },
+      "dev_pooled_p95_mm": 52.41846300066823
+    },
+    {
+      "step": 8000,
+      "train_weighted_scaled_MSE": 0.0009867605103815087,
+      "dev_score_mm": 17.259770786801962,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.194024151023175,
+        "middle_sidewall": 17.142041591084002,
+        "seam_sidewall": 13.242790724831234,
+        "seam_cap": 15.690553288267097,
+        "cap_interior": 24.029444178804294
+      },
+      "dev_pooled_p95_mm": 52.34165051418168
+    },
+    {
+      "step": 8050,
+      "train_weighted_scaled_MSE": 0.0009871820480766098,
+      "dev_score_mm": 17.258775424417628,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.16990904416338,
+        "middle_sidewall": 17.124458638282075,
+        "seam_sidewall": 13.223686246837957,
+        "seam_cap": 15.728230773363341,
+        "cap_interior": 24.047592419441397
+      },
+      "dev_pooled_p95_mm": 52.71255549439188
+    },
+    {
+      "step": 8100,
+      "train_weighted_scaled_MSE": 0.0009742991505135584,
+      "dev_score_mm": 17.25397569817112,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.14779665368509,
+        "middle_sidewall": 17.098308093754383,
+        "seam_sidewall": 13.210070349267209,
+        "seam_cap": 15.756825647704185,
+        "cap_interior": 24.056877746444734
+      },
+      "dev_pooled_p95_mm": 52.53629860057161
+    },
+    {
+      "step": 8150,
+      "train_weighted_scaled_MSE": 0.0009705377915710344,
+      "dev_score_mm": 17.245315051584893,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.13883329606289,
+        "middle_sidewall": 17.076715194798254,
+        "seam_sidewall": 13.1820091399646,
+        "seam_cap": 15.773651511212671,
+        "cap_interior": 24.055366115886056
+      },
+      "dev_pooled_p95_mm": 52.514748871244464
+    },
+    {
+      "step": 8200,
+      "train_weighted_scaled_MSE": 0.000967000955673908,
+      "dev_score_mm": 17.267092107970196,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.090416893504347,
+        "middle_sidewall": 17.08630993961412,
+        "seam_sidewall": 13.187711121899037,
+        "seam_cap": 15.860564359312937,
+        "cap_interior": 24.11045822552055
+      },
+      "dev_pooled_p95_mm": 52.9551511293154
+    },
+    {
+      "step": 8250,
+      "train_weighted_scaled_MSE": 0.000956172409892773,
+      "dev_score_mm": 17.254354894037196,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.10527905334917,
+        "middle_sidewall": 17.0406983746198,
+        "seam_sidewall": 13.169288745428464,
+        "seam_cap": 15.850980714784239,
+        "cap_interior": 24.105527582004296
+      },
+      "dev_pooled_p95_mm": 52.701321656344994
+    },
+    {
+      "step": 8300,
+      "train_weighted_scaled_MSE": 0.0009562160193732497,
+      "dev_score_mm": 17.271911255938203,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.075293279817608,
+        "middle_sidewall": 17.05566699771465,
+        "seam_sidewall": 13.175900631025973,
+        "seam_cap": 15.922441138752783,
+        "cap_interior": 24.130254232380015
+      },
+      "dev_pooled_p95_mm": 53.269333148138635
+    },
+    {
+      "step": 8350,
+      "train_weighted_scaled_MSE": 0.0009452217696632603,
+      "dev_score_mm": 17.26906762626504,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.08590825368878,
+        "middle_sidewall": 17.008187623007405,
+        "seam_sidewall": 13.148650715816581,
+        "seam_cap": 15.92290864517741,
+        "cap_interior": 24.17968289363504
+      },
+      "dev_pooled_p95_mm": 52.69594909035058
+    },
+    {
+      "step": 8400,
+      "train_weighted_scaled_MSE": 0.0009394118683776001,
+      "dev_score_mm": 17.277658484296587,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.075273142199567,
+        "middle_sidewall": 17.002785414417552,
+        "seam_sidewall": 13.151169822071978,
+        "seam_cap": 15.957179713937993,
+        "cap_interior": 24.201884328855844
+      },
+      "dev_pooled_p95_mm": 52.70725811970734
+    },
+    {
+      "step": 8450,
+      "train_weighted_scaled_MSE": 0.0009359366414353346,
+      "dev_score_mm": 17.285699577364536,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.067525355081404,
+        "middle_sidewall": 16.982068864500704,
+        "seam_sidewall": 13.154642287869194,
+        "seam_cap": 15.989677687829342,
+        "cap_interior": 24.234583691542046
+      },
+      "dev_pooled_p95_mm": 51.663962048639576
+    },
+    {
+      "step": 8500,
+      "train_weighted_scaled_MSE": 0.0009301467969603895,
+      "dev_score_mm": 17.288845138434812,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.07820522318397,
+        "middle_sidewall": 16.9606113416439,
+        "seam_sidewall": 13.153797758571471,
+        "seam_cap": 15.999031764743663,
+        "cap_interior": 24.252579604031062
+      },
+      "dev_pooled_p95_mm": 51.275458095809256
+    },
+    {
+      "step": 8550,
+      "train_weighted_scaled_MSE": 0.000922793301449283,
+      "dev_score_mm": 17.304210118342485,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.056260450176257,
+        "middle_sidewall": 16.97697459296247,
+        "seam_sidewall": 13.149656671893501,
+        "seam_cap": 16.05641161036448,
+        "cap_interior": 24.281747266315698
+      },
+      "dev_pooled_p95_mm": 51.331648524202016
+    },
+    {
+      "step": 8600,
+      "train_weighted_scaled_MSE": 0.0009173678236712581,
+      "dev_score_mm": 17.31298686280029,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.060625815176003,
+        "middle_sidewall": 16.970833628890123,
+        "seam_sidewall": 13.15928266696984,
+        "seam_cap": 16.081942560106114,
+        "cap_interior": 24.292249642859367
+      },
+      "dev_pooled_p95_mm": 51.51225165812502
+    },
+    {
+      "step": 8650,
+      "train_weighted_scaled_MSE": 0.0009124903762828727,
+      "dev_score_mm": 17.320113017980496,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.068936489845285,
+        "middle_sidewall": 16.96326167506767,
+        "seam_sidewall": 13.164014398840402,
+        "seam_cap": 16.099794564169517,
+        "cap_interior": 24.3045579619796
+      },
+      "dev_pooled_p95_mm": 51.67318321378333
+    },
+    {
+      "step": 8700,
+      "train_weighted_scaled_MSE": 0.0009068051806173687,
+      "dev_score_mm": 17.33082770318702,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.07392610875842,
+        "middle_sidewall": 16.963080914895677,
+        "seam_sidewall": 13.17261695838869,
+        "seam_cap": 16.13283102759914,
+        "cap_interior": 24.31168350629317
+      },
+      "dev_pooled_p95_mm": 51.811602296702794
+    },
+    {
+      "step": 8750,
+      "train_weighted_scaled_MSE": 0.0009041741983522009,
+      "dev_score_mm": 17.33415355360138,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.105122302674722,
+        "middle_sidewall": 16.95700428557638,
+        "seam_sidewall": 13.181181929280882,
+        "seam_cap": 16.134770275770528,
+        "cap_interior": 24.292688974704383
+      },
+      "dev_pooled_p95_mm": 52.01246403240009
+    },
+    {
+      "step": 8800,
+      "train_weighted_scaled_MSE": 0.0008977100061737629,
+      "dev_score_mm": 17.359439438327797,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.100000969782233,
+        "middle_sidewall": 16.97493686617558,
+        "seam_sidewall": 13.197230908354062,
+        "seam_cap": 16.20251864009475,
+        "cap_interior": 24.32250980723236
+      },
+      "dev_pooled_p95_mm": 52.10288931776705
+    },
+    {
+      "step": 8850,
+      "train_weighted_scaled_MSE": 0.0008917272329032939,
+      "dev_score_mm": 17.370325816033407,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.14664659295861,
+        "middle_sidewall": 16.958195567611124,
+        "seam_sidewall": 13.205111836497599,
+        "seam_cap": 16.210166802849333,
+        "cap_interior": 24.331508280250382
+      },
+      "dev_pooled_p95_mm": 52.2975465021281
+    },
+    {
+      "step": 8900,
+      "train_weighted_scaled_MSE": 0.0008862402463875881,
+      "dev_score_mm": 17.38846687530212,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.182124614663746,
+        "middle_sidewall": 16.974436980475073,
+        "seam_sidewall": 13.21813820477745,
+        "seam_cap": 16.241788096366015,
+        "cap_interior": 24.32584648022833
+      },
+      "dev_pooled_p95_mm": 52.470534477389265
+    },
+    {
+      "step": 8950,
+      "train_weighted_scaled_MSE": 0.0008822616154743512,
+      "dev_score_mm": 17.409661644852115,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.218088807453412,
+        "middle_sidewall": 17.00707976257064,
+        "seam_sidewall": 13.231731154506306,
+        "seam_cap": 16.277628226143786,
+        "cap_interior": 24.313780273586428
+      },
+      "dev_pooled_p95_mm": 52.57856810511906
+    },
+    {
+      "step": 9000,
+      "train_weighted_scaled_MSE": 0.0008779168069565041,
+      "dev_score_mm": 17.429839840231374,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.272785914427896,
+        "middle_sidewall": 17.023051808043583,
+        "seam_sidewall": 13.24400379319869,
+        "seam_cap": 16.295375068924205,
+        "cap_interior": 24.313982616562516
+      },
+      "dev_pooled_p95_mm": 52.53375873088824
+    },
+    {
+      "step": 9050,
+      "train_weighted_scaled_MSE": 0.0008710973956285372,
+      "dev_score_mm": 17.453536897678426,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.292225310378797,
+        "middle_sidewall": 17.069522145962555,
+        "seam_sidewall": 13.264229942674154,
+        "seam_cap": 16.345657961146237,
+        "cap_interior": 24.296049128230397
+      },
+      "dev_pooled_p95_mm": 53.2211105413527
+    },
+    {
+      "step": 9100,
+      "train_weighted_scaled_MSE": 0.0008661624697732789,
+      "dev_score_mm": 17.475616607957203,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.32872043699312,
+        "middle_sidewall": 17.10406530390218,
+        "seam_sidewall": 13.281603669539269,
+        "seam_cap": 16.38004613178894,
+        "cap_interior": 24.283647497562505
+      },
+      "dev_pooled_p95_mm": 53.53532219835166
+    },
+    {
+      "step": 9150,
+      "train_weighted_scaled_MSE": 0.0008612949327581835,
+      "dev_score_mm": 17.49720278562371,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.36566611001563,
+        "middle_sidewall": 17.137576347744858,
+        "seam_sidewall": 13.298023009400685,
+        "seam_cap": 16.41297637109557,
+        "cap_interior": 24.271772089861795
+      },
+      "dev_pooled_p95_mm": 53.85181342420402
+    },
+    {
+      "step": 9200,
+      "train_weighted_scaled_MSE": 0.0008580083139011718,
+      "dev_score_mm": 17.513502991175404,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.415580540763273,
+        "middle_sidewall": 17.1652490712249,
+        "seam_sidewall": 13.306002530054077,
+        "seam_cap": 16.426478781797215,
+        "cap_interior": 24.25420403203755
+      },
+      "dev_pooled_p95_mm": 54.12466478394362
+    },
+    {
+      "step": 9250,
+      "train_weighted_scaled_MSE": 0.0008518533508897158,
+      "dev_score_mm": 17.53538339946067,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.437120788645366,
+        "middle_sidewall": 17.197280638759644,
+        "seam_sidewall": 13.328909920907483,
+        "seam_cap": 16.469659798731833,
+        "cap_interior": 24.243945850259028
+      },
+      "dev_pooled_p95_mm": 53.64332021190459
+    },
+    {
+      "step": 9300,
+      "train_weighted_scaled_MSE": 0.000847252675484746,
+      "dev_score_mm": 17.552771394347893,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.466505022037698,
+        "middle_sidewall": 17.225074244899282,
+        "seam_sidewall": 13.344050849657359,
+        "seam_cap": 16.49638266010147,
+        "cap_interior": 24.23184419504367
+      },
+      "dev_pooled_p95_mm": 52.954945839584134
+    },
+    {
+      "step": 9350,
+      "train_weighted_scaled_MSE": 0.0008427286715966088,
+      "dev_score_mm": 17.568202402418013,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.49383567956361,
+        "middle_sidewall": 17.251674292844914,
+        "seam_sidewall": 13.35727188335817,
+        "seam_cap": 16.51984102885874,
+        "cap_interior": 24.21838912746464
+      },
+      "dev_pooled_p95_mm": 52.19721670161374
+    },
+    {
+      "step": 9400,
+      "train_weighted_scaled_MSE": 0.0008392969402901783,
+      "dev_score_mm": 17.58240809677937,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.51537335161328,
+        "middle_sidewall": 17.2818863225193,
+        "seam_sidewall": 13.364158707295962,
+        "seam_cap": 16.54573163721215,
+        "cap_interior": 24.20489046525617
+      },
+      "dev_pooled_p95_mm": 51.526840649876156
+    },
+    {
+      "step": 9450,
+      "train_weighted_scaled_MSE": 0.0008339955030930061,
+      "dev_score_mm": 17.592343008941135,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.54265492449061,
+        "middle_sidewall": 17.299690913090906,
+        "seam_sidewall": 13.372543621908317,
+        "seam_cap": 16.560605098779252,
+        "cap_interior": 24.18622048643659
+      },
+      "dev_pooled_p95_mm": 51.54999084407807
+    },
+    {
+      "step": 9500,
+      "train_weighted_scaled_MSE": 0.0008298049419136703,
+      "dev_score_mm": 17.601492154380367,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.563919769295094,
+        "middle_sidewall": 17.321917517496004,
+        "seam_sidewall": 13.376727798911887,
+        "seam_cap": 16.577877827369623,
+        "cap_interior": 24.167017858829233
+      },
+      "dev_pooled_p95_mm": 51.614137954065185
+    },
+    {
+      "step": 9550,
+      "train_weighted_scaled_MSE": 0.0008257221962935773,
+      "dev_score_mm": 17.608605568331264,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.58282190895349,
+        "middle_sidewall": 17.344075519024926,
+        "seam_sidewall": 13.379484698423719,
+        "seam_cap": 16.59173986164273,
+        "cap_interior": 24.144905853611455
+      },
+      "dev_pooled_p95_mm": 51.63712683701205
+    },
+    {
+      "step": 9600,
+      "train_weighted_scaled_MSE": 0.0008217330060114282,
+      "dev_score_mm": 17.613675342161308,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.599518313967785,
+        "middle_sidewall": 17.36638132487851,
+        "seam_sidewall": 13.380931683568392,
+        "seam_cap": 16.601959275360237,
+        "cap_interior": 24.119586113031627
+      },
+      "dev_pooled_p95_mm": 51.62316491499129
+    },
+    {
+      "step": 9650,
+      "train_weighted_scaled_MSE": 0.0008178348672321412,
+      "dev_score_mm": 17.61710327393356,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.613182956168856,
+        "middle_sidewall": 17.389446462793707,
+        "seam_sidewall": 13.380917922288443,
+        "seam_cap": 16.60867004988778,
+        "cap_interior": 24.093298978529017
+      },
+      "dev_pooled_p95_mm": 51.57854485183951
+    },
+    {
+      "step": 9700,
+      "train_weighted_scaled_MSE": 0.0008140278561786265,
+      "dev_score_mm": 17.618856687911354,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.624591732127524,
+        "middle_sidewall": 17.412792184905268,
+        "seam_sidewall": 13.37933698880361,
+        "seam_cap": 16.611332194268776,
+        "cap_interior": 24.066230339451593
+      },
+      "dev_pooled_p95_mm": 51.500307811082784
+    },
+    {
+      "step": 9750,
+      "train_weighted_scaled_MSE": 0.0008103131883475589,
+      "dev_score_mm": 17.61900985673738,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.63376690350068,
+        "middle_sidewall": 17.436098989568926,
+        "seam_sidewall": 13.376222001196757,
+        "seam_cap": 16.610035312663037,
+        "cap_interior": 24.038926076757505
+      },
+      "dev_pooled_p95_mm": 51.388289095520605
+    },
+    {
+      "step": 9800,
+      "train_weighted_scaled_MSE": 0.0008066928505088118,
+      "dev_score_mm": 17.617563677539586,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.640985010248336,
+        "middle_sidewall": 17.45911033772897,
+        "seam_sidewall": 13.371652793601086,
+        "seam_cap": 16.604901381569206,
+        "cap_interior": 24.011168864550324
+      },
+      "dev_pooled_p95_mm": 51.24119589024527
+    },
+    {
+      "step": 9850,
+      "train_weighted_scaled_MSE": 0.0008031581283474607,
+      "dev_score_mm": 17.61477381979991,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.64628995218886,
+        "middle_sidewall": 17.481525825538306,
+        "seam_sidewall": 13.365899627135372,
+        "seam_cap": 16.59598531962654,
+        "cap_interior": 23.984168374510478
+      },
+      "dev_pooled_p95_mm": 51.061502041810456
+    },
+    {
+      "step": 9900,
+      "train_weighted_scaled_MSE": 0.0007997151020405968,
+      "dev_score_mm": 17.610686851454066,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.650150947837904,
+        "middle_sidewall": 17.503473862884313,
+        "seam_sidewall": 13.359020209672796,
+        "seam_cap": 16.58377293250664,
+        "cap_interior": 23.957016304368675
+      },
+      "dev_pooled_p95_mm": 50.84743417151481
+    },
+    {
+      "step": 9950,
+      "train_weighted_scaled_MSE": 0.0007963600296928185,
+      "dev_score_mm": 17.605466545615144,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.652796601428214,
+        "middle_sidewall": 17.52481010751739,
+        "seam_sidewall": 13.351331934577479,
+        "seam_cap": 16.568662655134293,
+        "cap_interior": 23.929731429418347
+      },
+      "dev_pooled_p95_mm": 50.59851665100419
+    },
+    {
+      "step": 10000,
+      "train_weighted_scaled_MSE": 0.0007930913566429181,
+      "dev_score_mm": 17.599358771936473,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.65456729243526,
+        "middle_sidewall": 17.54545614445585,
+        "seam_sidewall": 13.343066637594603,
+        "seam_cap": 16.551088840997416,
+        "cap_interior": 23.90261494419924
+      },
+      "dev_pooled_p95_mm": 50.48246147509587
+    },
+    {
+      "step": 10050,
+      "train_weighted_scaled_MSE": 0.0007899069564734417,
+      "dev_score_mm": 17.592401671938113,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.655427915939168,
+        "middle_sidewall": 17.565330136771113,
+        "seam_sidewall": 13.334462135485518,
+        "seam_cap": 16.531475325156347,
+        "cap_interior": 23.875312846338435
+      },
+      "dev_pooled_p95_mm": 50.66021374326193
+    },
+    {
+      "step": 10100,
+      "train_weighted_scaled_MSE": 0.000786803883665917,
+      "dev_score_mm": 17.58481307116402,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.655857597780592,
+        "middle_sidewall": 17.58435767736384,
+        "seam_sidewall": 13.325731074009585,
+        "seam_cap": 16.510198277040523,
+        "cap_interior": 23.84792072962556
+      },
+      "dev_pooled_p95_mm": 51.135824976764354
+    },
+    {
+      "step": 10150,
+      "train_weighted_scaled_MSE": 0.0007837782402582072,
+      "dev_score_mm": 17.576882260456877,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.656420447350705,
+        "middle_sidewall": 17.602753463564905,
+        "seam_sidewall": 13.316889474891275,
+        "seam_cap": 16.48758032271223,
+        "cap_interior": 23.82076759376527
+      },
+      "dev_pooled_p95_mm": 51.63626078930429
+    },
+    {
+      "step": 10200,
+      "train_weighted_scaled_MSE": 0.0007808251712267264,
+      "dev_score_mm": 17.569580297977232,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.657430839483474,
+        "middle_sidewall": 17.62472932017915,
+        "seam_sidewall": 13.3080437195158,
+        "seam_cap": 16.463893874007656,
+        "cap_interior": 23.793803736700074
+      },
+      "dev_pooled_p95_mm": 52.13633666092808
+    },
+    {
+      "step": 10250,
+      "train_weighted_scaled_MSE": 0.000777938950930865,
+      "dev_score_mm": 17.562217481689988,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.659174505729354,
+        "middle_sidewall": 17.646090362224452,
+        "seam_sidewall": 13.299471343241947,
+        "seam_cap": 16.439342603481503,
+        "cap_interior": 23.76700859377268
+      },
+      "dev_pooled_p95_mm": 52.63104314329768
+    },
+    {
+      "step": 10300,
+      "train_weighted_scaled_MSE": 0.0007751130606425837,
+      "dev_score_mm": 17.554857196884324,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.66189357579092,
+        "middle_sidewall": 17.666660519579395,
+        "seam_sidewall": 13.291294954752711,
+        "seam_cap": 16.414026193066302,
+        "cap_interior": 23.740410741232303
+      },
+      "dev_pooled_p95_mm": 53.11568981019757
+    },
+    {
+      "step": 10350,
+      "train_weighted_scaled_MSE": 0.0007723402076756947,
+      "dev_score_mm": 17.547548303008544,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.66577774601395,
+        "middle_sidewall": 17.686268446081623,
+        "seam_sidewall": 13.28362863560032,
+        "seam_cap": 16.38790762329323,
+        "cap_interior": 23.71415906405359
+      },
+      "dev_pooled_p95_mm": 53.589337102528916
+    },
+    {
+      "step": 10400,
+      "train_weighted_scaled_MSE": 0.0007696121110019917,
+      "dev_score_mm": 17.54038786454373,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.670991658083558,
+        "middle_sidewall": 17.704847854710856,
+        "seam_sidewall": 13.27655498086693,
+        "seam_cap": 16.36080408703986,
+        "cap_interior": 23.688740742017437
+      },
+      "dev_pooled_p95_mm": 53.42210106792931
+    },
+    {
+      "step": 10450,
+      "train_weighted_scaled_MSE": 0.0007669183056113675,
+      "dev_score_mm": 17.533694447481032,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.67778495559483,
+        "middle_sidewall": 17.72253569480335,
+        "seam_sidewall": 13.270030131267493,
+        "seam_cap": 16.332413891195642,
+        "cap_interior": 23.665707564543837
+      },
+      "dev_pooled_p95_mm": 53.16464522431164
+    },
+    {
+      "step": 10500,
+      "train_weighted_scaled_MSE": 0.0007642546267445184,
+      "dev_score_mm": 17.527947898074256,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.6864327968542,
+        "middle_sidewall": 17.739333643758904,
+        "seam_sidewall": 13.26390079191548,
+        "seam_cap": 16.3031896538463,
+        "cap_interior": 23.646882603996396
+      },
+      "dev_pooled_p95_mm": 52.851707909593635
+    },
+    {
+      "step": 10550,
+      "train_weighted_scaled_MSE": 0.0007616382995981177,
+      "dev_score_mm": 17.52287044790176,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.696717054758427,
+        "middle_sidewall": 17.755695310396924,
+        "seam_sidewall": 13.258222253291786,
+        "seam_cap": 16.274844327498013,
+        "cap_interior": 23.62887329356365
+      },
+      "dev_pooled_p95_mm": 52.52892302347427
+    },
+    {
+      "step": 10600,
+      "train_weighted_scaled_MSE": 0.0007590815855100726,
+      "dev_score_mm": 17.518326365447216,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.708570696599626,
+        "middle_sidewall": 17.773130871476656,
+        "seam_sidewall": 13.252799254882097,
+        "seam_cap": 16.248106467161218,
+        "cap_interior": 23.60902453711649
+      },
+      "dev_pooled_p95_mm": 52.195229871164514
+    },
+    {
+      "step": 10650,
+      "train_weighted_scaled_MSE": 0.000756588278183849,
+      "dev_score_mm": 17.514201091140286,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.721908194581893,
+        "middle_sidewall": 17.79110792632622,
+        "seam_sidewall": 13.247375531560328,
+        "seam_cap": 16.22325265729589,
+        "cap_interior": 23.587361145937102
+      },
+      "dev_pooled_p95_mm": 51.96344601244007
+    },
+    {
+      "step": 10700,
+      "train_weighted_scaled_MSE": 0.0007541583297349053,
+      "dev_score_mm": 17.51042109509258,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.736389622713524,
+        "middle_sidewall": 17.809146875949708,
+        "seam_sidewall": 13.241773852810912,
+        "seam_cap": 16.200281448964127,
+        "cap_interior": 23.56451367502462
+      },
+      "dev_pooled_p95_mm": 52.224987323929916
+    },
+    {
+      "step": 10750,
+      "train_weighted_scaled_MSE": 0.0007517900698474524,
+      "dev_score_mm": 17.50700813828712,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.75159187670949,
+        "middle_sidewall": 17.827112022049242,
+        "seam_sidewall": 13.23593482603555,
+        "seam_cap": 16.179071518584124,
+        "cap_interior": 23.541330448057188
+      },
+      "dev_pooled_p95_mm": 51.89320575295985
+    },
+    {
+      "step": 10800,
+      "train_weighted_scaled_MSE": 0.0007494812898605221,
+      "dev_score_mm": 17.503982099760826,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.767133268830953,
+        "middle_sidewall": 17.844906583929664,
+        "seam_sidewall": 13.229855041408603,
+        "seam_cap": 16.15949855750717,
+        "cap_interior": 23.518517047127734
+      },
+      "dev_pooled_p95_mm": 51.541122698492025
+    },
+    {
+      "step": 10850,
+      "train_weighted_scaled_MSE": 0.0007472296523275242,
+      "dev_score_mm": 17.5013307631008,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.78270853126596,
+        "middle_sidewall": 17.862407967350354,
+        "seam_sidewall": 13.223547422180399,
+        "seam_cap": 16.14138053918257,
+        "cap_interior": 23.496609355524697
+      },
+      "dev_pooled_p95_mm": 51.40049522640612
+    },
+    {
+      "step": 10900,
+      "train_weighted_scaled_MSE": 0.0007450327873264241,
+      "dev_score_mm": 17.499026230981126,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.798087350105728,
+        "middle_sidewall": 17.879453612828886,
+        "seam_sidewall": 13.21705316525555,
+        "seam_cap": 16.12453060666828,
+        "cap_interior": 23.476006420047188
+      },
+      "dev_pooled_p95_mm": 51.35322601791165
+    },
+    {
+      "step": 10950,
+      "train_weighted_scaled_MSE": 0.0007428882468741224,
+      "dev_score_mm": 17.49702905312164,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.81310560425578,
+        "middle_sidewall": 17.895856310008497,
+        "seam_sidewall": 13.210423401748008,
+        "seam_cap": 16.108764346419882,
+        "cap_interior": 23.45699560317603
+      },
+      "dev_pooled_p95_mm": 51.30648219580801
+    },
+    {
+      "step": 11000,
+      "train_weighted_scaled_MSE": 0.0007407934168836084,
+      "dev_score_mm": 17.49528643375412,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.82765581012312,
+        "middle_sidewall": 17.911428197677786,
+        "seam_sidewall": 13.203672502553317,
+        "seam_cap": 16.09390963708191,
+        "cap_interior": 23.439766021334457
+      },
+      "dev_pooled_p95_mm": 51.259984325505926
+    },
+    {
+      "step": 11050,
+      "train_weighted_scaled_MSE": 0.000738745442578427,
+      "dev_score_mm": 17.49375296035471,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.841676910765127,
+        "middle_sidewall": 17.926002435562914,
+        "seam_sidewall": 13.196850092463455,
+        "seam_cap": 16.079815389155453,
+        "cap_interior": 23.42441997382661
+      },
+      "dev_pooled_p95_mm": 51.213601490178675
+    },
+    {
+      "step": 11100,
+      "train_weighted_scaled_MSE": 0.0007367411919321597,
+      "dev_score_mm": 17.492387406450813,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.85514368740704,
+        "middle_sidewall": 17.93944691701799,
+        "seam_sidewall": 13.19000402702944,
+        "seam_cap": 16.06635510638657,
+        "cap_interior": 23.41098729441304
+      },
+      "dev_pooled_p95_mm": 51.16557450227103
+    },
+    {
+      "step": 11150,
+      "train_weighted_scaled_MSE": 0.0007347772605816043,
+      "dev_score_mm": 17.491154169343268,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.86805688172321,
+        "middle_sidewall": 17.95166871108972,
+        "seam_sidewall": 13.183179452621673,
+        "seam_cap": 16.053424421019923,
+        "cap_interior": 23.399441380261802
+      },
+      "dev_pooled_p95_mm": 51.107037969710916
+    },
+    {
+      "step": 11200,
+      "train_weighted_scaled_MSE": 0.0007328500081143734,
+      "dev_score_mm": 17.490025433908087,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.880435138357164,
+        "middle_sidewall": 17.96261088707248,
+        "seam_sidewall": 13.176420673084076,
+        "seam_cap": 16.040946213440215,
+        "cap_interior": 23.38971425758651
+      },
+      "dev_pooled_p95_mm": 51.04980672161136
+    },
+    {
+      "step": 11250,
+      "train_weighted_scaled_MSE": 0.0007309556091344375,
+      "dev_score_mm": 17.488972530364215,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.892309100956613,
+        "middle_sidewall": 17.972244644639524,
+        "seam_sidewall": 13.169773151480921,
+        "seam_cap": 16.028825034806786,
+        "cap_interior": 23.381710719937217
+      },
+      "dev_pooled_p95_mm": 50.99411835765815
+    },
+    {
+      "step": 11300,
+      "train_weighted_scaled_MSE": 0.0007290901086578373,
+      "dev_score_mm": 17.487888134790033,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.903716631642283,
+        "middle_sidewall": 17.980560857067907,
+        "seam_sidewall": 13.163283122713462,
+        "seam_cap": 16.016555523030256,
+        "cap_interior": 23.375324539496265
+      },
+      "dev_pooled_p95_mm": 50.94020093417149
+    },
+    {
+      "step": 11350,
+      "train_weighted_scaled_MSE": 0.0007272495028652691,
+      "dev_score_mm": 17.48682811010927,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.914696902010142,
+        "middle_sidewall": 17.987567172655883,
+        "seam_sidewall": 13.156994030337582,
+        "seam_cap": 16.00442304830667,
+        "cap_interior": 23.370459397236054
+      },
+      "dev_pooled_p95_mm": 50.88818268465538
+    },
+    {
+      "step": 11400,
+      "train_weighted_scaled_MSE": 0.0007254299055853304,
+      "dev_score_mm": 17.485810762167887,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.925281946564066,
+        "middle_sidewall": 17.993296142724272,
+        "seam_sidewall": 13.150941367536419,
+        "seam_cap": 15.992481947491147,
+        "cap_interior": 23.367052406523527
+      },
+      "dev_pooled_p95_mm": 50.838008801064625
+    },
+    {
+      "step": 11450,
+      "train_weighted_scaled_MSE": 0.0007236278124024905,
+      "dev_score_mm": 17.48486834635711,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.93548863718413,
+        "middle_sidewall": 17.997820545123282,
+        "seam_sidewall": 13.145148341807182,
+        "seam_cap": 15.980766588613994,
+        "cap_interior": 23.365117619056974
+      },
+      "dev_pooled_p95_mm": 50.789421193716734
+    },
+    {
+      "step": 11500,
+      "train_weighted_scaled_MSE": 0.0007218402818928816,
+      "dev_score_mm": 17.483950504230357,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.94531814477073,
+        "middle_sidewall": 18.001257546329516,
+        "seam_sidewall": 13.139623454710101,
+        "seam_cap": 15.96919834119655,
+        "cap_interior": 23.364355034144886
+      },
+      "dev_pooled_p95_mm": 50.74206529126289
+    },
+    {
+      "step": 11550,
+      "train_weighted_scaled_MSE": 0.0007200647742554971,
+      "dev_score_mm": 17.483113422647364,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.954765570795445,
+        "middle_sidewall": 18.003741796567162,
+        "seam_sidewall": 13.134360658452852,
+        "seam_cap": 15.957580508624,
+        "cap_interior": 23.365118578797357
+      },
+      "dev_pooled_p95_mm": 50.69572913505136
+    },
+    {
+      "step": 11600,
+      "train_weighted_scaled_MSE": 0.0007182987395847644,
+      "dev_score_mm": 17.48217526635104,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.963830633559372,
+        "middle_sidewall": 18.005370786273776,
+        "seam_sidewall": 13.129343930844556,
+        "seam_cap": 15.94481095889931,
+        "cap_interior": 23.367520022178187
+      },
+      "dev_pooled_p95_mm": 50.650587566999505
+    },
+    {
+      "step": 11650,
+      "train_weighted_scaled_MSE": 0.0007165393895892446,
+      "dev_score_mm": 17.48150605654009,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.9725182016039,
+        "middle_sidewall": 18.006157248882616,
+        "seam_sidewall": 13.12455442291284,
+        "seam_cap": 15.932636849038053,
+        "cap_interior": 23.37166356026306
+      },
+      "dev_pooled_p95_mm": 50.75585733436011
+    },
+    {
+      "step": 11700,
+      "train_weighted_scaled_MSE": 0.0007147837262702168,
+      "dev_score_mm": 17.481106149782914,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.98083244294955,
+        "middle_sidewall": 18.006035424612023,
+        "seam_sidewall": 13.119971126375669,
+        "seam_cap": 15.921066164058388,
+        "cap_interior": 23.377625590918946
+      },
+      "dev_pooled_p95_mm": 50.90373727948337
+    },
+    {
+      "step": 11750,
+      "train_weighted_scaled_MSE": 0.0007130283986378768,
+      "dev_score_mm": 17.480746799681395,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.987735009101204,
+        "middle_sidewall": 18.0049316271161,
+        "seam_sidewall": 13.115561390865983,
+        "seam_cap": 15.910061143913925,
+        "cap_interior": 23.385444827409763
+      },
+      "dev_pooled_p95_mm": 51.054697143338586
+    },
+    {
+      "step": 11800,
+      "train_weighted_scaled_MSE": 0.0007112692995542485,
+      "dev_score_mm": 17.48043382353546,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.993405429513903,
+        "middle_sidewall": 18.00283618108805,
+        "seam_sidewall": 13.11127287390939,
+        "seam_cap": 15.89953159793765,
+        "cap_interior": 23.395123035228305
+      },
+      "dev_pooled_p95_mm": 51.20971906532183
+    },
+    {
+      "step": 11850,
+      "train_weighted_scaled_MSE": 0.0007095013360345553,
+      "dev_score_mm": 17.480345271450194,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 16.99886644506064,
+        "middle_sidewall": 17.99981257906372,
+        "seam_sidewall": 13.107037021262922,
+        "seam_cap": 15.889375603816617,
+        "cap_interior": 23.40663470804706
+      },
+      "dev_pooled_p95_mm": 51.36947377815849
+    },
+    {
+      "step": 11900,
+      "train_weighted_scaled_MSE": 0.0007077185440325561,
+      "dev_score_mm": 17.48046642548372,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 17.00415992265597,
+        "middle_sidewall": 17.995961772024323,
+        "seam_sidewall": 13.102779320301703,
+        "seam_cap": 15.879491643487267,
+        "cap_interior": 23.419939468949316
+      },
+      "dev_pooled_p95_mm": 51.53416931732633
+    },
+    {
+      "step": 11950,
+      "train_weighted_scaled_MSE": 0.0007059143350755161,
+      "dev_score_mm": 17.48078824993454,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 17.009342647239688,
+        "middle_sidewall": 17.991390082037633,
+        "seam_sidewall": 13.098427885522181,
+        "seam_cap": 15.869793414017025,
+        "cap_interior": 23.43498722085618
+      },
+      "dev_pooled_p95_mm": 51.703638327013905
+    },
+    {
+      "step": 12000,
+      "train_weighted_scaled_MSE": 0.0007040817053342776,
+      "dev_score_mm": 17.481305069506305,
+      "per_region_mean_of_position_means_mm": {
+        "lower_sidewall": 17.01448619978347,
+        "middle_sidewall": 17.986195653144033,
+        "seam_sidewall": 13.093917504340407,
+        "seam_cap": 15.860215052839735,
+        "cap_interior": 23.45171093742389
+      },
+      "dev_pooled_p95_mm": 51.70483894954736
+    }
+  ]
+}

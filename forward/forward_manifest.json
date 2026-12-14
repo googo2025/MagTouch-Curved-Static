@@ -1,0 +1,87 @@
+{
+  "scope": "opened_Ecoflex5_bonded_F3N_sigma3_finite_example",
+  "scientific_role": "Single forward verification with bonded support and a warm start.",
+  "center_mm": [
+    9.234972264700676,
+    17.740216663564436,
+    38.5
+  ],
+  "normal": [
+    0.46174861323503386,
+    0.8870108331782217,
+    0
+  ],
+  "force_N": 3.0,
+  "sigma_mm": 3.0,
+  "initial_force_N": 1.0,
+  "initial_sigma_mm": 3.0,
+  "reference_depth_mm": 0.5032799142713943,
+  "reference_pose_original_sha256": "440bcd645b2d89ac0729282e00a8fcc0ad4317f3826cc82c452c57638c8ae069",
+  "reference_fields_original_sha256": "512e271355f6ace047babcced28403528f8de5456087f87d270ef71ef814d967",
+  "reference_receipt_sha256": "6b7a1ec2e62bc802cb1069a212dc31a85713489088f4d25d8aad264547069995",
+  "material": {
+    "manufacturer": "Smooth-On",
+    "product": "Ecoflex 5",
+    "hardness": {
+      "scale": "Shore A",
+      "value": 5
+    },
+    "constitutive_law": "near-incompressible isochoric Neo-Hookean with quadratic volumetric energy; mixed displacement-pressure discretization",
+    "shear_MPa": 0.079,
+    "poisson": 0.4999,
+    "young_MPa": 0.2369842,
+    "bulk_MPa": 394.9736666667102,
+    "C10_MPa": 0.0395,
+    "density_kg_m3": 1070
+  },
+  "solver": {
+    "threads": 8,
+    "penalty_N_mm3": 1500,
+    "maximum_newton_iterations": 20,
+    "absolute_residual_N": 5e-07,
+    "maximum_relative_linear_residual": 1e-06,
+    "maximum_rms_overlap_fraction_of_depth": 0.02,
+    "first_touch_bracket_mm": [
+      -0.05,
+      0.05
+    ],
+    "depth_increment_max_mm": 0.02,
+    "depth_increment_min_mm": 0.00125
+  },
+  "surface_readout_rule": {
+    "outside_mm": -0.2,
+    "inside_mm": 2.0,
+    "bracket_tolerance_mm": 1e-09,
+    "inward_epsilon_mm": 1e-06
+  },
+  "roundtrip_tolerances": {
+    "position_absolute_mm": 1e-06,
+    "frame_absolute": 1e-06,
+    "relative": 0.0001,
+    "pressure_absolute_MPa": 1e-06,
+    "field_absolute_uT_per_T": 1e-08
+  },
+  "maximum_force_balance_relative": 0.01,
+  "boundary": "Full inner wall ideally bonded and basal annulus fixed;no contact/friction unknown.",
+  "payload_storage": "Closed original files hardlinked,not modified. Final archive preserves bytes without server dependency.",
+  "files": {
+    "replay_forward.py": "58fb813890e7cc62fa4e92ce692acdf63b7fc93d294cb20e9c35297053b8940c",
+    "native/magnetic_core.py": "d27922323eec443b96bca16d0401c8f3b8bd886404a0ee1f15826a60b45804b6",
+    "native/parallel_pardiso.py": "34cbb8a54ab902062f0698f6e702560c58e9ca113b04ce7be1594deacdec167c",
+    "native/surface_trace.py": "3e66c4b3880554d2c59c620d73090af82fc58901c93dc7c6729ed1dac17085e8",
+    "native/rigid_kinematics.py": "07e83293a04048560bfcfd3ccdaf3e6d9b2491bcafd2f264d78dd8cca97192b9",
+    "native/rigid_reduction.py": "65769b59394b0305ef6def4960f0d1969e84671e9e03a6de80eeb602f136d0e9",
+    "native/solve.py": "2b45fd41ae1d62b9a008db01297282a4b309168f63356e5c2d6ac7d6dc29111d",
+    "native/legacy_core.py": "b78c2a45a2c4cf95bdb1eca28f949b300d8e1d6927d063e0d115f6890c060cbd",
+    "native/repaired_production_mesh.py": "639c11013185cf95c25dfe74900da2b1ebe47361d0f9ecb4bd3ad11665bc007e",
+    "native/mixed_form.py": "0e80197c6a91e405b4303f181224940377066c683812adf567dffe2e6efd0cf0",
+    "inputs/reference_pose.npz": "440bcd645b2d89ac0729282e00a8fcc0ad4317f3826cc82c452c57638c8ae069",
+    "inputs/initial_pose.npz": "750907fa9aaa37c430be9dbefab87a980d6fe3c71eb32dff593e9652db3b31c7",
+    "inputs/magnetic_plan.json": "3a1a08b980f7de9d256ebaeeb1aaa56d5c17514514ae3c0f404d55593c338d3c",
+    "inputs/reference_fields.npz": "512e271355f6ace047babcced28403528f8de5456087f87d270ef71ef814d967",
+    "inputs/nodal_to_h1.npz": "768062d24281dc6cdd8457235d36c9a5fa49079beba7cf88cfad5e3e9195f963",
+    "inputs/magnetic_geometry.npz": "0de7094d1607364619231f2bab206b4825e9b21e8391f98fdd1600858e22b369",
+    "inputs/fixed_nodes.npz": "dc4fe92a1b6dd7a0fe76ed53b80bc9d077c7b37bd71874ec6d8ea8acb1de4764",
+    "inputs/mesh.npz": "eb588c2b0df95aef81ca5820ad2c43ee3de8f6ed9b4a6394ea1a5ef0b665e19b"
+  }
+}

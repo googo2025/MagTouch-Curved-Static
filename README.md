@@ -1,49 +1,70 @@
-# MagTouch Curved Static
+# MagTouch-Curved-Static
 
-Reproducibility companion for **Single touch localization and sparse magnetic field reconstruction on a cylinder with a hemispherical cap**.
+[简体中文](README.zh-CN.md) · [Explore the test surface](https://googo2025.github.io/MagTouch-Curved-Static/) · [Download v2.0.0](https://github.com/googo2025/MagTouch-Curved-Static/releases/tag/v2.0.0) · [Reproduce the results](REPRODUCE.md)
 
-![MagTouch sensor structure: cylinder and hemispherical cap, axial section and Hall readout](paper/figure_1_sensor_structure_en.png)
+Estimate **where a single contact lands and how far the surface moves inward** from 51 signed magnetic-field changes. The dataset covers a cylinder with a hemispherical cap, an ideally bonded silicone shell, 155 rigid magnetic inclusions and 17 three-axis Hall sites. All contact states and receiver tests are simulated.
 
-*Simulation geometry: 155 magnets and 17 triaxial Hall sites. See the [English vector figure](paper/figure_1_sensor_structure_en.svg) or the [Chinese vector figure](paper/figure_1_sensor_structure_zh.svg).*
+The main model fits local magnet motion to the training set, constructs a field map and searches over four load profiles. It estimates a point on the reference surface and a normal indentation. A simulated receiver can request more readings before it returns an estimate. The neural models are comparison methods.
 
-- [English manuscript](paper/paper1_en.pdf) · [中文论文](paper/paper1_zh.pdf)
-- [Interactive 3D demo](https://googo2025.github.io/MagTouch-Curved-Static/) · [Demo source](docs/)
-- [Dataset and protocol](data/) · [Frozen models](models/) · [Evaluation results](results/) · [Forward-simulation reference](forward/)
-- [Versioned downloads](https://github.com/googo2025/MagTouch-Curved-Static/releases)
+## Try it
 
-## Scientific scope
-
-The experiments are static single-contact simulations at a fixed 10 mN normal load with Gaussian width σ = 12 mm. The input uses 51 signed channels (17 tri-axial Hall sensors) and the output is a surface position in millimeters. Independent positions support a numerical comparison under these conditions. Physical prototype accuracy, force sensing and dynamic or multi-contact performance are outside this study.
-
-| Input on the same 30 independent sites | Two-hidden-layer mean | RMSE | P95 |
-|---|---:|---:|---:|
-| Direct field | 0.375 mm | 0.463 mm | 0.929 mm |
-| 121-anchor engineering interpolation | 0.963 mm | 1.096 mm | 1.817 mm |
-| 147 outside-region anchors | 5.474 mm | 8.983 mm | 19.925 mm |
-
-Strict region exclusion on the original engineering grid gave 0/30 supported matches. Boundary-enriched sampling and the local thin-plate spline reduced P95 in their respective independent comparisons. Each cohort retains its own denominator.
-
-The paper derives the local Hall-to-position sensitivity of the frozen decoder and decomposes the paired change in squared localization error. The field-source, equal-anchor and fixed-anchor comparisons link that analysis to the validated static experiments.
-
-## Reproduce the tables
+The [main ZIP](https://github.com/googo2025/MagTouch-Curved-Static/releases/download/v2.0.0/MagTouch-Curved-Static-v2.0.0.zip) contains the code, split datasets, fitted models, benchmark arrays and a finite-element example. The large per-site volumes are optional for inference. Run the following commands from the extracted project directory with Python 3.11.
 
 ```sh
 python -m venv .venv
-# Activate the virtual environment using your shell.
+. .venv/bin/activate
 python -m pip install -r requirements.txt
-python src/reproduce.py --output reproduced.json
+python src/verify.py
+python src/score.py my-tables
+python src/run.py
 ```
 
-The script reads the frozen signed fields and six published network checkpoints, recomputes all 30-site crossed comparisons, checks the 17 historical sites, and recomputes the four independent 12/12/14/10-site spatial comparisons. Each matched 3D error is checked against its frozen result at absolute tolerance 1e-8 mm. The script uses the shipped training-site order for template tie handling. The original training implementation is included in `src/paper1_static_fit.py` and the manual entry point in `src/train.py`. It uses the archived 820/17 split, 12,000 full-batch Adam updates and three fixed seeds. The training entry point writes to a user-specified fresh output directory and leaves the published weights intact.
+Use `python src/run.py --full` to replay the adaptive readout. For your own **known-contact** inputs, supply a NumPy array of shape `(N, 51)` in µT/T ordered by site and local X, Y, Z. The coordinate system and calibration must match [the supplied geometry](benchmarks/coordinates/hall_channels.csv).
 
-`data/fields.npz` is a NumPy archive containing field matrices (`*_fields`), reference locations (`*_xyz_mm`) and, where applicable, site identifiers and regions. Each field row is Hall-major with three successive local components per sensor, stored as double-precision µT/T. `grid_keys` and `strict_allowed` define the engineering grid and strict allowed anchors. The 147 outside-region anchors used in the primary evaluation are distinct from the 147-anchor layouts used in the later matched studies. `anchor-layouts.json` records the latter cohorts. The manifest lists file-level SHA-256 hashes.
+```sh
+python src/run.py --fields observations.npy --output estimates.npz
+```
 
-In the released implementation the 121-anchor engineering grid uses a periodic azimuth × level bilinear stencil with shared pole and seam handling. Strict support requires every nonzero stencil weight to refer to an allowed anchor. Periodic Delaunay is used for the 147-anchor and matched-layout comparisons. `forward/reference/` contains the original solver algorithms with local deployment identifiers redacted. It is an archival implementation, with no dependency on the Pages site for metric reproduction. See `forward/README.md` for the scope and external inputs of the full forward pipeline.
+## Test results
 
-## Interactive demo
+Each of 150 held-out positions has four simulated loads. Each region contributes 30 positions. The table reports Euclidean distance between estimated and reference surface points. Depth error is the absolute error along the surface normal.
 
-For local use, open `docs/index.html` directly. The page supports touch selection, dragging, rotation and zoom. JavaScript evaluates the two frozen networks for seed 20261110 and the cosine-template baseline using the 121-anchor engineering field. Below the engineering support boundary, the page reports missing support. The teaching signal visualization and the research inference panels are labeled separately. The published summary tables report all three seeds where applicable. The browser needs only the static files included here.
+| Readout | Scored / planned | Mean position error | P95 | Depth MAE | Detected within 2 mm |
+|---|---:|---:|---:|---:|---:|
+| Ideal, contact given | 600 / 600 | 0.243 mm | 0.862 mm | 3.49 µm | 595 / 600 |
+| Adaptive, simulated noise | 19,193 / 19,200 | 0.457 mm | 1.578 mm | 4.39 µm | 18,463 / 19,200 |
 
-## Citation and reuse
+Seven contacts were missed in the adaptive simulation. Another 176 localized windows had position error above 5 mm. The error statistics use localized windows. The last column keeps all planned windows in the denominator. Multiple windows at one site share readings and do not increase spatial coverage.
 
-See [CITATION.cff](CITATION.cff) for the study title and scope. The manuscript is a review draft. Author and journal metadata will be completed by the authors. Code, data and weights are distributed as study artifacts. No third-party dependency or publication is relicensed here.
+| Force | Gaussian σ | Scored / planned, adaptive | Mean position error | P95 |
+|---:|---:|---:|---:|---:|
+| 0.1 N | 0.5 mm | 4,793 / 4,800 | 0.939 mm | 3.793 mm |
+| 0.4 N | 1.5 mm | 4,800 / 4,800 | 0.430 mm | 1.367 mm |
+| 1 N | 3 mm | 4,800 / 4,800 | 0.244 mm | 0.923 mm |
+| 3 N | 3 mm | 4,800 / 4,800 | 0.218 mm | 0.856 mm |
+
+The first two steps change both force and width. Only the final two profiles isolate the effect of force at a fixed width. The simulation assumes a bonded inner wall, a fixed basal annulus, static contact and a specified noise and quantization model. Hardware accuracy, drift, dynamic contacts and generalization to arbitrary pressure profiles remain unverified.
+
+## Data and methods
+
+| Directory | Contents |
+|---|---|
+| [data](data) | 820 training, 100 development and 150 test sites, each under four profiles. CSV for quick inspection and NPZ for computation |
+| [data/motion](data/motion) | Rigid translations expressed as moved centers, and rotation frames for all 155 magnets in each of 4,280 states |
+| [models](models) | Fitted inverse, 48 neural controls and 36 separate transfer controls |
+| [src](src) | Training, field integration, readout simulation, inference and scoring |
+| [forward](forward) | CAD, mesh generator, mechanical and magnetic kernels, representative equilibrium, independent checks and bounded local search |
+| [results](results) | Saved predictions, training traces and [score tables](results/tables/scores.csv) |
+| [benchmarks](benchmarks) | Supporting numerical comparisons, sensitivities and error arrays |
+
+The [135 volume index](data/finite_state_index.json) maps every site to its exact mesh, constraints, displacement, pressure and magnet motion files. Fetch only the site you need.
+
+```sh
+python src/fetch_states.py raw --site training_lower_sidewall_01
+```
+
+See [the data dictionary](DATA.md) for units, coordinate conventions, sensor assumptions and benchmark scope. Use [the reproduction guide](REPRODUCE.md) for CPU training, the optional CUDA backend, mechanical solves and integrity checks.
+
+## License
+
+Code is licensed under [MIT](LICENSE). Simulation data, CAD, meshes, results and model weights are licensed under [CC BY 4.0](LICENSE-DATA.txt). Credit **MagTouch-Curved-Static** and link to the [version](https://github.com/googo2025/MagTouch-Curved-Static/releases/tag/v2.0.0) and [license](https://creativecommons.org/licenses/by/4.0/). Indicate any modifications. External dependencies retain their own licenses.

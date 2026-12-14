@@ -1,0 +1,7 @@
+-r ../requirements.txt
+ngsolve==6.2.2606
+netgen-mesher==6.2.2606
+netgen_occt==7.8.1
+ngsolve_openblas==0.3.33
+scikit-fem==12.0.2
+gmsh==4.15.2

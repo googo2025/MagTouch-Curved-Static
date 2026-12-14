@@ -1,0 +1,5 @@
+method,metric,n,mean_mm,p95_mm
+all_TRAIN_template,surface_position_error_mm,400,4.776925131941178,10.129958217978697
+all_TRAIN_template,depth_error_mm,400,0.04200729453094713,0.15183824690214462
+approximate_map_inverse_unknown_condition,surface_position_error_mm,400,2.5442041993164324,8.128620071016087
+approximate_map_inverse_unknown_condition,depth_error_mm,400,0.03167562651068406,0.11284368949815705

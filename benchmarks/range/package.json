@@ -1,0 +1,41 @@
+{
+  "observation_point_gap_mm": {
+    "minimum": 0.5999999103553559,
+    "maximum": 0.6000004408358635
+  },
+  "height_independent_UTDFN_bound": {
+    "package": "MLX90393LQ UTDFN8",
+    "local_tangent_bounds_mm": [
+      1.3,
+      1.55
+    ],
+    "maximum_package_height_mm": 0.4,
+    "sensitive_depth_model": "Any sensitive height inside the0--0.40mm body; no use of drawn0.16mm as a tolerance guarantee.",
+    "in_plane_yaw": "Any angle about the fixed outward chipZ; not an arbitrary3D mounting tilt.",
+    "per_site_lower_clearance_bound_mm": [
+      0.05250918623711698,
+      0.05250918623711698,
+      0.05250918623711698,
+      0.05250918623711698,
+      0.05250909754044031,
+      0.05250909754044031,
+      0.05250909754044031,
+      0.05250909754044031,
+      0.05250918623711165,
+      0.05250869173499595,
+      0.05250869173499595,
+      0.05250869173499595,
+      0.05250869173499595,
+      0.05250842985519277,
+      0.05250842985519277,
+      0.05250842985519277,
+      0.05250842985519277
+    ],
+    "minimum_lower_clearance_bound_mm": 0.05250842985519277,
+    "maximum_stored_position_chipZ_nonalignment_mm": 8.222058809738932e-06,
+    "minimum_bare_center_separation_mm": 13.400000037927535,
+    "bounding_sphere_pair_clearance_lower_bound_mm": 9.27568191246728,
+    "minimum_basal_z_lower_bound_mm": 22.937840937269872,
+    "physical_reference_points_moved": false
+  }
+}

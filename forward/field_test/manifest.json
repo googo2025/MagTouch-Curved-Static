@@ -1,0 +1,15 @@
+{
+  "schema": "bonded-magnetic-check-1",
+  "states": 20,
+  "files": {
+    "magnetic_core.py": "d27922323eec443b96bca16d0401c8f3b8bd886404a0ee1f15826a60b45804b6",
+    "states.csv": "dc54a8adbece610bdebfe04a67137eb0e16f81a909452372ad957c5e314b13c3",
+    "poles.py": "cb1fdee463aed00db57cae97858c65a74d3564a09e2af3b4e6285026fb451cc1",
+    "poses.npz": "c7a21923ee8582f94bc6d49c5b8249b0b625ef63b0dbc42551eb70c30f9b762b",
+    "expected.csv": "b01a08af632d4b99b98057a012fab938b9809faaae1a8bb1041a43ed6cbc7bc7",
+    "reference.npz": "acab9e0908971484e6424b6206f7a792858366758396a823d0dcead19fb3f005",
+    "legacy_core.py": "b78c2a45a2c4cf95bdb1eca28f949b300d8e1d6927d063e0d115f6890c060cbd",
+    "reproduce.py": "a800fc4637badf68ea42f92f5782abe0ea71dc2961c170882353dfaeed5f6b16",
+    "requirements.txt": "6afb83d59515deb526c4879fe45c151289c53c8b2bd6c073dfcd3702132e51ac"
+  }
+}

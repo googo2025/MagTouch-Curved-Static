@@ -1,0 +1,2287 @@
+[
+  {
+    "file": "states-training-0001.zip",
+    "sha256": "35241adf69eca63b449623dc6f59aa308d29a73efe0a89c948880d8a638fb293",
+    "size": 231971011,
+    "split": "training",
+    "sites": [
+      "training_lower_sidewall_01",
+      "training_lower_sidewall_02",
+      "training_lower_sidewall_03",
+      "training_lower_sidewall_04",
+      "training_lower_sidewall_05",
+      "training_lower_sidewall_06",
+      "training_lower_sidewall_07",
+      "training_lower_sidewall_08"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0002.zip",
+    "sha256": "73cee4a2ccbf8a2a8a3c22257ed67def61d584260ddd6ecc06d4c991d479eddf",
+    "size": 232965268,
+    "split": "training",
+    "sites": [
+      "training_lower_sidewall_09",
+      "training_lower_sidewall_10",
+      "training_lower_sidewall_11",
+      "training_lower_sidewall_12",
+      "training_lower_sidewall_13",
+      "training_lower_sidewall_14",
+      "training_lower_sidewall_15",
+      "training_lower_sidewall_16"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0003.zip",
+    "sha256": "ac26b057139d0711e137e4cbbd197df10d6449b10b5a8ab88d841cfc5bd7b634",
+    "size": 232436364,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_01",
+      "training_middle_sidewall_02",
+      "training_middle_sidewall_03",
+      "training_middle_sidewall_04",
+      "training_middle_sidewall_05",
+      "training_middle_sidewall_06",
+      "training_middle_sidewall_07",
+      "training_middle_sidewall_08"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0004.zip",
+    "sha256": "16f022eeeb40142d975aa7f82f807ed6bdd0807961835036c48e1c0dfab7bff5",
+    "size": 232514467,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_09",
+      "training_middle_sidewall_10",
+      "training_middle_sidewall_11",
+      "training_middle_sidewall_12",
+      "training_middle_sidewall_13",
+      "training_middle_sidewall_14",
+      "training_middle_sidewall_15",
+      "training_middle_sidewall_16"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0005.zip",
+    "sha256": "be1cadcaa4632683eee3b8df33f07108e82a495b6497ffc5fa90196970438628",
+    "size": 250374670,
+    "split": "training",
+    "sites": [
+      "training_seam_sidewall_01",
+      "training_seam_sidewall_02",
+      "training_seam_sidewall_03",
+      "training_seam_sidewall_04",
+      "training_seam_sidewall_05",
+      "training_seam_sidewall_06",
+      "training_seam_sidewall_07",
+      "training_seam_sidewall_08"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0006.zip",
+    "sha256": "12b021a24373dd348fa3f21b48fbd388ee793ab715f290858f61d30a78aad177",
+    "size": 234126715,
+    "split": "training",
+    "sites": [
+      "training_seam_sidewall_09",
+      "training_seam_sidewall_10",
+      "training_seam_sidewall_11",
+      "training_seam_sidewall_12",
+      "training_seam_sidewall_13",
+      "training_seam_sidewall_14",
+      "training_seam_sidewall_15",
+      "training_seam_sidewall_16"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0007.zip",
+    "sha256": "c2b483fce572bf76f77975f5d8405be47c143ff6c1b1c6bdf3d1e8da2b9996fb",
+    "size": 234422759,
+    "split": "training",
+    "sites": [
+      "training_seam_cap_01",
+      "training_seam_cap_02",
+      "training_seam_cap_03",
+      "training_seam_cap_04",
+      "training_seam_cap_05",
+      "training_seam_cap_06",
+      "training_seam_cap_07",
+      "training_seam_cap_08"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0008.zip",
+    "sha256": "ed1aa0e991926db2774e257752c602272a6ad8bb953666bb76812b0fba9dae58",
+    "size": 235037255,
+    "split": "training",
+    "sites": [
+      "training_seam_cap_09",
+      "training_seam_cap_10",
+      "training_seam_cap_11",
+      "training_seam_cap_12",
+      "training_seam_cap_13",
+      "training_seam_cap_14",
+      "training_seam_cap_15",
+      "training_seam_cap_16"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0009.zip",
+    "sha256": "e3afbb4c45196c20b25151773565adbd155768d42c14551ee20ff95efa3dd197",
+    "size": 232539365,
+    "split": "training",
+    "sites": [
+      "training_cap_interior_01",
+      "training_cap_interior_02",
+      "training_cap_interior_03",
+      "training_cap_interior_04",
+      "training_cap_interior_05",
+      "training_cap_interior_06",
+      "training_cap_interior_07",
+      "training_cap_interior_08"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0010.zip",
+    "sha256": "a0ed38bce90c76483ba920366b5c995928cccf17c8f77da82bac29ee34ad761d",
+    "size": 231718865,
+    "split": "training",
+    "sites": [
+      "training_cap_interior_09",
+      "training_cap_interior_10",
+      "training_cap_interior_11",
+      "training_cap_interior_12",
+      "training_cap_interior_13",
+      "training_cap_interior_14",
+      "training_cap_interior_15",
+      "training_cap_interior_16"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0011.zip",
+    "sha256": "8e8b564098740ed386f08afabcffcb74ed23194a7a5629aca7bf9896592a105b",
+    "size": 232532021,
+    "split": "training",
+    "sites": [
+      "training_lower_sidewall_017",
+      "training_lower_sidewall_018",
+      "training_lower_sidewall_019",
+      "training_lower_sidewall_020",
+      "training_lower_sidewall_021",
+      "training_lower_sidewall_022",
+      "training_lower_sidewall_023",
+      "training_lower_sidewall_024"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0012.zip",
+    "sha256": "601449792a7de72070fb9f61e8e04317d301770f00b39e0f52e888f850bfd1e0",
+    "size": 231589526,
+    "split": "training",
+    "sites": [
+      "training_lower_sidewall_025",
+      "training_lower_sidewall_026",
+      "training_lower_sidewall_027",
+      "training_lower_sidewall_028",
+      "training_lower_sidewall_029",
+      "training_lower_sidewall_030",
+      "training_lower_sidewall_031",
+      "training_lower_sidewall_032"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0013.zip",
+    "sha256": "5aafa2bcb5ad10e7fbb4459f6b085f3dc04a8f9950158a2e01f0fafb0372c752",
+    "size": 232249662,
+    "split": "training",
+    "sites": [
+      "training_lower_sidewall_033",
+      "training_lower_sidewall_034",
+      "training_lower_sidewall_035",
+      "training_lower_sidewall_036",
+      "training_lower_sidewall_037",
+      "training_lower_sidewall_038",
+      "training_lower_sidewall_039",
+      "training_lower_sidewall_040"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0014.zip",
+    "sha256": "9ff82b001f004d590c96962887d17d7e81f590fcc22cfe431df2997e8a616d50",
+    "size": 232627305,
+    "split": "training",
+    "sites": [
+      "training_lower_sidewall_041",
+      "training_lower_sidewall_042",
+      "training_lower_sidewall_043",
+      "training_lower_sidewall_044",
+      "training_lower_sidewall_045",
+      "training_lower_sidewall_046",
+      "training_lower_sidewall_047",
+      "training_lower_sidewall_048"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0015.zip",
+    "sha256": "8f84a2cc154a48a2aa7288a5d5ba113589d68943c6a8f18b37b377f6b07b58c2",
+    "size": 232302042,
+    "split": "training",
+    "sites": [
+      "training_lower_sidewall_049",
+      "training_lower_sidewall_050",
+      "training_lower_sidewall_051",
+      "training_lower_sidewall_052",
+      "training_lower_sidewall_053",
+      "training_lower_sidewall_054",
+      "training_lower_sidewall_055",
+      "training_lower_sidewall_056"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0016.zip",
+    "sha256": "c179256453600370060ae65c11468e1c97c798ab4b73aac6cb655e7b02440518",
+    "size": 247537459,
+    "split": "training",
+    "sites": [
+      "training_lower_sidewall_057",
+      "training_lower_sidewall_058",
+      "training_lower_sidewall_059",
+      "training_lower_sidewall_060",
+      "training_lower_sidewall_061",
+      "training_lower_sidewall_062",
+      "training_lower_sidewall_063",
+      "training_lower_sidewall_064"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0017.zip",
+    "sha256": "f1c1e3ac4b9b0daf6892398d189f7ca5b8b9b491dc4b6f79dc9d85620d9d2402",
+    "size": 232603661,
+    "split": "training",
+    "sites": [
+      "training_lower_sidewall_065",
+      "training_lower_sidewall_066",
+      "training_lower_sidewall_067",
+      "training_lower_sidewall_068",
+      "training_lower_sidewall_069",
+      "training_lower_sidewall_070",
+      "training_lower_sidewall_071",
+      "training_lower_sidewall_072"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0018.zip",
+    "sha256": "3ff62f5a1f25358d6f7d4bd0404fa5481e64f575481330df833993138060afba",
+    "size": 232562891,
+    "split": "training",
+    "sites": [
+      "training_lower_sidewall_073",
+      "training_lower_sidewall_074",
+      "training_lower_sidewall_075",
+      "training_lower_sidewall_076",
+      "training_lower_sidewall_077",
+      "training_lower_sidewall_078",
+      "training_lower_sidewall_079",
+      "training_lower_sidewall_080"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0019.zip",
+    "sha256": "851d7875e89b600735d590bebeb6f7e70802e36161cbae85552e84c69c095f85",
+    "size": 231926853,
+    "split": "training",
+    "sites": [
+      "training_lower_sidewall_081",
+      "training_lower_sidewall_082",
+      "training_lower_sidewall_083",
+      "training_lower_sidewall_084",
+      "training_lower_sidewall_085",
+      "training_lower_sidewall_086",
+      "training_lower_sidewall_087",
+      "training_lower_sidewall_088"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0020.zip",
+    "sha256": "069d3d0fdee177271c233395b68f8ff66e0db7a467edb58708a7a214b1956371",
+    "size": 231748941,
+    "split": "training",
+    "sites": [
+      "training_lower_sidewall_089",
+      "training_lower_sidewall_090",
+      "training_lower_sidewall_091",
+      "training_lower_sidewall_092",
+      "training_lower_sidewall_093",
+      "training_lower_sidewall_094",
+      "training_lower_sidewall_095",
+      "training_lower_sidewall_096"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0021.zip",
+    "sha256": "67c9f8ea4671acfe631576fd312636757282b28b6d71480d167d0916e45fac57",
+    "size": 232111462,
+    "split": "training",
+    "sites": [
+      "training_lower_sidewall_097",
+      "training_lower_sidewall_098",
+      "training_lower_sidewall_099",
+      "training_lower_sidewall_100",
+      "training_lower_sidewall_101",
+      "training_lower_sidewall_102",
+      "training_lower_sidewall_103",
+      "training_lower_sidewall_104"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0022.zip",
+    "sha256": "1e5b448db30799e5fb10d3c51d3c5242a94aaf1311c8bb73333cfbd63bc58b57",
+    "size": 232588196,
+    "split": "training",
+    "sites": [
+      "training_lower_sidewall_105",
+      "training_lower_sidewall_106",
+      "training_lower_sidewall_107",
+      "training_lower_sidewall_108",
+      "training_lower_sidewall_109",
+      "training_lower_sidewall_110",
+      "training_lower_sidewall_111",
+      "training_lower_sidewall_112"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0023.zip",
+    "sha256": "c530353089b49f338946cb1263b973700d45f970ac68ac167a1d3bb2ff0341b7",
+    "size": 232307500,
+    "split": "training",
+    "sites": [
+      "training_lower_sidewall_113",
+      "training_lower_sidewall_114",
+      "training_lower_sidewall_115",
+      "training_lower_sidewall_116",
+      "training_lower_sidewall_117",
+      "training_lower_sidewall_118",
+      "training_lower_sidewall_119",
+      "training_lower_sidewall_120"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0024.zip",
+    "sha256": "e862f9439f9b2402c9be9f9569e0858142e5dbc0e94d7a5f70404d7e38aa11ec",
+    "size": 232352406,
+    "split": "training",
+    "sites": [
+      "training_lower_sidewall_121",
+      "training_lower_sidewall_122",
+      "training_lower_sidewall_123",
+      "training_lower_sidewall_124",
+      "training_lower_sidewall_125",
+      "training_seam_sidewall_017",
+      "training_seam_sidewall_018",
+      "training_seam_sidewall_019"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0025.zip",
+    "sha256": "defb0d9a4c8bdc217f3d89cefdd81b5fa799b9d2394b7c5267ae785c9b36fe54",
+    "size": 233496348,
+    "split": "training",
+    "sites": [
+      "training_seam_sidewall_020",
+      "training_seam_sidewall_021",
+      "training_seam_sidewall_022",
+      "training_seam_sidewall_023",
+      "training_seam_sidewall_024",
+      "training_seam_sidewall_025",
+      "training_seam_sidewall_026",
+      "training_seam_sidewall_027"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0026.zip",
+    "sha256": "c0cb712788a35ea452e42adcc9e8220a3ac7ef42306637748b577e547401b94b",
+    "size": 237560437,
+    "split": "training",
+    "sites": [
+      "training_seam_sidewall_028",
+      "training_seam_sidewall_029",
+      "training_seam_sidewall_030",
+      "training_seam_sidewall_031",
+      "training_seam_sidewall_032",
+      "training_seam_sidewall_033",
+      "training_seam_sidewall_034",
+      "training_seam_sidewall_035"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0027.zip",
+    "sha256": "5cd4127bb1d8305d1ba4d1716a3ac628fef3ff3c07e04c9b8c21c3f1e72aaf90",
+    "size": 234835834,
+    "split": "training",
+    "sites": [
+      "training_seam_sidewall_036",
+      "training_seam_sidewall_037",
+      "training_seam_sidewall_038",
+      "training_seam_sidewall_039",
+      "training_seam_sidewall_040",
+      "training_seam_cap_017",
+      "training_seam_cap_018",
+      "training_seam_cap_019"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0028.zip",
+    "sha256": "43314760085a5905ad325ef041ce67aae709dbfbde85d36f16896747f55867e7",
+    "size": 235058614,
+    "split": "training",
+    "sites": [
+      "training_seam_cap_020",
+      "training_seam_cap_021",
+      "training_seam_cap_022",
+      "training_seam_cap_023",
+      "training_seam_cap_024",
+      "training_seam_cap_025",
+      "training_seam_cap_026",
+      "training_cap_interior_017"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0029.zip",
+    "sha256": "2c978ab8c04a1ea08ddac94ae8e0490f1be3d70b1e45ba1780313879f6ee07ae",
+    "size": 231595689,
+    "split": "training",
+    "sites": [
+      "training_cap_interior_018",
+      "training_cap_interior_019",
+      "training_cap_interior_020",
+      "training_cap_interior_021",
+      "training_cap_interior_022",
+      "training_cap_interior_023",
+      "training_cap_interior_024",
+      "training_cap_interior_025"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0030.zip",
+    "sha256": "40a997223bb598e7edf830299b2292f0aed4a436b91f2a5308d80478f9718f9b",
+    "size": 232155843,
+    "split": "training",
+    "sites": [
+      "training_cap_interior_026",
+      "training_cap_interior_027",
+      "training_cap_interior_028",
+      "training_cap_interior_029",
+      "training_cap_interior_030",
+      "training_cap_interior_031",
+      "training_cap_interior_032",
+      "training_cap_interior_033"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0031.zip",
+    "sha256": "3cbe4d321ee49c1eb373a59d3458f6f11e07d82dc26fb6233b4ce9b80c7255a0",
+    "size": 232967258,
+    "split": "training",
+    "sites": [
+      "training_cap_interior_034",
+      "training_cap_interior_035",
+      "training_cap_interior_036",
+      "training_cap_interior_037",
+      "training_cap_interior_038",
+      "training_cap_interior_039",
+      "training_cap_interior_040",
+      "training_cap_interior_041"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0032.zip",
+    "sha256": "22d2c43da6fbd73b402654bcc29690644fb03e423a42bcc323c9ba23a4ea607b",
+    "size": 232886253,
+    "split": "training",
+    "sites": [
+      "training_cap_interior_042",
+      "training_cap_interior_043",
+      "training_cap_interior_044",
+      "training_cap_interior_045",
+      "training_cap_interior_046",
+      "training_cap_interior_047",
+      "training_cap_interior_048",
+      "training_cap_interior_049"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0033.zip",
+    "sha256": "cd333b1a3c07d7f0f65f2af13b6a92b69ae0952b82e948b4514c90fcb203f6e4",
+    "size": 232267653,
+    "split": "training",
+    "sites": [
+      "training_cap_interior_050",
+      "training_cap_interior_051",
+      "training_cap_interior_052",
+      "training_cap_interior_053",
+      "training_cap_interior_054",
+      "training_cap_interior_055",
+      "training_cap_interior_056",
+      "training_cap_interior_057"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0034.zip",
+    "sha256": "051cbcd0954c9d27fa8b142474c37b31f491c989668c000eea10edf66d2de488",
+    "size": 232502373,
+    "split": "training",
+    "sites": [
+      "training_cap_interior_058",
+      "training_cap_interior_059",
+      "training_cap_interior_060",
+      "training_cap_interior_061",
+      "training_cap_interior_062",
+      "training_cap_interior_063",
+      "training_cap_interior_064",
+      "training_cap_interior_065"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0035.zip",
+    "sha256": "09ab00fe547a1d8c99ddd06963b0d164ec49d66d48f3156e807591009485e25d",
+    "size": 232012314,
+    "split": "training",
+    "sites": [
+      "training_cap_interior_066",
+      "training_cap_interior_067",
+      "training_cap_interior_068",
+      "training_cap_interior_069",
+      "training_cap_interior_070",
+      "training_cap_interior_071",
+      "training_cap_interior_072",
+      "training_cap_interior_073"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0036.zip",
+    "sha256": "c6a6524ec93e24460dfef7091bae1a6933af00991c172d3edab126137666b418",
+    "size": 232286145,
+    "split": "training",
+    "sites": [
+      "training_cap_interior_074",
+      "training_cap_interior_075",
+      "training_cap_interior_076",
+      "training_cap_interior_077",
+      "training_cap_interior_078",
+      "training_cap_interior_079",
+      "training_cap_interior_080",
+      "training_cap_interior_081"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0037.zip",
+    "sha256": "6db714c4e3a6e41aef7a33e5cef5917cdc4b5027a8a7aba3e276c8a971945bcd",
+    "size": 247980987,
+    "split": "training",
+    "sites": [
+      "training_cap_interior_082",
+      "training_cap_interior_083",
+      "training_cap_interior_084",
+      "training_cap_interior_085",
+      "training_cap_interior_086",
+      "training_cap_interior_087",
+      "training_cap_interior_088",
+      "training_cap_interior_089"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0038.zip",
+    "sha256": "1bf734cbda3a826cae76d00662c19388427ae36910a9a62cf37761834f4241d7",
+    "size": 231593477,
+    "split": "training",
+    "sites": [
+      "training_cap_interior_090",
+      "training_cap_interior_091",
+      "training_cap_interior_092",
+      "training_cap_interior_093",
+      "training_cap_interior_094",
+      "training_cap_interior_095",
+      "training_cap_interior_096",
+      "training_cap_interior_097"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0039.zip",
+    "sha256": "1a860fd20c123688580af5add5078fee0f856b629e29dc290bca8cdbd4df8b89",
+    "size": 232285353,
+    "split": "training",
+    "sites": [
+      "training_cap_interior_098",
+      "training_cap_interior_099",
+      "training_cap_interior_100",
+      "training_cap_interior_101",
+      "training_cap_interior_102",
+      "training_cap_interior_103",
+      "training_cap_interior_104",
+      "training_cap_interior_105"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0040.zip",
+    "sha256": "74fc848252b857c1ec093d3a32d5a1b2c6070e30e49034158bf5f232937896e6",
+    "size": 232630254,
+    "split": "training",
+    "sites": [
+      "training_cap_interior_106",
+      "training_cap_interior_107",
+      "training_cap_interior_108",
+      "training_cap_interior_109",
+      "training_cap_interior_110",
+      "training_cap_interior_111",
+      "training_cap_interior_112",
+      "training_cap_interior_113"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0041.zip",
+    "sha256": "3d3e49b3457cb91f0660c279081a41911a7b9782faab00335285cf656e35e5ce",
+    "size": 232334288,
+    "split": "training",
+    "sites": [
+      "training_cap_interior_114",
+      "training_cap_interior_115",
+      "training_cap_interior_116",
+      "training_cap_interior_117",
+      "training_cap_interior_118",
+      "training_cap_interior_119",
+      "training_middle_sidewall_017",
+      "training_middle_sidewall_018"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0042.zip",
+    "sha256": "f0348c730dcc55a6162b4cfc8ea5a847bbe8329b22ba86df4a5885190f8f8bca",
+    "size": 232740266,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_019",
+      "training_middle_sidewall_020",
+      "training_middle_sidewall_021",
+      "training_middle_sidewall_022",
+      "training_middle_sidewall_023",
+      "training_middle_sidewall_024",
+      "training_middle_sidewall_025",
+      "training_middle_sidewall_026"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0043.zip",
+    "sha256": "d4306225d7123df9c131394698cd43dbbb64b4b0e6cc04d157c41bebdf2753ba",
+    "size": 233481157,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_027",
+      "training_middle_sidewall_028",
+      "training_middle_sidewall_029",
+      "training_middle_sidewall_030",
+      "training_middle_sidewall_031",
+      "training_middle_sidewall_032",
+      "training_middle_sidewall_033",
+      "training_middle_sidewall_034"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0044.zip",
+    "sha256": "af144e8252f620b387254d58fd837520214143e49e831fe9d060bd76ab663fa7",
+    "size": 233366900,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_035",
+      "training_middle_sidewall_036",
+      "training_middle_sidewall_037",
+      "training_middle_sidewall_038",
+      "training_middle_sidewall_039",
+      "training_middle_sidewall_040",
+      "training_middle_sidewall_041",
+      "training_middle_sidewall_042"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0045.zip",
+    "sha256": "5dcfb4400573560e2ac2e854b28f5965bce41baf20171ec2afc6a3a91595b215",
+    "size": 232597006,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_043",
+      "training_middle_sidewall_044",
+      "training_middle_sidewall_045",
+      "training_middle_sidewall_046",
+      "training_middle_sidewall_047",
+      "training_middle_sidewall_048",
+      "training_middle_sidewall_049",
+      "training_middle_sidewall_050"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0046.zip",
+    "sha256": "34b2fbd7e8f5083c78754333de8c460b1d17b31977f482bb021c9cf4a29294f0",
+    "size": 233140329,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_051",
+      "training_middle_sidewall_052",
+      "training_middle_sidewall_053",
+      "training_middle_sidewall_054",
+      "training_middle_sidewall_055",
+      "training_middle_sidewall_056",
+      "training_middle_sidewall_057",
+      "training_middle_sidewall_058"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0047.zip",
+    "sha256": "8731998b45b14e3de8db5964ad7bc2f9b3be7df4c59425559294a03ebc401746",
+    "size": 233304973,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_059",
+      "training_middle_sidewall_060",
+      "training_middle_sidewall_061",
+      "training_middle_sidewall_062",
+      "training_middle_sidewall_063",
+      "training_middle_sidewall_064",
+      "training_middle_sidewall_065",
+      "training_middle_sidewall_066"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0048.zip",
+    "sha256": "790a5a15210cd5f55dc2210e4cd1d5da40e9dffed111c5f6f085277ef79e54d2",
+    "size": 232318817,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_067",
+      "training_middle_sidewall_068",
+      "training_middle_sidewall_069",
+      "training_middle_sidewall_070",
+      "training_middle_sidewall_071",
+      "training_middle_sidewall_072",
+      "training_middle_sidewall_073",
+      "training_middle_sidewall_074"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0049.zip",
+    "sha256": "f69809cb0fca3f92491c0f003775d7b5483b6c8139fcf07a27c550eba43e8200",
+    "size": 232832695,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_075",
+      "training_middle_sidewall_076",
+      "training_middle_sidewall_077",
+      "training_middle_sidewall_078",
+      "training_middle_sidewall_079",
+      "training_middle_sidewall_080",
+      "training_middle_sidewall_081",
+      "training_middle_sidewall_082"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0050.zip",
+    "sha256": "d9044f26c7106659d619413c788a90d736fba2ba88d0e286f7f301a68568a395",
+    "size": 232844562,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_083",
+      "training_middle_sidewall_084",
+      "training_middle_sidewall_085",
+      "training_middle_sidewall_086",
+      "training_middle_sidewall_087",
+      "training_middle_sidewall_088",
+      "training_middle_sidewall_089",
+      "training_middle_sidewall_090"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0051.zip",
+    "sha256": "64e94ab3ec1a68c0983c61a20200cccc3bb5680352df7289966b04c9809f7e40",
+    "size": 232617392,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_091",
+      "training_middle_sidewall_092",
+      "training_middle_sidewall_093",
+      "training_middle_sidewall_094",
+      "training_middle_sidewall_095",
+      "training_middle_sidewall_096",
+      "training_middle_sidewall_097",
+      "training_middle_sidewall_098"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0052.zip",
+    "sha256": "883691f2052feb408d78b6255e3420c9004f7406d3d32ceded002a31296c6897",
+    "size": 232499972,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_099",
+      "training_middle_sidewall_100",
+      "training_middle_sidewall_101",
+      "training_middle_sidewall_102",
+      "training_middle_sidewall_103",
+      "training_middle_sidewall_104",
+      "training_middle_sidewall_105",
+      "training_middle_sidewall_106"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0053.zip",
+    "sha256": "b838d8e62ded14469b7d77cd4bdf85a3c31ff52acff62c88e48196ca822b7dcd",
+    "size": 233806209,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_107",
+      "training_middle_sidewall_108",
+      "training_middle_sidewall_109",
+      "training_middle_sidewall_110",
+      "training_middle_sidewall_111",
+      "training_middle_sidewall_112",
+      "training_middle_sidewall_113",
+      "training_middle_sidewall_114"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0054.zip",
+    "sha256": "cf591fe1103cd748f2a328b493c73cea9de6634ef71211fe6031bfb76896f1d0",
+    "size": 233657047,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_115",
+      "training_middle_sidewall_116",
+      "training_middle_sidewall_117",
+      "training_middle_sidewall_118",
+      "training_middle_sidewall_119",
+      "training_middle_sidewall_120",
+      "training_middle_sidewall_121",
+      "training_middle_sidewall_122"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0055.zip",
+    "sha256": "533c1f8558100c8448b936782dde7057bf6532ff5a91055c9e8e12aaee5edc59",
+    "size": 232306047,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_123",
+      "training_middle_sidewall_124",
+      "training_middle_sidewall_125",
+      "training_middle_sidewall_126",
+      "training_middle_sidewall_127",
+      "training_middle_sidewall_128",
+      "training_middle_sidewall_129",
+      "training_middle_sidewall_130"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0056.zip",
+    "sha256": "8dfaffbc7c158ee66e92e114a2b90a8c3ec0ebe51b260e2c9add6baeae4797ae",
+    "size": 232206524,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_131",
+      "training_middle_sidewall_132",
+      "training_middle_sidewall_133",
+      "training_middle_sidewall_134",
+      "training_middle_sidewall_135",
+      "training_middle_sidewall_136",
+      "training_middle_sidewall_137",
+      "training_middle_sidewall_138"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0057.zip",
+    "sha256": "a9c52b221eadcf6f8bb6da09393e5a1a2591e724e8c35b01d99115674ede214e",
+    "size": 232817626,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_139",
+      "training_middle_sidewall_140",
+      "training_middle_sidewall_141",
+      "training_middle_sidewall_142",
+      "training_middle_sidewall_143",
+      "training_middle_sidewall_144",
+      "training_middle_sidewall_145",
+      "training_middle_sidewall_146"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0058.zip",
+    "sha256": "e81e6e8badb28a445965ee7c2975a3c43385ad551be03b66b5ce3782503aaee8",
+    "size": 232720994,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_147",
+      "training_middle_sidewall_148",
+      "training_middle_sidewall_149",
+      "training_middle_sidewall_150",
+      "training_middle_sidewall_151",
+      "training_middle_sidewall_152",
+      "training_middle_sidewall_153",
+      "training_middle_sidewall_154"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0059.zip",
+    "sha256": "4777f70823be31eec439758db464a00299baceb66ba282e4502735f71b22363b",
+    "size": 232447769,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_155",
+      "training_middle_sidewall_156",
+      "training_middle_sidewall_157",
+      "training_middle_sidewall_158",
+      "training_middle_sidewall_159",
+      "training_middle_sidewall_160",
+      "training_middle_sidewall_161",
+      "training_middle_sidewall_162"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0060.zip",
+    "sha256": "ed3ffce1db9fce9f3cd281781844e2ffc942330fe4e314f7c7e1afed1c0671f5",
+    "size": 232086904,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_163",
+      "training_middle_sidewall_164",
+      "training_middle_sidewall_165",
+      "training_middle_sidewall_166",
+      "training_middle_sidewall_167",
+      "training_middle_sidewall_168",
+      "training_middle_sidewall_169",
+      "training_middle_sidewall_170"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0061.zip",
+    "sha256": "bd7bcdf1ef0aa18dd9c28d78879fd534bd12a5f99685bb7c8d594bec4319b650",
+    "size": 233038812,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_171",
+      "training_middle_sidewall_172",
+      "training_middle_sidewall_173",
+      "training_middle_sidewall_174",
+      "training_middle_sidewall_175",
+      "training_middle_sidewall_176",
+      "training_middle_sidewall_177",
+      "training_middle_sidewall_178"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0062.zip",
+    "sha256": "cd75a8e8d7f3b97c6ecb373a06d4d684d459b8341cee9ca44cce0f2414485cbb",
+    "size": 232731183,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_179",
+      "training_middle_sidewall_180",
+      "training_middle_sidewall_181",
+      "training_middle_sidewall_182",
+      "training_middle_sidewall_183",
+      "training_middle_sidewall_184",
+      "training_middle_sidewall_185",
+      "training_middle_sidewall_186"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0063.zip",
+    "sha256": "6c22220113e162930cb203a5ba56565b8c049051ea93b83549d379591148f53b",
+    "size": 233002110,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_187",
+      "training_middle_sidewall_188",
+      "training_middle_sidewall_189",
+      "training_middle_sidewall_190",
+      "training_middle_sidewall_191",
+      "training_middle_sidewall_192",
+      "training_middle_sidewall_193",
+      "training_middle_sidewall_194"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0064.zip",
+    "sha256": "d1df3cb6f0820818471690b2a019e78168fc8dd8365d67ac4a01e37084f395b7",
+    "size": 231862330,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_195",
+      "training_middle_sidewall_196",
+      "training_middle_sidewall_197",
+      "training_middle_sidewall_198",
+      "training_middle_sidewall_199",
+      "training_middle_sidewall_200",
+      "training_middle_sidewall_201",
+      "training_middle_sidewall_202"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0065.zip",
+    "sha256": "ae1b464e6a0eedd6a65ee8afcd69a00fbe0d7f2986b4be4f5366b21fc9ac9b84",
+    "size": 232322402,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_203",
+      "training_middle_sidewall_204",
+      "training_middle_sidewall_205",
+      "training_middle_sidewall_206",
+      "training_middle_sidewall_207",
+      "training_middle_sidewall_208",
+      "training_middle_sidewall_209",
+      "training_middle_sidewall_210"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0066.zip",
+    "sha256": "7840f358d933d6c62bc4ee3630fb2b559f1b1c46c67441259c73066fa3931f78",
+    "size": 232281887,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_211",
+      "training_middle_sidewall_212",
+      "training_middle_sidewall_213",
+      "training_middle_sidewall_214",
+      "training_middle_sidewall_215",
+      "training_middle_sidewall_216",
+      "training_middle_sidewall_217",
+      "training_middle_sidewall_218"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0067.zip",
+    "sha256": "651e8867908d4b840e918f18d9e2460bdf4da094b6acb22a0ffb79dada475fe6",
+    "size": 233168935,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_219",
+      "training_middle_sidewall_220",
+      "training_middle_sidewall_221",
+      "training_middle_sidewall_222",
+      "training_middle_sidewall_223",
+      "training_middle_sidewall_224",
+      "training_middle_sidewall_225",
+      "training_middle_sidewall_226"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0068.zip",
+    "sha256": "fd675a1252eec8286cd39376d80533a6f6b92b377918a4435cdc6797b1ebd5a3",
+    "size": 232613745,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_227",
+      "training_middle_sidewall_228",
+      "training_middle_sidewall_229",
+      "training_middle_sidewall_230",
+      "training_middle_sidewall_231",
+      "training_middle_sidewall_232",
+      "training_middle_sidewall_233",
+      "training_middle_sidewall_234"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0069.zip",
+    "sha256": "3c38d2497ec447b3bdd36c8e945bd1f35a55085a87fa8455a545e96e52696e1f",
+    "size": 232695248,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_235",
+      "training_middle_sidewall_236",
+      "training_middle_sidewall_237",
+      "training_middle_sidewall_238",
+      "training_middle_sidewall_239",
+      "training_middle_sidewall_240",
+      "training_middle_sidewall_241",
+      "training_middle_sidewall_242"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0070.zip",
+    "sha256": "4027dd215b2426b424f8de71fc4fdc11bb584915f12475954cd9072c533143eb",
+    "size": 232073925,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_243",
+      "training_middle_sidewall_244",
+      "training_middle_sidewall_245",
+      "training_middle_sidewall_246",
+      "training_middle_sidewall_247",
+      "training_middle_sidewall_248",
+      "training_middle_sidewall_249",
+      "training_middle_sidewall_250"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0071.zip",
+    "sha256": "01c5fffade7865be74766e4f2b1424a82ba1446d065c6fb03afed0ca6a297897",
+    "size": 232671221,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_251",
+      "training_middle_sidewall_252",
+      "training_middle_sidewall_253",
+      "training_middle_sidewall_254",
+      "training_middle_sidewall_255",
+      "training_middle_sidewall_256",
+      "training_middle_sidewall_257",
+      "training_middle_sidewall_258"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0072.zip",
+    "sha256": "3d507f3802ee7f38987b22c317047ebc50ad71b34e0e542df287d349e1c350af",
+    "size": 231508471,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_259",
+      "training_middle_sidewall_260",
+      "training_middle_sidewall_261",
+      "training_middle_sidewall_262",
+      "training_middle_sidewall_263",
+      "training_middle_sidewall_264",
+      "training_middle_sidewall_265",
+      "training_middle_sidewall_266"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0073.zip",
+    "sha256": "8cb8c3197092417cb6ae62c4b5e6768e3d40de2427dcc5fcd11e0008ec4574df",
+    "size": 232282055,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_267",
+      "training_middle_sidewall_268",
+      "training_middle_sidewall_269",
+      "training_middle_sidewall_270",
+      "training_middle_sidewall_271",
+      "training_middle_sidewall_272",
+      "training_middle_sidewall_273",
+      "training_middle_sidewall_274"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0074.zip",
+    "sha256": "9dc120ab362a612c5f8db2dd6bb8e0accc6ee782d61da9ee41f1631a1e8fbc42",
+    "size": 231696672,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_275",
+      "training_middle_sidewall_276",
+      "training_middle_sidewall_277",
+      "training_middle_sidewall_278",
+      "training_middle_sidewall_279",
+      "training_middle_sidewall_280",
+      "training_middle_sidewall_281",
+      "training_middle_sidewall_282"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0075.zip",
+    "sha256": "70ade19ad62024ffc40c326aa89f1a8bdb64926e62e88191d508ae5de458e6f1",
+    "size": 231849210,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_283",
+      "training_middle_sidewall_284",
+      "training_middle_sidewall_285",
+      "training_middle_sidewall_286",
+      "training_middle_sidewall_287",
+      "training_middle_sidewall_288",
+      "training_middle_sidewall_289",
+      "training_middle_sidewall_290"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0076.zip",
+    "sha256": "f6cd164fa2b58f43121f2219a103893de882292e1cce1c03f16c82cf70c88981",
+    "size": 232630683,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_291",
+      "training_middle_sidewall_292",
+      "training_middle_sidewall_293",
+      "training_middle_sidewall_294",
+      "training_middle_sidewall_295",
+      "training_middle_sidewall_296",
+      "training_middle_sidewall_297",
+      "training_middle_sidewall_298"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0077.zip",
+    "sha256": "e73960b4ad96196a0c75aed5f51f31d5e640a443827941707dd37696caaa27d0",
+    "size": 232543348,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_299",
+      "training_middle_sidewall_300",
+      "training_middle_sidewall_301",
+      "training_middle_sidewall_302",
+      "training_middle_sidewall_303",
+      "training_middle_sidewall_304",
+      "training_middle_sidewall_305",
+      "training_middle_sidewall_306"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0078.zip",
+    "sha256": "3120852a91caf21fa1ba676bfcccd9090e933dac41522a9b686cfc8b26b3df56",
+    "size": 232444357,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_307",
+      "training_middle_sidewall_308",
+      "training_middle_sidewall_309",
+      "training_middle_sidewall_310",
+      "training_middle_sidewall_311",
+      "training_middle_sidewall_312",
+      "training_middle_sidewall_313",
+      "training_middle_sidewall_314"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0079.zip",
+    "sha256": "723b285d9de348d46ec1914f55a6812c49b995e3d501a6ada5f32c1e7b6e2ccb",
+    "size": 232618072,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_315",
+      "training_middle_sidewall_316",
+      "training_middle_sidewall_317",
+      "training_middle_sidewall_318",
+      "training_middle_sidewall_319",
+      "training_middle_sidewall_320",
+      "training_middle_sidewall_321",
+      "training_middle_sidewall_322"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0080.zip",
+    "sha256": "e88ab0292c98481d9cf8dcdcad242bcf21a138f5447dd84153b3d25c396b5662",
+    "size": 232381891,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_323",
+      "training_middle_sidewall_324",
+      "training_middle_sidewall_325",
+      "training_middle_sidewall_326",
+      "training_middle_sidewall_327",
+      "training_middle_sidewall_328",
+      "training_middle_sidewall_329",
+      "training_middle_sidewall_330"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0081.zip",
+    "sha256": "728fe060b0861b67aa3888a60b66e27fcb93c699df131bae1a6e446039a55f73",
+    "size": 232152631,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_331",
+      "training_middle_sidewall_332",
+      "training_middle_sidewall_333",
+      "training_middle_sidewall_334",
+      "training_middle_sidewall_335",
+      "training_middle_sidewall_336",
+      "training_middle_sidewall_337",
+      "training_middle_sidewall_338"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0082.zip",
+    "sha256": "4aa0854a19d1fae513967fd5f854aaadd05722f81f658e998d97d408c5469582",
+    "size": 232150700,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_339",
+      "training_middle_sidewall_340",
+      "training_middle_sidewall_341",
+      "training_middle_sidewall_342",
+      "training_middle_sidewall_343",
+      "training_middle_sidewall_344",
+      "training_middle_sidewall_345",
+      "training_middle_sidewall_346"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0083.zip",
+    "sha256": "e5adfeb810d62ef5bd1aaf88dc79b0206eb11b93af2bad2a601f6c4fa7026339",
+    "size": 231836681,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_347",
+      "training_middle_sidewall_348",
+      "training_middle_sidewall_349",
+      "training_middle_sidewall_350",
+      "training_middle_sidewall_351",
+      "training_middle_sidewall_352",
+      "training_middle_sidewall_353",
+      "training_middle_sidewall_354"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0084.zip",
+    "sha256": "68c485624652eaefb86c48563b5e1824cb90294837f121e280822d502208962d",
+    "size": 232467845,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_355",
+      "training_middle_sidewall_356",
+      "training_middle_sidewall_357",
+      "training_middle_sidewall_358",
+      "training_middle_sidewall_359",
+      "training_middle_sidewall_360",
+      "training_middle_sidewall_361",
+      "training_middle_sidewall_362"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0085.zip",
+    "sha256": "3e7e0b9fb4bbcbcf8f3530d9f13508c31999d8d0ae077a6dc7749f48397816cd",
+    "size": 232351655,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_363",
+      "training_middle_sidewall_364",
+      "training_middle_sidewall_365",
+      "training_middle_sidewall_366",
+      "training_middle_sidewall_367",
+      "training_middle_sidewall_368",
+      "training_middle_sidewall_369",
+      "training_middle_sidewall_370"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0086.zip",
+    "sha256": "3a77e897ffeecbe18fd74df1823a881546df9775be0feddcfeb44057a141c5ea",
+    "size": 233612847,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_371",
+      "training_middle_sidewall_372",
+      "training_middle_sidewall_373",
+      "training_middle_sidewall_374",
+      "training_middle_sidewall_375",
+      "training_middle_sidewall_376",
+      "training_middle_sidewall_377",
+      "training_middle_sidewall_378"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0087.zip",
+    "sha256": "85944209d2b1f7d594198722d88e74c18599c9d45f0b52eaa0e10ee15c39769c",
+    "size": 233206646,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_379",
+      "training_middle_sidewall_380",
+      "training_middle_sidewall_381",
+      "training_middle_sidewall_382",
+      "training_middle_sidewall_383",
+      "training_middle_sidewall_384",
+      "training_middle_sidewall_385",
+      "training_middle_sidewall_386"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0088.zip",
+    "sha256": "b891d30807e395fb9c0ffc0efa69b50dae69c66e407742b5b480db890433f92c",
+    "size": 232754828,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_387",
+      "training_middle_sidewall_388",
+      "training_middle_sidewall_389",
+      "training_middle_sidewall_390",
+      "training_middle_sidewall_391",
+      "training_middle_sidewall_392",
+      "training_middle_sidewall_393",
+      "training_middle_sidewall_394"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0089.zip",
+    "sha256": "51b9742fef9991246b30161d3cb27c6a7baeb0f9994521eb6c4719f05d6dc553",
+    "size": 232693783,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_395",
+      "training_middle_sidewall_396",
+      "training_middle_sidewall_397",
+      "training_middle_sidewall_398",
+      "training_middle_sidewall_399",
+      "training_middle_sidewall_400",
+      "training_middle_sidewall_401",
+      "training_middle_sidewall_402"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0090.zip",
+    "sha256": "dec64f83415d6d1c49f632f74685fd4465d30705d71724fda58687073881063c",
+    "size": 233261809,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_403",
+      "training_middle_sidewall_404",
+      "training_middle_sidewall_405",
+      "training_middle_sidewall_406",
+      "training_middle_sidewall_407",
+      "training_middle_sidewall_408",
+      "training_middle_sidewall_409",
+      "training_middle_sidewall_410"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0091.zip",
+    "sha256": "4472023645a182d9f150219af79ba6d2d25247bef8f3d19c082f40fcfa43c9db",
+    "size": 233171835,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_411",
+      "training_middle_sidewall_412",
+      "training_middle_sidewall_413",
+      "training_middle_sidewall_414",
+      "training_middle_sidewall_415",
+      "training_middle_sidewall_416",
+      "training_middle_sidewall_417",
+      "training_middle_sidewall_418"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0092.zip",
+    "sha256": "f9be2af15654f139646fb8b886f6402055f290d0d47f295f8155df52a5d901e3",
+    "size": 231381061,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_419",
+      "training_middle_sidewall_420",
+      "training_middle_sidewall_421",
+      "training_middle_sidewall_422",
+      "training_middle_sidewall_423",
+      "training_middle_sidewall_424",
+      "training_middle_sidewall_425",
+      "training_middle_sidewall_426"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0093.zip",
+    "sha256": "84a62474ebe095a540630c913c5e624e62528a824a230f448c0e1886fbc198fb",
+    "size": 233092990,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_427",
+      "training_middle_sidewall_428",
+      "training_middle_sidewall_429",
+      "training_middle_sidewall_430",
+      "training_middle_sidewall_431",
+      "training_middle_sidewall_432",
+      "training_middle_sidewall_433",
+      "training_middle_sidewall_434"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0094.zip",
+    "sha256": "559e8215cb0f60fbd16f6a25a3162471df82ba9705d78c94e9f296cb10e3516b",
+    "size": 231861128,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_435",
+      "training_middle_sidewall_436",
+      "training_middle_sidewall_437",
+      "training_middle_sidewall_438",
+      "training_middle_sidewall_439",
+      "training_middle_sidewall_440",
+      "training_middle_sidewall_441",
+      "training_middle_sidewall_442"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0095.zip",
+    "sha256": "aa6849c03421b74e19604f3619bfa6e65ef7ec1a39daaa28c1dae4223cf176c5",
+    "size": 234154034,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_443",
+      "training_middle_sidewall_444",
+      "training_middle_sidewall_445",
+      "training_middle_sidewall_446",
+      "training_middle_sidewall_447",
+      "training_middle_sidewall_448",
+      "training_middle_sidewall_449",
+      "training_middle_sidewall_450"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0096.zip",
+    "sha256": "b5eb27a8b9590c1692708c21b0d2f743cde09d5bc5818cc646db610d5fed0da9",
+    "size": 232616178,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_451",
+      "training_middle_sidewall_452",
+      "training_middle_sidewall_453",
+      "training_middle_sidewall_454",
+      "training_middle_sidewall_455",
+      "training_middle_sidewall_456",
+      "training_middle_sidewall_457",
+      "training_middle_sidewall_458"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0097.zip",
+    "sha256": "03cc6cbedbd811022ecc4a7d70e3e6653a3cf0f3d3f4c5dfb3013ce43df86c98",
+    "size": 232694072,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_459",
+      "training_middle_sidewall_460",
+      "training_middle_sidewall_461",
+      "training_middle_sidewall_462",
+      "training_middle_sidewall_463",
+      "training_middle_sidewall_464",
+      "training_middle_sidewall_465",
+      "training_middle_sidewall_466"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0098.zip",
+    "sha256": "e3aeea324cc9cd8225459020335f12131d459faf84da2d02dd03eae4a3422396",
+    "size": 232239163,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_467",
+      "training_middle_sidewall_468",
+      "training_middle_sidewall_469",
+      "training_middle_sidewall_470",
+      "training_middle_sidewall_471",
+      "training_middle_sidewall_472",
+      "training_middle_sidewall_473",
+      "training_middle_sidewall_474"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0099.zip",
+    "sha256": "b66bb4260147e5481a8b74310beb4f6fb2f9342190047d59fe64b1dff402a0d1",
+    "size": 232672891,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_475",
+      "training_middle_sidewall_476",
+      "training_middle_sidewall_477",
+      "training_middle_sidewall_478",
+      "training_middle_sidewall_479",
+      "training_middle_sidewall_480",
+      "training_middle_sidewall_481",
+      "training_middle_sidewall_482"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0100.zip",
+    "sha256": "835b887bcaefac317ba965249b9cc775eb07cf0a75aa5244fc255bb51f25241a",
+    "size": 232740583,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_483",
+      "training_middle_sidewall_484",
+      "training_middle_sidewall_485",
+      "training_middle_sidewall_486",
+      "training_middle_sidewall_487",
+      "training_middle_sidewall_488",
+      "training_middle_sidewall_489",
+      "training_middle_sidewall_490"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0101.zip",
+    "sha256": "25cdd1112415c13ec988ce29cf4d2fd8ae4abb238a8fcba6bf64decede8c9c89",
+    "size": 233109384,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_491",
+      "training_middle_sidewall_492",
+      "training_middle_sidewall_493",
+      "training_middle_sidewall_494",
+      "training_middle_sidewall_495",
+      "training_middle_sidewall_496",
+      "training_middle_sidewall_497",
+      "training_middle_sidewall_498"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0102.zip",
+    "sha256": "37831945e92f9aa9c1fda37ea773668363f9c6e70391b117203790550d98790c",
+    "size": 232047657,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_499",
+      "training_middle_sidewall_500",
+      "training_middle_sidewall_501",
+      "training_middle_sidewall_502",
+      "training_middle_sidewall_503",
+      "training_middle_sidewall_504",
+      "training_middle_sidewall_505",
+      "training_middle_sidewall_506"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-training-0103.zip",
+    "sha256": "dfa48fc95c99f609d7bf4746d32dab541543a8636f22873cf4dfdd4120633dd6",
+    "size": 115887037,
+    "split": "training",
+    "sites": [
+      "training_middle_sidewall_507",
+      "training_middle_sidewall_508",
+      "training_middle_sidewall_509",
+      "training_middle_sidewall_510"
+    ],
+    "n_rows": 16
+  },
+  {
+    "file": "states-development-0001.zip",
+    "sha256": "c52ec3db561121f0dc87498fa66cadaff25d1c02a60edabf717f7bc65e923bb7",
+    "size": 231915462,
+    "split": "development",
+    "sites": [
+      "development_lower_sidewall_01",
+      "development_lower_sidewall_02",
+      "development_lower_sidewall_03",
+      "development_lower_sidewall_04",
+      "development_middle_sidewall_01",
+      "development_middle_sidewall_02",
+      "development_middle_sidewall_03",
+      "development_middle_sidewall_04"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-development-0002.zip",
+    "sha256": "9a82473ba57069b26b5e04e7e171ed7cb1210ddb67da7861b078c1ed57c29e19",
+    "size": 235147728,
+    "split": "development",
+    "sites": [
+      "development_seam_sidewall_01",
+      "development_seam_sidewall_02",
+      "development_seam_sidewall_03",
+      "development_seam_sidewall_04",
+      "development_seam_cap_01",
+      "development_seam_cap_02",
+      "development_seam_cap_03",
+      "development_seam_cap_04"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-development-0003.zip",
+    "sha256": "33d901a6932b8df28da6381208fc033262170167be30cb14dfb4ceb50b8f47ed",
+    "size": 232198289,
+    "split": "development",
+    "sites": [
+      "development_cap_interior_01",
+      "development_cap_interior_02",
+      "development_cap_interior_03",
+      "development_cap_interior_04",
+      "development_lower_sidewall_005",
+      "development_lower_sidewall_006",
+      "development_lower_sidewall_007",
+      "development_lower_sidewall_008"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-development-0004.zip",
+    "sha256": "5b4b3191e8b9d212eac75297f61008526ca47bc4d21b07f25768252ef012faed",
+    "size": 232971344,
+    "split": "development",
+    "sites": [
+      "development_lower_sidewall_009",
+      "development_lower_sidewall_010",
+      "development_lower_sidewall_011",
+      "development_lower_sidewall_012",
+      "development_lower_sidewall_013",
+      "development_lower_sidewall_014",
+      "development_lower_sidewall_015",
+      "development_lower_sidewall_016"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-development-0005.zip",
+    "sha256": "36e35b795b32c7af9451f7ec5a33381105ccdf8ec8e2bee42620c6ea84be0f1a",
+    "size": 232912678,
+    "split": "development",
+    "sites": [
+      "development_lower_sidewall_017",
+      "development_lower_sidewall_018",
+      "development_lower_sidewall_019",
+      "development_lower_sidewall_020",
+      "development_seam_sidewall_005",
+      "development_seam_sidewall_006",
+      "development_seam_sidewall_007",
+      "development_seam_sidewall_008"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-development-0006.zip",
+    "sha256": "2b75d36753209ccc2f3bb5655c3178d6f948a331c22b3d9c275f44e9ab17c6ef",
+    "size": 235980315,
+    "split": "development",
+    "sites": [
+      "development_seam_sidewall_009",
+      "development_seam_sidewall_010",
+      "development_seam_sidewall_011",
+      "development_seam_sidewall_012",
+      "development_seam_sidewall_013",
+      "development_seam_sidewall_014",
+      "development_seam_sidewall_015",
+      "development_seam_sidewall_016"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-development-0007.zip",
+    "sha256": "7f5cb4f909b53fafe06d03d529e5f49149c12133e93ab9ac1e6894a19153594d",
+    "size": 236082496,
+    "split": "development",
+    "sites": [
+      "development_seam_sidewall_017",
+      "development_seam_sidewall_018",
+      "development_seam_sidewall_019",
+      "development_seam_sidewall_020",
+      "development_seam_cap_005",
+      "development_seam_cap_006",
+      "development_seam_cap_007",
+      "development_seam_cap_008"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-development-0008.zip",
+    "sha256": "b36ceb102ada4d166c7f536d87dd140171ef6d6844d057a8a3c739a5fd97ed98",
+    "size": 235401378,
+    "split": "development",
+    "sites": [
+      "development_seam_cap_009",
+      "development_seam_cap_010",
+      "development_seam_cap_011",
+      "development_seam_cap_012",
+      "development_seam_cap_013",
+      "development_seam_cap_014",
+      "development_seam_cap_015",
+      "development_seam_cap_016"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-development-0009.zip",
+    "sha256": "1f59c76adbe73cc9cb8ac8b8d36df066d103f42dc2f1808f0af193062f1b0c53",
+    "size": 235383948,
+    "split": "development",
+    "sites": [
+      "development_seam_cap_017",
+      "development_seam_cap_018",
+      "development_seam_cap_019",
+      "development_seam_cap_020",
+      "development_cap_interior_005",
+      "development_cap_interior_006",
+      "development_cap_interior_007",
+      "development_cap_interior_008"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-development-0010.zip",
+    "sha256": "6cc13af861c36e03b94c89eca2ed14163b30c8428f02768eaf3c2d67228d81f4",
+    "size": 233105206,
+    "split": "development",
+    "sites": [
+      "development_cap_interior_009",
+      "development_cap_interior_010",
+      "development_cap_interior_011",
+      "development_cap_interior_012",
+      "development_cap_interior_013",
+      "development_cap_interior_014",
+      "development_cap_interior_015",
+      "development_cap_interior_016"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-development-0011.zip",
+    "sha256": "ea82dc5f6959d12f0a3946bc49d97ce5c090f584d4659a4f0d3fda72dd35e421",
+    "size": 233830005,
+    "split": "development",
+    "sites": [
+      "development_cap_interior_017",
+      "development_cap_interior_018",
+      "development_cap_interior_019",
+      "development_cap_interior_020",
+      "development_middle_sidewall_005",
+      "development_middle_sidewall_006",
+      "development_middle_sidewall_007",
+      "development_middle_sidewall_008"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-development-0012.zip",
+    "sha256": "f7c124a8708ee9cd3b42410c113574d480ad9f25cf995a1213ada36fc0fcf05e",
+    "size": 232409383,
+    "split": "development",
+    "sites": [
+      "development_middle_sidewall_009",
+      "development_middle_sidewall_010",
+      "development_middle_sidewall_011",
+      "development_middle_sidewall_012",
+      "development_middle_sidewall_013",
+      "development_middle_sidewall_014",
+      "development_middle_sidewall_015",
+      "development_middle_sidewall_016"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-development-0013.zip",
+    "sha256": "2176454e14179b6096ad0bb4d096ad556416074826b6b8e738b4d27a83005e51",
+    "size": 118308873,
+    "split": "development",
+    "sites": [
+      "development_middle_sidewall_017",
+      "development_middle_sidewall_018",
+      "development_middle_sidewall_019",
+      "development_middle_sidewall_020"
+    ],
+    "n_rows": 16
+  },
+  {
+    "file": "states-test-0001.zip",
+    "sha256": "9afe5bbf89e7414638036f2d67b1ed1dc22be54119786711bf580008bdc9f5fa",
+    "size": 232019629,
+    "split": "test",
+    "sites": [
+      "test_lower_sidewall_01",
+      "test_lower_sidewall_02",
+      "test_lower_sidewall_03",
+      "test_lower_sidewall_04",
+      "test_lower_sidewall_05",
+      "test_lower_sidewall_06",
+      "test_middle_sidewall_01",
+      "test_middle_sidewall_02"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-test-0002.zip",
+    "sha256": "72e8b372b2a0fe83c7d705a0c0bece0bd7983530b06ce57c2dfacae38d47887d",
+    "size": 233647368,
+    "split": "test",
+    "sites": [
+      "test_middle_sidewall_03",
+      "test_middle_sidewall_04",
+      "test_middle_sidewall_05",
+      "test_middle_sidewall_06",
+      "test_seam_sidewall_01",
+      "test_seam_sidewall_02",
+      "test_seam_sidewall_03",
+      "test_seam_sidewall_04"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-test-0003.zip",
+    "sha256": "d48d9cfa2f7212c6aef5aedfa2a9c4524b959ebc111f3136e6e0583c374bacc8",
+    "size": 234743747,
+    "split": "test",
+    "sites": [
+      "test_seam_sidewall_05",
+      "test_seam_sidewall_06",
+      "test_seam_cap_01",
+      "test_seam_cap_02",
+      "test_seam_cap_03",
+      "test_seam_cap_04",
+      "test_seam_cap_05",
+      "test_seam_cap_06"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-test-0004.zip",
+    "sha256": "60040ca2646d783f46b874e6f71fe0ac439d8ca99ab49246adb849a6b184afb0",
+    "size": 231896083,
+    "split": "test",
+    "sites": [
+      "test_cap_interior_01",
+      "test_cap_interior_02",
+      "test_cap_interior_03",
+      "test_cap_interior_04",
+      "test_cap_interior_05",
+      "test_cap_interior_06",
+      "test_lower_sidewall_007",
+      "test_lower_sidewall_008"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-test-0005.zip",
+    "sha256": "a7925d313fc9f1f65f495de4502902081c1638d4dec543e9a8b1f419b87dc13f",
+    "size": 231887787,
+    "split": "test",
+    "sites": [
+      "test_lower_sidewall_009",
+      "test_lower_sidewall_010",
+      "test_lower_sidewall_011",
+      "test_lower_sidewall_012",
+      "test_lower_sidewall_013",
+      "test_lower_sidewall_014",
+      "test_lower_sidewall_015",
+      "test_lower_sidewall_016"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-test-0006.zip",
+    "sha256": "b435101f6d5288ca46af1f4ff5f4e71e5851b47c609b663d2c8f3038247bdd0d",
+    "size": 231791785,
+    "split": "test",
+    "sites": [
+      "test_lower_sidewall_017",
+      "test_lower_sidewall_018",
+      "test_lower_sidewall_019",
+      "test_lower_sidewall_020",
+      "test_lower_sidewall_021",
+      "test_lower_sidewall_022",
+      "test_lower_sidewall_023",
+      "test_lower_sidewall_024"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-test-0007.zip",
+    "sha256": "43556e56c5c59807fabb31dae7559ca6d296dfe6b75093fe50e5fd714851f703",
+    "size": 231484011,
+    "split": "test",
+    "sites": [
+      "test_lower_sidewall_025",
+      "test_lower_sidewall_026",
+      "test_lower_sidewall_027",
+      "test_lower_sidewall_028",
+      "test_lower_sidewall_029",
+      "test_lower_sidewall_030",
+      "test_seam_sidewall_007",
+      "test_seam_sidewall_008"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-test-0008.zip",
+    "sha256": "9b68e8435620a871a1f7b4b8fa8c3ae4a0ca5155dcf8274bd34543844a892e84",
+    "size": 235980476,
+    "split": "test",
+    "sites": [
+      "test_seam_sidewall_009",
+      "test_seam_sidewall_010",
+      "test_seam_sidewall_011",
+      "test_seam_sidewall_012",
+      "test_seam_sidewall_013",
+      "test_seam_sidewall_014",
+      "test_seam_sidewall_015",
+      "test_seam_sidewall_016"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-test-0009.zip",
+    "sha256": "e380d83d37553912adc7ea030d0a3a22fd9dd666c6c32c3ed1b976c2ee5dda2e",
+    "size": 234002161,
+    "split": "test",
+    "sites": [
+      "test_seam_sidewall_017",
+      "test_seam_sidewall_018",
+      "test_seam_sidewall_019",
+      "test_seam_sidewall_020",
+      "test_seam_sidewall_021",
+      "test_seam_sidewall_022",
+      "test_seam_sidewall_023",
+      "test_seam_sidewall_024"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-test-0010.zip",
+    "sha256": "79eb2c8181be49aa53277dccb9bf62236329771cca130d2f46b30d32b2a28314",
+    "size": 233488200,
+    "split": "test",
+    "sites": [
+      "test_seam_sidewall_025",
+      "test_seam_sidewall_026",
+      "test_seam_sidewall_027",
+      "test_seam_sidewall_028",
+      "test_seam_sidewall_029",
+      "test_seam_sidewall_030",
+      "test_seam_cap_007",
+      "test_seam_cap_008"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-test-0011.zip",
+    "sha256": "240da03669127e72e73218bbffb83a5039eb5afe98991a3e28d19f1a99dfe97f",
+    "size": 233153663,
+    "split": "test",
+    "sites": [
+      "test_seam_cap_009",
+      "test_seam_cap_010",
+      "test_seam_cap_011",
+      "test_seam_cap_012",
+      "test_seam_cap_013",
+      "test_seam_cap_014",
+      "test_seam_cap_015",
+      "test_seam_cap_016"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-test-0012.zip",
+    "sha256": "60b31bef41a19b0c4a1de6ee9b927f609a87b3aea9f75b86f76e8164c845772e",
+    "size": 234236952,
+    "split": "test",
+    "sites": [
+      "test_seam_cap_017",
+      "test_seam_cap_018",
+      "test_seam_cap_019",
+      "test_seam_cap_020",
+      "test_seam_cap_021",
+      "test_seam_cap_022",
+      "test_seam_cap_023",
+      "test_seam_cap_024"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-test-0013.zip",
+    "sha256": "1a5f232de52fac17d3c84e70e4642d46f51612cdbd784165a976c74ac09cd0f7",
+    "size": 235490749,
+    "split": "test",
+    "sites": [
+      "test_seam_cap_025",
+      "test_seam_cap_026",
+      "test_seam_cap_027",
+      "test_seam_cap_028",
+      "test_seam_cap_029",
+      "test_seam_cap_030",
+      "test_cap_interior_007",
+      "test_cap_interior_008"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-test-0014.zip",
+    "sha256": "22ddda24af0b2e23790c88190b90505f9644953966e489341e2be974176a5046",
+    "size": 232521174,
+    "split": "test",
+    "sites": [
+      "test_cap_interior_009",
+      "test_cap_interior_010",
+      "test_cap_interior_011",
+      "test_cap_interior_012",
+      "test_cap_interior_013",
+      "test_cap_interior_014",
+      "test_cap_interior_015",
+      "test_cap_interior_016"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-test-0015.zip",
+    "sha256": "50ccaf5d5000fb023031660f39794b55db473cf4f7f7d057054116d3f51a5655",
+    "size": 231656152,
+    "split": "test",
+    "sites": [
+      "test_cap_interior_017",
+      "test_cap_interior_018",
+      "test_cap_interior_019",
+      "test_cap_interior_020",
+      "test_cap_interior_021",
+      "test_cap_interior_022",
+      "test_cap_interior_023",
+      "test_cap_interior_024"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-test-0016.zip",
+    "sha256": "d8490be34d6490501d415a98ee8f8d8a93d781fa12b0cc5fb7edaa87c17a0bd1",
+    "size": 232113338,
+    "split": "test",
+    "sites": [
+      "test_cap_interior_025",
+      "test_cap_interior_026",
+      "test_cap_interior_027",
+      "test_cap_interior_028",
+      "test_cap_interior_029",
+      "test_cap_interior_030",
+      "test_middle_sidewall_007",
+      "test_middle_sidewall_008"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-test-0017.zip",
+    "sha256": "8e922f08a7c21c44f6dac64853a912c68b9f6fc2bf0220905ecdd4d2e6e463c9",
+    "size": 231925924,
+    "split": "test",
+    "sites": [
+      "test_middle_sidewall_009",
+      "test_middle_sidewall_010",
+      "test_middle_sidewall_011",
+      "test_middle_sidewall_012",
+      "test_middle_sidewall_013",
+      "test_middle_sidewall_014",
+      "test_middle_sidewall_015",
+      "test_middle_sidewall_016"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-test-0018.zip",
+    "sha256": "7832963d3166017140154cfd242ccf611ef3a9c317f9b5bab1c0aa0f2b967172",
+    "size": 232648967,
+    "split": "test",
+    "sites": [
+      "test_middle_sidewall_017",
+      "test_middle_sidewall_018",
+      "test_middle_sidewall_019",
+      "test_middle_sidewall_020",
+      "test_middle_sidewall_021",
+      "test_middle_sidewall_022",
+      "test_middle_sidewall_023",
+      "test_middle_sidewall_024"
+    ],
+    "n_rows": 32
+  },
+  {
+    "file": "states-test-0019.zip",
+    "sha256": "0db1bba66ecaf24128703496f9e793e62b0ad54b971fa16267b795b67d8fe57e",
+    "size": 173697079,
+    "split": "test",
+    "sites": [
+      "test_middle_sidewall_025",
+      "test_middle_sidewall_026",
+      "test_middle_sidewall_027",
+      "test_middle_sidewall_028",
+      "test_middle_sidewall_029",
+      "test_middle_sidewall_030"
+    ],
+    "n_rows": 24
+  }
+]
